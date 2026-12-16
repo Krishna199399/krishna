@@ -123,6 +123,9 @@ h2 { font-weight: 700; font-size: clamp(2.1rem, 4.2vw, 3.55rem); line-height: 1.
 .nav-dd-col a.live { font-weight: 600; color: var(--ink); }
 .nav-dd-col a:hover { background: var(--paper-2); color: var(--teal-deep); }
 .nav-dd--compact { width: min(880px, calc(100vw - 40px)); }
+.nav-links .nav-dd-core { justify-content: space-between; align-items: center; margin-bottom: 12px; background: var(--paper-2); }
+.nav-dd-seg-main { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
+.nav-dd-badge { flex: none; font: 700 .66rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--teal-deep); background: #e8f4f1; padding: 6px 10px; border-radius: 999px; }
 .nav-dd-segs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .nav-dd-sub { margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--line-2); }
 .nav-dd-specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }

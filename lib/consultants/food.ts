@@ -132,10 +132,15 @@ export const capabilities = {
     { stage: "Product & compliance", decide: "A product that tastes right, lasts and meets regulations", services: ["npd", "certification"], icon: "flask" },
     { stage: "Plant & execution", decide: "A working plant, from layout to first commercial batch", services: ["plant", "turnkey"], icon: "factory" },
   ] as { stage: string; decide: string; services: ServiceKey[]; icon: MotifName }[],
-  // Display names where the document's wording differs from the catalogue name.
-  labels: { research: "Market Research & Market Survey", tev: "Techno-Economic Feasibility Study", certification: "Certifications & Licensing Assistance" } as Partial<Record<ServiceKey, string>>,
-  // Copy edit: the document's sentence ("…also offers specialist services such as … are linked…") had two verbs.
-  note: "Specialist services from our food technology consultant team, such as reverse formulation, shelf-life improvement, machine design, lab testing, plant expansion and process optimisation, are linked from the relevant industry pages above.",
+  // Display names matching the document table wording.
+  labels: {
+    research: "Market Research & Market Survey",
+    tev: "Techno-Economic Feasibility Study",
+    dpr: "Bankable DPR",
+    schemes: "Government Schemes & Subsidy",
+    certification: "Certifications & Licensing Assistance",
+  } as Partial<Record<ServiceKey, string>>,
+  note: "Our food technology consultant team also offers specialist services such as reverse formulation, shelf-life improvement, machine design, lab testing, plant expansion and process optimisation are linked from the relevant industry pages above.",
   specialist: ["reverse", "shelfLife", "machine", "lab", "expansion", "optimisation"] as ServiceKey[],
 };
 

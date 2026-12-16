@@ -3,28 +3,14 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll, useSpring } from "motion/react";
 import { nav } from "@/lib/content";
-import { asset, consultants, pageHref, serviceGroups, services, type ConsultantKey, type SegmentConsultantKey } from "@/lib/site";
+import { BEVERAGE_SPECIALISTS, CONSULTANT_SPECIALTIES, CORE_CONSULTANT } from "@/lib/consultants/catalog";
+import { asset, consultants, pageHref, serviceGroups, services } from "@/lib/site";
 import { Motif } from "./Motifs";
 import { Arrow, ease } from "./motion";
 
 const servicesHubHref = pageHref("services");
-const consultantsHubHref = pageHref(consultants.food.path);
+const consultantsHubHref = pageHref("consultants");
 const consultantsSegHref = pageHref(consultants.food.path, "#segments");
-
-const CONSULTANT_SPECIALTIES: { key: SegmentConsultantKey; summary: string }[] = [
-  { key: "processing", summary: "RTE & RTC, snacks, bakery, spices, mills, frozen" },
-  { key: "beverage", summary: "Juices, RTD, functional and plant-based drinks" },
-  { key: "dairy", summary: "Milk, paneer & curd, ghee, ice cream, milk powder" },
-  { key: "nutraceutical", summary: "Protein blends, herbal, fortified foods, supplements" },
-  { key: "essentialOil", summary: "Steam-distilled, cold-pressed oils and extracts" },
-  { key: "agro", summary: "FPOs, primary processing, value addition, by-products" },
-];
-
-const BEVERAGE_SPECIALISTS: { key: Extract<ConsultantKey, "beverageNpd" | "beverageFormulation" | "beveragePlant">; summary: string }[] = [
-  { key: "beverageNpd", summary: "Concept to tested, shelf-stable drink" },
-  { key: "beverageFormulation", summary: "Recipes, sugar swaps & benchmarks" },
-  { key: "beveragePlant", summary: "Line speed, utilities, layout & DPR" },
-];
 
 export function BrandMark({ full = false }: { full?: boolean }) {
   return (
@@ -192,13 +178,34 @@ export default function Header({ home = true }: { home?: boolean }) {
                   <div className="nav-dd-inner">
                     <div className="nav-dd-head">
                       <div>
-                        <small>All 10 Consultant Pages · 6 Sectors &amp; 3 Beverage Specialists</small>
-                        <strong>Food technologists, engineers and finance specialists by segment</strong>
+                        <small>All 10 Consultant Practices · Overview, 6 Sectors &amp; 3 Beverage Specialists</small>
+                        <strong>Choose a multi-sector overview, industry sector or beverage specialist</strong>
                       </div>
                       <a href={consultantsHubHref} className="text-link" onClick={closeNow}>
                         All Consultants <Arrow />
                       </a>
                     </div>
+                    {(() => {
+                      const core = consultants[CORE_CONSULTANT.key];
+                      return (
+                        <a
+                          href={pageHref(core.path)}
+                          className="nav-dd-seg nav-dd-core live"
+                          onClick={closeNow}
+                        >
+                          <span className="nav-dd-seg-main">
+                            <span className="nav-dd-seg-icon">
+                              <Motif name={core.icon} size={18} strokeWidth={1.8} />
+                            </span>
+                            <span className="nav-dd-seg-copy">
+                              <strong>{core.name}</strong>
+                              <small>{CORE_CONSULTANT.summary}</small>
+                            </span>
+                          </span>
+                          <span className="nav-dd-badge">{CORE_CONSULTANT.badge}</span>
+                        </a>
+                      );
+                    })()}
                     <div className="nav-dd-segs">
                       {CONSULTANT_SPECIALTIES.map(({ key, summary }) => {
                         const c = consultants[key];
