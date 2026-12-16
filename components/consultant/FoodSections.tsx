@@ -34,6 +34,36 @@ function Title({ text, split, as: Tag = "h2" }: { text: string; split: number; a
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
+const HERO_CONSULTANTS: ConsultantKey[] = [
+  "processing",
+  "beverage",
+  "beverageNpd",
+  "beverageFormulation",
+  "beveragePlant",
+  "dairy",
+  "nutraceutical",
+  "essentialOil",
+  "agro",
+];
+
+const SPECIALIST_PRACTICES: {
+  key: Extract<ConsultantKey, "beverageNpd" | "beverageFormulation" | "beveragePlant">;
+  text: string;
+}[] = [
+  {
+    key: "beverageNpd",
+    text: "Full concept-to-production journey covering prototypes, sensory trials, shelf life and scale-up for startups and manufacturers.",
+  },
+  {
+    key: "beverageFormulation",
+    text: "Ingredient selection, new recipes, sugar-reduced or clean-label reformulation and benchmark reverse formulation.",
+  },
+  {
+    key: "beveragePlant",
+    text: "Capacity planning, bottling and processing lines, utilities, feasibility, bankable DPR and execution until trials.",
+  },
+];
+
 /* ---------- 1 · Hero ---------- */
 
 /** Hero illustration: one team (three disciplines) carrying a project through four steps. Cycles on its own; click a step to jump. */
@@ -130,10 +160,18 @@ export function Hero() {
               <Magnetic className="btn btn-line" href={contact.whatsapp} target="_blank" rel="noopener">{C.hero.secondary} <Arrow /></Magnetic>
             </Reveal>
             <Reveal delay={0.7}>
-              <ul className="fc-hero-segs" aria-label="Segments covered">
-                {C.segments.items.map((s) => (
-                  <li key={s.key}><Motif name={consultants[s.key].icon} size={18} strokeWidth={2.2} />{consultants[s.key].name.replace(" Consultants", "")}</li>
-                ))}
+              <ul className="fc-hero-segs" aria-label="All consultant pages covered">
+                {HERO_CONSULTANTS.map((k) => {
+                  const c = consultants[k];
+                  return (
+                    <li key={k}>
+                      <a href={c.live ? pageHref(c.path) : "#segments"}>
+                        <Motif name={c.icon} size={17} strokeWidth={2.2} />
+                        <span>{c.name.replace(" Consultants", "")}</span>
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             </Reveal>
           </div>
@@ -251,6 +289,32 @@ export function Segments() {
               </Reveal>
             );
           })}
+        </div>
+        <div className="seg-sub">
+          <div className="seg-sub-head">
+            <Eyebrow>Beverage Specialist Pages · 3 Dedicated Hubs</Eyebrow>
+            <span>For beverage brands that already know the specific stage they need.</span>
+          </div>
+          <div className="seg-sub-grid">
+            {SPECIALIST_PRACTICES.map((sp, i) => {
+              const c = consultants[sp.key];
+              return (
+                <Reveal as="article" key={sp.key} delay={i * 0.06} className="seg-spec">
+                  <a href={c.live ? pageHref(c.path) : "#contact"} className="seg-spec-link">
+                    <div className="seg-spec-top">
+                      <span className="seg-spec-icon">
+                        <Motif name={c.icon} size={20} strokeWidth={1.9} />
+                      </span>
+                      <span className="seg-spec-n">{pad(C.segments.items.length + i + 1)}</span>
+                    </div>
+                    <h3>{c.name}</h3>
+                    <p>{sp.text}</p>
+                    <span className="seg-foot">See {c.name.toLowerCase()} <Arrow /></span>
+                  </a>
+                </Reveal>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

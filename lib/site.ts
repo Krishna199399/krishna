@@ -10,9 +10,11 @@ export const FLAT = process.env.NEXT_PUBLIC_FLAT === "1";
 /** Path to a file in /public, e.g. asset("img/x.jpg"). */
 export const asset = (p: string) => (FLAT ? p : `/${p}`);
 
+const flatSlug = (slug: string) => (slug || "index").replaceAll("/", "--");
+
 /** Link to a page by slug ("" = homepage), optionally with a #hash. */
 export const pageHref = (slug: string, hash = "") =>
-  FLAT ? `${slug || "index"}.html${hash}` : `/${slug ? slug + "/" : ""}${hash}`;
+  FLAT ? `${flatSlug(slug)}.html${hash}` : `/${slug ? slug + "/" : ""}${hash}`;
 
 export const SITE_URL = "https://c2exconsulting.com"; // [Confirm] canonical domain (www or not)
 
@@ -81,15 +83,24 @@ type Consultant = { name: string; path: string; live: boolean; icon: MotifName }
 
 export const consultants = {
   food: { name: "Food Consultants", path: "food-consultants", live: true, icon: "bowl" },
-  processing: { name: "Food Processing Consultants", path: "food-processing-consultants", live: false, icon: "factory" },
-  beverage: { name: "Beverage Consultants", path: "beverage-consultants", live: false, icon: "bottle" },
-  dairy: { name: "Dairy Consultants", path: "dairy-consultants", live: false, icon: "carton" },
-  nutraceutical: { name: "Nutraceutical Consultants", path: "nutraceutical-consultants", live: false, icon: "flask" },
-  essentialOil: { name: "Essential Oil & Extract Consultants", path: "essential-oil-extract-consultants", live: false, icon: "drop" },
-  agro: { name: "Agro-processing Consultants", path: "agro-processing-consultants", live: false, icon: "wheat" },
+  processing: { name: "Food Processing Consultants", path: "food-consultants/food-processing", live: true, icon: "factory" },
+  beverage: { name: "Beverage Consultants", path: "food-consultants/beverage", live: true, icon: "bottle" },
+  dairy: { name: "Dairy Consultants", path: "food-consultants/dairy", live: true, icon: "carton" },
+  nutraceutical: { name: "Nutraceutical Consultants", path: "food-consultants/nutraceutical", live: true, icon: "flask" },
+  essentialOil: { name: "Essential Oil & Extract Consultants", path: "food-consultants/essential-oils-extracts", live: true, icon: "drop" },
+  agro: { name: "Agro-processing Consultants", path: "food-consultants/agro-processing", live: true, icon: "wheat" },
+  beverageNpd: { name: "Beverage Product Development Consultants", path: "food-consultants/beverage/product-development", live: true, icon: "flask" },
+  beverageFormulation: { name: "Beverage Formulation Consultants", path: "food-consultants/beverage/formulation", live: true, icon: "jar" },
+  beveragePlant: { name: "Beverage Plant Setup Consultants", path: "food-consultants/beverage/plant-setup", live: true, icon: "factory" },
 } satisfies Record<string, Consultant>;
 
 export type ConsultantKey = keyof typeof consultants;
+export type SegmentConsultantKey = "processing" | "beverage" | "dairy" | "nutraceutical" | "essentialOil" | "agro";
 
-/** Text with inline links: plain strings, internal service links, or explicit href links. */
-export type Rich = (string | { text: string; to: ServiceKey } | { text: string; href: string })[];
+/** Text with inline links: plain strings, internal service/consultant links, or explicit href links. */
+export type Rich = (
+  | string
+  | { text: string; to: ServiceKey }
+  | { text: string; consultant: ConsultantKey }
+  | { text: string; href: string }
+)[];

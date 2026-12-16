@@ -901,44 +901,101 @@ export function DecisionImpact({ data }: { data: ServicePageData }) {
   );
 }
 
-/* ---------- S5c · Investment staircase ---------- */
+/* ---------- S5c · Investment capacity navigator ---------- */
 
 export function Investment({ data }: { data: ServicePageData }) {
+  const [active, setActive] = useState(0);
   if (!data.investment) return null;
   const { tiers, columns } = data.investment;
+  const current = tiers[active] ?? tiers[0];
+
   return (
     <section className="sv-invest">
       <div className="wrap">
-        <div className="section-head"><Title text={data.investment.heading} split={data.investment.split ?? 2} /></div>
         <table className="sr-only">
           <thead><tr>{columns.map((c) => <th key={c}>{c}</th>)}</tr></thead>
           <tbody>{tiers.map((t) => <tr key={t.range}><td>{t.range}</td><td>{t.ops}</td><td>{t.who}</td></tr>)}</tbody>
         </table>
-        <div className="stairs" aria-hidden>
-          {tiers.map((t, i) => (
-            <div className="step" key={t.range}>
-              <div className="step-bar-wrap">
-                <motion.div
-                  className="step-bar"
-                  style={{ height: `${28 + i * 24}%` }}
-                  initial={{ scaleY: 0 }}
-                  whileInView={{ scaleY: 1 }}
-                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                  transition={{ duration: 1.1, delay: 0.15 * i, ease }}
-                >
-                  <span className="step-range">{t.range}</span>
-                </motion.div>
+
+        <div className="inv-grid">
+          <div className="inv-panel">
+            <Title text={data.investment.heading} split={data.investment.split ?? 2} />
+
+            <div className="inv-lens">
+              <div className="inv-lens-top">
+                <span className="inv-lens-kicker">{columns[0]}</span>
+                <span className="inv-lens-idx">0{active + 1} / 0{tiers.length}</span>
               </div>
-              <Reveal delay={0.2 + 0.1 * i} className="step-body">
-                <small>{columns[1]}</small>
-                <p>{t.ops}</p>
-                <small>{columns[2]}</small>
-                <p className="who-suits">{t.who}</p>
-              </Reveal>
+              <AnimatePresence mode="wait" initial={false}>
+                <motion.div
+                  key={current.range}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -8 }}
+                  transition={{ duration: 0.25, ease }}
+                >
+                  <strong className="inv-lens-range">{current.range}</strong>
+                  <div className="inv-meter" aria-hidden>
+                    {tiers.map((t, mi) => (
+                      <span
+                        key={t.range}
+                        className={`inv-seg${mi <= active ? " on" : ""}`}
+                        style={{ height: `${8 + mi * 6}px` }}
+                      />
+                    ))}
+                  </div>
+                  <div className="inv-lens-meta">
+                    <small>{columns[2]}</small>
+                    <p>{current.who}</p>
+                  </div>
+                </motion.div>
+              </AnimatePresence>
             </div>
-          ))}
+
+            <Reveal>
+              <p className="fine inv-note"><RichText parts={data.investment.note} /></p>
+            </Reveal>
+          </div>
+
+          <ol className="inv-tiers">
+            {tiers.map((t, i) => {
+              const on = i === active;
+              return (
+                <Reveal as="li" key={t.range} delay={0.08 * i} className={`inv-tier${on ? " on" : ""}`}>
+                  <button
+                    type="button"
+                    className="inv-tier-btn"
+                    aria-pressed={on}
+                    onMouseEnter={() => setActive(i)}
+                    onClick={() => setActive(i)}
+                  >
+                    <div className="inv-tier-head">
+                      <div className="inv-tier-title">
+                        <span className="inv-tier-n">0{i + 1}</span>
+                        <strong className="inv-tier-range">{t.range}</strong>
+                      </div>
+                      <span className="inv-tier-bars" aria-hidden>
+                        {tiers.map((b, bi) => (
+                          <i key={b.range} className={bi <= i ? "lit" : undefined} />
+                        ))}
+                      </span>
+                    </div>
+                    <div className="inv-tier-cols">
+                      <div>
+                        <small>{columns[1]}</small>
+                        <p>{t.ops}</p>
+                      </div>
+                      <div>
+                        <small>{columns[2]}</small>
+                        <p className="inv-tier-who">{t.who}</p>
+                      </div>
+                    </div>
+                  </button>
+                </Reveal>
+              );
+            })}
+          </ol>
         </div>
-        <Reveal><p className="fine"><RichText parts={data.investment.note} /></p></Reveal>
       </div>
     </section>
   );

@@ -37,7 +37,7 @@ function Select({ name, label, options, value, onChange, required }: {
 
 export type FormCopy = {
   eyebrow: string; title: [string, string]; text: string; button: string; replyNote: string;
-  stages: string[]; investment: string[]; timeline: string[]; noteLabel: string;
+  stages?: string[]; investment: string[]; timeline: string[]; noteLabel: string;
 };
 /** The one "what is this about" dropdown: a service on service pages, an industry segment on consultant pages. */
 export type FormChoice = { name: string; label: string; options: string[]; initial: string };
@@ -56,8 +56,42 @@ const defaultCopy: FormCopy = {
 
 /** Qualified enquiry form. Not connected to a backend yet: submit only confirms on the page.
     Other sections can preselect the dropdown with a "c2ex:service" event whose detail is one of its options. */
-export default function ServiceForm({ service, copy = defaultCopy, choice, showCategory = true }: {
-  service?: ServiceKey; copy?: FormCopy; choice?: FormChoice; showCategory?: boolean;
+export default function ServiceForm({
+  service,
+  copy = defaultCopy,
+  choice,
+  showCategory = true,
+  hideChoice = false,
+  categoryLabel = "Product / category",
+  companyLabel = "Company (optional)",
+  companySelect,
+  locationLabel = "State / country",
+  investmentLabel = "Planned investment",
+  timelineLabel = "When do you want to start?",
+  hideLocation = false,
+  hideStage = false,
+  hideTimeline = false,
+  extraField,
+  extraFields,
+  extraSelect,
+}: {
+  service?: ServiceKey;
+  copy?: FormCopy;
+  choice?: FormChoice;
+  showCategory?: boolean;
+  hideChoice?: boolean;
+  categoryLabel?: string;
+  companyLabel?: string;
+  companySelect?: FormChoice;
+  locationLabel?: string;
+  investmentLabel?: string;
+  timelineLabel?: string;
+  hideLocation?: boolean;
+  hideStage?: boolean;
+  hideTimeline?: boolean;
+  extraField?: { name: string; label: string };
+  extraFields?: { name: string; label: string }[];
+  extraSelect?: FormChoice;
 }) {
   const pick: FormChoice = choice ?? {
     name: "service", label: "Service",
@@ -115,21 +149,80 @@ export default function ServiceForm({ service, copy = defaultCopy, choice, showC
             </div>
             <div className="field-row">
               <Field name="email" label="Email" type="email" required autoComplete="email" />
-              <Field name="company" label="Company (optional)" autoComplete="organization" />
+              {companySelect
+                ? <Select name={companySelect.name} label={companySelect.label} options={companySelect.options} required />
+                : <Field name="company" label={companyLabel} autoComplete="organization" />}
             </div>
-            <Select name={pick.name} label={pick.label} options={pick.options} value={svc} onChange={setSvc} required />
-            <div className="field-row">
-              <Select name="stage" label="Project stage" options={copy.stages} required />
-              {showCategory
-                ? <Field name="category" label="Product / category" />
-                : <Select name="investment" label="Planned investment" options={copy.investment} required />}
-            </div>
-            <div className="field-row">
-              {showCategory && <Select name="investment" label="Planned investment" options={copy.investment} required />}
-              <Select name="timeline" label="When do you want to start?" options={copy.timeline} />
-              {!showCategory && <Field name="location" label="State / country" autoComplete="address-level1" />}
-            </div>
-            {showCategory && <Field name="location" label="State / country" autoComplete="address-level1" />}
+            {hideStage ? (
+              <>
+                {(showCategory || extraField) && (
+                  <div className="field-row">
+                    {showCategory && <Field name="category" label={categoryLabel} />}
+                    {extraField && <Field name={extraField.name} label={extraField.label} />}
+                  </div>
+                )}
+                {hideTimeline ? (
+                  <>
+                    {extraSelect && <Select name={extraSelect.name} label={extraSelect.label} options={extraSelect.options} />}
+                    <div className="field-row">
+                      {!hideChoice && <Select name={pick.name} label={pick.label} options={pick.options} value={svc} onChange={setSvc} required />}
+                      <Select name="investment" label={investmentLabel} options={copy.investment} required />
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    {extraSelect && !hideChoice ? (
+                      <div className="field-row">
+                        <Select name={extraSelect.name} label={extraSelect.label} options={extraSelect.options} />
+                        <Select name={pick.name} label={pick.label} options={pick.options} value={svc} onChange={setSvc} required />
+                      </div>
+                    ) : (
+                      <>
+                        {extraSelect && <Select name={extraSelect.name} label={extraSelect.label} options={extraSelect.options} />}
+                        {!hideChoice && <Select name={pick.name} label={pick.label} options={pick.options} value={svc} onChange={setSvc} required />}
+                      </>
+                    )}
+                    <div className="field-row">
+                      <Select name="timeline" label={timelineLabel} options={copy.timeline} />
+                      <Select name="investment" label={investmentLabel} options={copy.investment} required />
+                    </div>
+                  </>
+                )}
+                {!hideLocation && <Field name="location" label={locationLabel} autoComplete="address-level1" />}
+              </>
+            ) : (
+              <>
+                {extraFields && extraFields.length > 0 && (
+                  <div className="field-row">
+                    {extraFields.map((ef) => <Field key={ef.name} name={ef.name} label={ef.label} />)}
+                  </div>
+                )}
+                {extraField && <Field name={extraField.name} label={extraField.label} />}
+                {extraSelect && !hideChoice ? (
+                  <div className="field-row">
+                    <Select name={extraSelect.name} label={extraSelect.label} options={extraSelect.options} />
+                    <Select name={pick.name} label={pick.label} options={pick.options} value={svc} onChange={setSvc} required />
+                  </div>
+                ) : (
+                  <>
+                    {extraSelect && <Select name={extraSelect.name} label={extraSelect.label} options={extraSelect.options} />}
+                    {!hideChoice && <Select name={pick.name} label={pick.label} options={pick.options} value={svc} onChange={setSvc} required />}
+                  </>
+                )}
+                <div className="field-row">
+                  <Select name="stage" label="Project stage" options={copy.stages ?? defaultCopy.stages!} required />
+                  {showCategory
+                    ? <Field name="category" label={categoryLabel} />
+                    : <Select name="investment" label={investmentLabel} options={copy.investment} required />}
+                </div>
+                <div className="field-row">
+                  {showCategory && <Select name="investment" label={investmentLabel} options={copy.investment} required />}
+                  <Select name="timeline" label={timelineLabel} options={copy.timeline} />
+                  {!showCategory && !hideLocation && <Field name="location" label={locationLabel} autoComplete="address-level1" />}
+                </div>
+                {showCategory && !hideLocation && <Field name="location" label={locationLabel} autoComplete="address-level1" />}
+              </>
+            )}
             <label className="field">
               <textarea name="note" placeholder=" " rows={3} />
               <span>{copy.noteLabel}</span>

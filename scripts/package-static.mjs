@@ -28,10 +28,18 @@ const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => {
   const p = path.join(d, e.name);
   return e.isDirectory() ? walk(p) : [p];
 });
-for (const f of walk(dst)) {
+for (const entry of walk(dst)) {
+  let f = entry;
+  const rel = path.relative(dst, f);
+  const segs = rel.split(path.sep);
   const base = path.basename(f);
-  const underscored = path.relative(dst, f).split(path.sep).some((seg) => seg.startsWith("_"));
+  const underscored = segs.some((seg) => seg.startsWith("_"));
   if (underscored || base.startsWith("_")) { fs.rmSync(f); continue; }
+  if (/\.(html|txt)$/.test(f) && segs.length > 1) {
+    const flatFile = path.join(dst, segs.join("--"));
+    fs.renameSync(f, flatFile);
+    f = flatFile;
+  }
   if (/\.(html|js|css|txt)$/.test(f)) {
     const s = fs.readFileSync(f, "utf8");
     let t = s.replaceAll("/_next/", "/assets/").replaceAll("_next/static", "assets/static");
