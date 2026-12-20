@@ -10,6 +10,7 @@ import { Arrow, ease } from "./motion";
 
 const servicesHubHref = pageHref("services");
 const consultantsHubHref = pageHref("consultants");
+const plantSetupHref = pageHref("turnkey-food-plant-setup");
 const consultantsSegHref = pageHref(consultants.food.path, "#segments");
 
 export function BrandMark({ full = false }: { full?: boolean }) {
@@ -260,7 +261,10 @@ export default function Header({ home = true }: { home?: boolean }) {
             <a key={l.href} href={l.href}><span>{l.label}</span></a>
           ))}
         </nav>
-        <a className="btn btn-dark nav-cta" href="#contact">Discuss your project <Arrow /></a>
+        <div className="nav-actions">
+          <a className="btn btn-line nav-pill-btn" href={plantSetupHref}>Plant Setup</a>
+          <a className="btn btn-dark nav-cta" href="#contact">Discuss your project <Arrow /></a>
+        </div>
         <button className={`menu-toggle${open ? " open" : ""}`} aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}>
           <span /><span />
         </button>
@@ -275,7 +279,7 @@ export default function Header({ home = true }: { home?: boolean }) {
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.35, ease }}
           >
-            {[...links, { label: "Contact", href: "#contact" }].map((l, i) => (
+            {[links[0], links[1], { label: "Plant Setup", href: plantSetupHref }, ...links.slice(2), { label: "Contact", href: "#contact" }].map((l, i) => (
               <motion.a
                 key={l.href}
                 href={l.href}
