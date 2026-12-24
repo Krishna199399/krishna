@@ -86,6 +86,17 @@ export const INDIA_REGIONS: IndiaRegionDef[] = [
 
 export const INDIA_STATES: StateDirectoryEntry[] = [
   {
+    slug: "karnataka",
+    name: "Karnataka",
+    isUt: false,
+    region: "south",
+    summary: "Millets, coffee, fruits and vegetables with access to the Bengaluru market.",
+    highlights: ["Ragi and millets", "Coffee", "Fruits and vegetables"],
+    img: img("1544145945-f90425340c7e"),
+    icon: "bean",
+    live: true,
+  },
+  {
     slug: "andhra-pradesh",
     name: "Andhra Pradesh",
     isUt: false,
@@ -237,17 +248,6 @@ export const INDIA_STATES: StateDirectoryEntry[] = [
     highlights: ["Tomato","Potato","Green chilli"],
     img: img("1500382017468-9049fed747ef"),
     icon: "leaf",
-    live: true,
-  },
-  {
-    slug: "karnataka",
-    name: "Karnataka",
-    isUt: false,
-    region: "south",
-    summary: "Millets, coffee, fruits and vegetables with access to the Bengaluru market.",
-    highlights: ["Ragi and millets", "Coffee", "Fruits and vegetables"],
-    img: img("1544145945-f90425340c7e"),
-    icon: "bean",
     live: true,
   },
   {
