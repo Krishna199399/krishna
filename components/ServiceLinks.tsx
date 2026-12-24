@@ -37,6 +37,13 @@ export function RichText({ parts }: { parts: Rich }) {
             </a>
           );
         }
+        if ("path" in p) {
+          return (
+            <a key={i} href={pageHref(p.path)} className="in-link">
+              {p.text}
+            </a>
+          );
+        }
         if ("consultant" in p) {
           return (
             <ConsultantLink key={i} to={p.consultant} className="in-link">

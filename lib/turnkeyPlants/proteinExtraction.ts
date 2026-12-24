@@ -186,7 +186,15 @@ export const proteinExtractionData: TurnkeyPlantData = {
     heading: "Where to Set Up a Protein Extraction Plant in India",
     split: 5,
     body: [
-      "Plants should sit close to pulse, soy or oil cake supply. States worth comparing include Madhya Pradesh and Maharashtra for soy and pulses, Rajasthan and Gujarat for pulses and peanut, and Karnataka for millets. Each state page lists raw materials, food parks and schemes.",
+      "Plants should sit close to pulse, soy or oil cake supply. States worth comparing include ",
+      { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },
+      " and ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      " for soy and pulses, ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      " and ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      " for pulses and peanut, and Karnataka for millets. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

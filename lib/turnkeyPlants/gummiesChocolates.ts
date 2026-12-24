@@ -225,7 +225,17 @@ export const gummiesChocolatesData: TurnkeyPlantData = {
     heading: "Where to Set Up a Gummies & Chocolate Plant in India",
     split: 5,
     body: [
-      "These plants depend more on skilled staff, testing labs and logistics than on farm supply, though cocoa is grown in the south. States worth comparing include Gujarat, Maharashtra, Karnataka, Kerala, Telangana and Himachal Pradesh. Each state page lists industrial areas, food parks and schemes.",
+      "These plants depend more on skilled staff, testing labs and logistics than on farm supply, though cocoa is grown in the south. States worth comparing include ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", Karnataka, ",
+      { text: "Kerala", path: "locations/india/kerala" },
+      ", ",
+      { text: "Telangana", path: "locations/india/telangana" },
+      " and ",
+      { text: "Himachal Pradesh", path: "locations/india/himachal-pradesh" },
+      ". Each state page lists industrial areas, food parks and schemes.",
     ],
   },
   licences: {

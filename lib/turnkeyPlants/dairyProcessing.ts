@@ -173,7 +173,17 @@ export const dairyProcessingData: TurnkeyPlantData = {
     heading: "Where to Set Up a Dairy Processing Plant in India",
     split: 6,
     body: [
-      "A dairy plant must sit inside a strong milk-collection area. States worth comparing include Gujarat, Uttar Pradesh, Rajasthan, Punjab, Maharashtra and Karnataka. Each state page lists raw materials, food parks and schemes.",
+      "A dairy plant must sit inside a strong milk-collection area. States worth comparing include ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      ", ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      ", ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      ", ",
+      { text: "Punjab", path: "locations/india/punjab" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      " and Karnataka. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

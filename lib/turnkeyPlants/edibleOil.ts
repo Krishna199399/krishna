@@ -166,7 +166,17 @@ export const edibleOilData: TurnkeyPlantData = {
     heading: "Where to Set Up an Edible Oil Plant in India",
     split: 5,
     body: [
-      "Oil mills should sit close to their oilseed belt. States worth comparing include Rajasthan for mustard, Gujarat for groundnut, Madhya Pradesh for soybean, Kerala for coconut and Andhra Pradesh. Each state page lists raw materials, food parks and schemes.",
+      "Oil mills should sit close to their oilseed belt. States worth comparing include ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      " for mustard, ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      " for groundnut, ",
+      { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },
+      " for soybean, ",
+      { text: "Kerala", path: "locations/india/kerala" },
+      " for coconut and ",
+      { text: "Andhra Pradesh", path: "locations/india/andhra-pradesh" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

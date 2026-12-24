@@ -172,7 +172,15 @@ export const foodDehydrationData: TurnkeyPlantData = {
     heading: "Where to Set Up a Food Dehydration Plant in India",
     split: 6,
     body: [
-      "Dehydration units should sit close to onion, garlic, fruit and vegetable belts. States worth comparing include Gujarat, Maharashtra, Madhya Pradesh, Karnataka and Rajasthan. Each state page lists raw materials, food parks and schemes.",
+      "Dehydration units should sit close to onion, garlic, fruit and vegetable belts. States worth comparing include ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", ",
+      { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },
+      ", Karnataka and ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

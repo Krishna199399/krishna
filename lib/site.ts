@@ -106,10 +106,11 @@ export const consultantGroups: { label: string; items: ConsultantKey[] }[] = [
   },
 ];
 
-/** Text with inline links: plain strings, internal service/consultant links, or explicit href links. */
+/** Text with inline links: plain strings, internal service/consultant/page links, or explicit href links. */
 export type Rich = (
   | string
   | { text: string; to: ServiceKey }
   | { text: string; consultant: ConsultantKey }
+  | { text: string; path: string }
   | { text: string; href: string }
 )[];

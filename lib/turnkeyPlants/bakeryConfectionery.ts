@@ -159,7 +159,17 @@ export const bakeryConfectioneryData: TurnkeyPlantData = {
     heading: "Where to Set Up a Bakery Plant in India",
     split: 5,
     body: [
-      "Bakery plants are best close to their markets because volumes are bulky and margins thin. States worth comparing include Uttar Pradesh, Haryana, Delhi, Punjab, Karnataka and Kerala, where bakery is a district focus product in several districts. Each state page lists raw materials, food parks and schemes.",
+      "Bakery plants are best close to their markets because volumes are bulky and margins thin. States worth comparing include ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      ", ",
+      { text: "Haryana", path: "locations/india/haryana" },
+      ", ",
+      { text: "Delhi", path: "locations/india/delhi" },
+      ", ",
+      { text: "Punjab", path: "locations/india/punjab" },
+      ", Karnataka and ",
+      { text: "Kerala", path: "locations/india/kerala" },
+      ", where bakery is a district focus product in several districts. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

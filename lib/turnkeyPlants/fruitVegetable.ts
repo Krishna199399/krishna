@@ -164,7 +164,17 @@ export const fruitVegetableData: TurnkeyPlantData = {
     heading: "Where to Set Up a Fruit & Vegetable Processing Plant in India",
     split: 5,
     body: [
-      "Processing plants must sit inside fruit and vegetable belts to cut losses. States worth comparing include Maharashtra, Andhra Pradesh, Uttar Pradesh, Himachal Pradesh, Punjab and Karnataka. Each state page lists raw materials, food parks and schemes.",
+      "Processing plants must sit inside fruit and vegetable belts to cut losses. States worth comparing include ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", ",
+      { text: "Andhra Pradesh", path: "locations/india/andhra-pradesh" },
+      ", ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      ", ",
+      { text: "Himachal Pradesh", path: "locations/india/himachal-pradesh" },
+      ", ",
+      { text: "Punjab", path: "locations/india/punjab" },
+      " and Karnataka. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

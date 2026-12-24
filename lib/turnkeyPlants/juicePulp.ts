@@ -186,7 +186,17 @@ export const juicePulpData: TurnkeyPlantData = {
     heading: "Where to Set Up a Juice & Pulp Plant in India",
     split: 5,
     body: [
-      "Pulp plants must sit inside fruit belts; juice plants can sit nearer their markets. States worth comparing include Andhra Pradesh and Maharashtra for mango, Uttar Pradesh for mango and guava, Himachal Pradesh for apple, Punjab for kinnow and Karnataka for mixed fruit. Each state page lists raw materials, food parks and schemes.",
+      "Pulp plants must sit inside fruit belts; juice plants can sit nearer their markets. States worth comparing include ",
+      { text: "Andhra Pradesh", path: "locations/india/andhra-pradesh" },
+      " and ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      " for mango, ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      " for mango and guava, ",
+      { text: "Himachal Pradesh", path: "locations/india/himachal-pradesh" },
+      " for apple, ",
+      { text: "Punjab", path: "locations/india/punjab" },
+      " for kinnow and Karnataka for mixed fruit. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

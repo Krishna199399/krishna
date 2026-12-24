@@ -8,10 +8,13 @@
 
 .tp-head-grid {
   display: grid;
-  grid-template-columns: 1.15fr .85fr;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
   gap: 44px;
   align-items: end;
 }
+
+.tp-head-grid > *,
+.tp-blog-shell > * { min-width: 0; }
 
 .tp-blog-head h1 {
   font-weight: 800;
@@ -335,7 +338,10 @@
 /* Publication Tables */
 .tp-table-wrap {
   width: 100%;
+  max-width: 100%;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
   border: 1px solid var(--line);
   border-radius: 16px;
   background: var(--card);
@@ -607,9 +613,9 @@
 }
 
 @media (max-width: 960px) {
-  .tp-head-grid, .tp-blog-shell { grid-template-columns: 1fr; gap: 28px; }
-  .tp-article { max-width: none; }
-  .tp-sticky-rail { position: static; }
+  .tp-head-grid, .tp-blog-shell { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .tp-article { width: 100%; min-width: 0; max-width: none; }
+  .tp-sticky-rail { width: 100%; min-width: 0; position: static; }
   .tp-side-form { max-height: none; overflow: visible; }
 }
 
@@ -636,6 +642,7 @@
   justify-content: center;
   padding: 20px;
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .tp-modal {
@@ -648,6 +655,7 @@
 .tp-modal .tp-modal-card {
   max-height: calc(100vh - 40px);
   overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid var(--line);
   box-shadow: 0 28px 70px rgba(15, 42, 53, .28);
 }

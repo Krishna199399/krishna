@@ -220,7 +220,17 @@ export const rteFoodData: TurnkeyPlantData = {
     heading: "Where to Set Up an RTE Food Plant in India",
     split: 5,
     body: [
-      "RTE plants sit best close to their retail markets and to nut, grain and millet supply. States worth comparing include Karnataka, Maharashtra, Gujarat, Tamil Nadu and Haryana for the Delhi NCR market. Each state page lists raw materials, food parks and schemes.",
+      "RTE plants sit best close to their retail markets and to nut, grain and millet supply. States worth comparing include Karnataka, ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      ", ",
+      { text: "Tamil Nadu", path: "locations/india/tamil-nadu" },
+      " and ",
+      { text: "Haryana", path: "locations/india/haryana" },
+      " for the ",
+      { text: "Delhi", path: "locations/india/delhi" },
+      " NCR market. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

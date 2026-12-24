@@ -172,7 +172,17 @@ export const extrudedSnacksData: TurnkeyPlantData = {
     heading: "Where to Set Up an Extruded Snacks Plant in India",
     split: 6,
     body: [
-      "Plants benefit from steady maize and grain supply and fast access to retail markets. States worth comparing include Karnataka, Bihar and Madhya Pradesh for maize and grains, and Gujarat, Uttar Pradesh and Rajasthan for large snack markets. Each state page lists raw materials, food parks and schemes.",
+      "Plants benefit from steady maize and grain supply and fast access to retail markets. States worth comparing include Karnataka, ",
+      { text: "Bihar", path: "locations/india/bihar" },
+      " and ",
+      { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },
+      " for maize and grains, and ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      ", ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      " and ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      " for large snack markets. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

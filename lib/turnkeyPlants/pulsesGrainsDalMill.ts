@@ -166,7 +166,15 @@ export const pulsesGrainsDalMillData: TurnkeyPlantData = {
     heading: "Where to Set Up a Pulses, Grains & Dal Mill in India",
     split: 5,
     body: [
-      "Dal and grain mills should sit close to growing belts and mandis. States worth comparing include Madhya Pradesh, Maharashtra, Rajasthan, Uttar Pradesh and Karnataka. Each state page lists raw materials, food parks and schemes.",
+      "Dal and grain mills should sit close to growing belts and mandis. States worth comparing include ",
+      { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      ", ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      " and Karnataka. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

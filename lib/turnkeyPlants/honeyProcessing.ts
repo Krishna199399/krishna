@@ -166,7 +166,17 @@ export const honeyProcessingData: TurnkeyPlantData = {
     heading: "Where to Set Up a Honey Processing Plant in India",
     split: 6,
     body: [
-      "Honey plants should sit close to beekeeping clusters and collection centres. States worth comparing include Punjab, Bihar, Uttar Pradesh, Himachal Pradesh and West Bengal. Each state page lists raw materials, food parks and schemes.",
+      "Honey plants should sit close to beekeeping clusters and collection centres. States worth comparing include ",
+      { text: "Punjab", path: "locations/india/punjab" },
+      ", ",
+      { text: "Bihar", path: "locations/india/bihar" },
+      ", ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      ", ",
+      { text: "Himachal Pradesh", path: "locations/india/himachal-pradesh" },
+      " and ",
+      { text: "West Bengal", path: "locations/india/west-bengal" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

@@ -165,7 +165,15 @@ export const iceCreamData: TurnkeyPlantData = {
     heading: "Where to Set Up an Ice Cream Plant in India",
     split: 5,
     body: [
-      "Ice cream plants need reliable milk supply and a short cold chain to their market. States worth comparing include Gujarat, Maharashtra, Karnataka, Uttar Pradesh and Punjab. Each state page lists raw materials, food parks and schemes.",
+      "Ice cream plants need reliable milk supply and a short cold chain to their market. States worth comparing include ",
+      { text: "Gujarat", path: "locations/india/gujarat" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", Karnataka, ",
+      { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
+      " and ",
+      { text: "Punjab", path: "locations/india/punjab" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

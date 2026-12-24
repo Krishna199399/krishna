@@ -8,6 +8,7 @@ import ClientLogosSection from "../ClientLogos";
 import { Motif } from "../Motifs";
 import { Arrow, Eyebrow, Magnetic, Reveal, SplitText, ease } from "../motion";
 import { RichText } from "../ServiceLinks";
+import { trapOverlayWheel, useLenisLock } from "../SmoothScroll";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 const UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"] as const;
@@ -210,11 +211,16 @@ function PlantScrollPopup({
   onClose: () => void;
 } & Omit<PlantFormCardProps, "nameRef" | "headingId" | "onClose" | "cardClassName" | "highlighted">) {
   const modalNameRef = useRef<HTMLInputElement>(null);
+  const modalBoxRef = useRef<HTMLDivElement>(null);
   const onCloseRef = useRef(onClose);
   onCloseRef.current = onClose;
 
+  useLenisLock(open);
+
   useEffect(() => {
     if (!open) return;
+    const cardEl = modalBoxRef.current?.querySelector<HTMLElement>(".tp-modal-card") ?? null;
+    const untrap = trapOverlayWheel(modalBoxRef.current, cardEl);
     const prevFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     const focusTimer = setTimeout(() => {
       modalNameRef.current?.focus({ preventScroll: true });
@@ -224,6 +230,7 @@ function PlantScrollPopup({
     };
     window.addEventListener("keydown", onKeyDown);
     return () => {
+      untrap();
       clearTimeout(focusTimer);
       window.removeEventListener("keydown", onKeyDown);
       if (prevFocus && document.contains(prevFocus)) {
@@ -249,7 +256,9 @@ function PlantScrollPopup({
           }}
         >
           <motion.div
+            ref={modalBoxRef}
             className="tp-modal"
+            data-lenis-prevent=""
             role="dialog"
             aria-modal="true"
             aria-labelledby={headingId}

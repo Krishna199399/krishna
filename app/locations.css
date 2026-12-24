@@ -1,0 +1,197 @@
+/* ============================================================
+   India Locations Hub (/locations/india/) & State Pages (.st)
+   Extends service.css, plant-directory.css and turnkey-plant.css tokens.
+   ============================================================ */
+
+.hub-region-list {
+  display: grid;
+  gap: 54px;
+}
+
+.hub-region-sec {
+  display: grid;
+  gap: 24px;
+  scroll-margin-top: 108px;
+}
+
+.hub-region-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hub-region-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hub-region-num {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--night);
+  color: #8fd6cd;
+  font: 700 .78rem/1 var(--sans);
+}
+
+.hub-region-icon {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--teal-deep);
+}
+
+.hub-region-head h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+  margin: 0;
+}
+
+.hub-region-summary {
+  margin: 4px 0 0;
+  font-size: .9rem;
+  color: var(--muted);
+}
+
+.hub-region-count {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  font: 600 .72rem/1 var(--sans);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--teal-deep);
+  white-space: nowrap;
+}
+
+.pd-card-body h4 {
+  margin: 0;
+  font: 700 1.08rem/1.28 var(--display);
+  letter-spacing: -.025em;
+  color: var(--ink);
+}
+
+.st-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.st-chip {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  font: 500 .7rem/1.2 var(--sans);
+  color: var(--ink-2);
+}
+
+/* ---------- State Opportunity Detail Page ---------- */
+.st-opp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.st-opp-card {
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.st-opp-card h3 {
+  margin: 0;
+  font: 700 1rem/1.3 var(--display);
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+
+.st-opp-card p {
+  margin: 0;
+  font-size: .88rem;
+  line-height: 1.62;
+  color: var(--ink-2);
+}
+
+.st-ul {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.st-ul li {
+  position: relative;
+  padding: 12px 16px 12px 34px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  font-size: .92rem;
+  line-height: 1.62;
+  color: var(--ink-2);
+}
+
+.st-ul li::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 20px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+.st-related-card--pending {
+  cursor: default;
+  opacity: .84;
+}
+
+.st-pending-tag {
+  font: 600 .66rem/1 var(--sans);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.st-privacy {
+  margin: 2px 0 0;
+  font-size: .72rem;
+  line-height: 1.48;
+  color: var(--muted);
+}
+
+.st-privacy a {
+  color: var(--teal-deep);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 780px) {
+  .st-opp-grid {
+    grid-template-columns: 1fr;
+  }
+}

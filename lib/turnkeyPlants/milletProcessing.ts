@@ -157,7 +157,15 @@ export const milletProcessingData: TurnkeyPlantData = {
     heading: "Where to Set Up a Millet Processing Plant in India",
     split: 5,
     body: [
-      "Millet plants should sit close to growing belts and FPOs. States worth comparing include Karnataka, Rajasthan, Maharashtra, Madhya Pradesh and Odisha. Each state page lists raw materials, food parks and schemes.",
+      "Millet plants should sit close to growing belts and FPOs. States worth comparing include Karnataka, ",
+      { text: "Rajasthan", path: "locations/india/rajasthan" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", ",
+      { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },
+      " and ",
+      { text: "Odisha", path: "locations/india/odisha" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

@@ -166,7 +166,17 @@ export const meatPoultryData: TurnkeyPlantData = {
     heading: "Where to Set Up a Meat & Poultry Processing Plant in India",
     split: 5,
     body: [
-      "Plants should sit close to poultry and livestock clusters and city markets. States worth comparing include Telangana, Andhra Pradesh, Maharashtra, Haryana and Tamil Nadu. Each state page lists raw materials, food parks and schemes.",
+      "Plants should sit close to poultry and livestock clusters and city markets. States worth comparing include ",
+      { text: "Telangana", path: "locations/india/telangana" },
+      ", ",
+      { text: "Andhra Pradesh", path: "locations/india/andhra-pradesh" },
+      ", ",
+      { text: "Maharashtra", path: "locations/india/maharashtra" },
+      ", ",
+      { text: "Haryana", path: "locations/india/haryana" },
+      " and ",
+      { text: "Tamil Nadu", path: "locations/india/tamil-nadu" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {
