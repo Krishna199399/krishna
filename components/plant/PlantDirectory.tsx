@@ -208,10 +208,13 @@ export default function PlantDirectory() {
             <div className="pd-grid">
               {filtered.map((p) => {
                 const index = plantCategories.indexOf(p) + 1;
+                const plantPath = p.slug.startsWith("turnkey-food-plant-setup/")
+                  ? p.slug
+                  : `turnkey-food-plant-setup/${p.slug}`;
                 return (
                   <article key={p.slug} className="pd-card">
                     <a
-                      href={p.live ? pageHref(p.slug) : "#contact"}
+                      href={p.live ? pageHref(plantPath) : "#contact"}
                       className="pd-card-link"
                       onClick={p.live ? undefined : () => selectInquiryOption(p.name)}
                     >

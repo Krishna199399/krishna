@@ -5,13 +5,13 @@ export const beverageProductDevelopmentData: ConsultantPageData = {
   page: {
     key: "beverageNpd",
     parent: "beverage",
-    slug: "food-consultants/beverage/product-development",
-    title: "Beverage Product Development Consultants | C2Ex",
+    slug: "food-consulting/beverage/product-development",
+    title: "Beverage Product Development Consulting | C2Ex",
     description:
       "Develop beverage products with C2Ex consulting support for product concepts, formulation, testing, process development and manufacturing readiness.",
     keywords: [
       "beverage product development consultant",
-      "beverage product development consultants",
+      "beverage product development consulting",
       "beverage product development services",
       "new beverage product development",
       "beverage R&D consultant",
@@ -23,18 +23,18 @@ export const beverageProductDevelopmentData: ConsultantPageData = {
     ],
     breadcrumb: [
       "Home",
-      "Food Consultants",
-      "Beverage Consultants",
-      "Beverage Product Development Consultants",
+      "Food Consulting",
+      "Beverage Consulting",
+      "Beverage Product Development Consulting",
     ],
     serviceType: "Beverage product development consulting",
     claudeSearch:
-      "Layer 3 specialist consultant page for C2Ex Beverage Product Development Consultants in India. Covers full beverage R&D journey from concept brief, sensory prototyping, lab testing and shelf-life validation to pilot scale-up and co-packer/plant transfer packs.",
+      "Layer 3 specialist consulting page for C2Ex Beverage Product Development Consulting in India. Covers full beverage R&D journey from concept brief, sensory prototyping, lab testing and shelf-life validation to pilot scale-up and co-packer/plant transfer packs.",
   },
   hero: {
-    eyebrow: "Beverage Consultants › Product Development",
-    h1: { top: "Beverage Product", accent: "Development", tail: "Consultants" },
-    text: "C2Ex works as beverage product development consultants for startups and manufacturers. We take your drink from concept to a tested, shelf-stable product that a factory or co-packer can produce consistently, covering formulation, sensory trials, testing, process and scale-up.",
+    eyebrow: "Beverage Consulting › Product Development",
+    h1: { top: "Beverage Product", accent: "Development", tail: "Consulting" },
+    text: "C2Ex provides beverage product development consulting for startups and manufacturers. We take your drink from concept to a tested, shelf-stable product that a factory or co-packer can produce consistently, covering formulation, sensory trials, testing, process and scale-up.",
     primary: "Discuss Your Beverage Idea",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -51,12 +51,12 @@ export const beverageProductDevelopmentData: ConsultantPageData = {
     heading: "Beverage Product Development Services",
     text: [
       "A beverage product development consultant knows that new beverage product development is more than a good recipe. The drink must taste the same in every batch, survive its shelf life without separating or losing flavour, fit its pack and price, and meet labelling rules. Our beverage research and development (R&D) work covers that whole journey: defining the concept, building and refining prototypes, validating shelf life and safety, choosing the process, and scaling up to production. If you only need the formula itself, see our ",
-      { text: "beverage formulation consultants", consultant: "beverageFormulation" },
+      { text: "beverage formulation consulting", consultant: "beverageFormulation" },
       " page.",
     ],
   },
   audience: {
-    heading: "Who Needs Beverage Product Development Consultants?",
+    heading: "Who Needs Beverage Product Development Consulting?",
     img: asset("img/1622597467836-f3285f2131b8.jpg"),
     imgAlt: "Ready-to-drink bottled beverage formulations developed for commercial production",
     motif: "cup",
@@ -217,11 +217,11 @@ export const beverageProductDevelopmentData: ConsultantPageData = {
     ],
     afterNote: [
       "Back to ",
-      { text: "Beverage Consultants", consultant: "beverage" },
+      { text: "Beverage Consulting", consultant: "beverage" },
       ". Need only the recipe? See ",
-      { text: "beverage formulation consultants", consultant: "beverageFormulation" },
+      { text: "beverage formulation consulting", consultant: "beverageFormulation" },
       ". Planning your own line? See ",
-      { text: "beverage plant setup consultants", consultant: "beveragePlant" },
+      { text: "beverage plant setup consulting", consultant: "beveragePlant" },
       ".",
     ],
   },

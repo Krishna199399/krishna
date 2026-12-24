@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const dairyProcessingData: TurnkeyPlantData = {
   page: {
-    slug: "dairy-processing-plant-setup",
-    plantCode: "PLANT 06",
+    slug: "turnkey-food-plant-setup/dairy-processing-plant-setup",
+    plantCode: "PLANT 24",
     categoryLabel: "Dairy & Frozen",
     breadcrumbTitle: "Dairy Processing Plant",
     metaTitle: "Dairy Processing Plant Setup: Cost & Machinery - C2Ex",
@@ -169,6 +169,13 @@ export const dairyProcessingData: TurnkeyPlantData = {
     split: 3,
     body: "Milk is 70–80% of your running cost, so procurement price and quality decide profit. Other drivers are packaging, power, fuel and distribution. A 5,000 LPD plant typically needs 12–20 people across shifts.",
   },
+  locations: {
+    heading: "Where to Set Up a Dairy Processing Plant in India",
+    split: 6,
+    body: [
+      "A dairy plant must sit inside a strong milk-collection area. States worth comparing include Gujarat, Uttar Pradesh, Rajasthan, Punjab, Maharashtra and Karnataka. Each state page lists raw materials, food parks and schemes.",
+    ],
+  },
   licences: {
     heading: "Licences and Approvals",
     split: 2,
@@ -214,17 +221,16 @@ export const dairyProcessingData: TurnkeyPlantData = {
         { text: "bankable DPR", to: "dpr" },
       ],
       [
-        "Plant sizing, layout and machinery through our ",
-        { text: "dairy plant setup service", to: "dairy" },
+        "Plant sizing, layout and machinery through ",
+        { text: "food processing plant setup", to: "plant" },
       ],
       [
         "Product development for paneer, curd, ghee and flavoured milk",
       ],
       [
         { text: "Turnkey project execution", to: "turnkey" },
-        ", with ",
-        { text: "dairy consultants", consultant: "dairy" },
-        " guiding each stage",
+        " and support with ",
+        { text: "schemes and subsidies", to: "schemes" },
       ],
     ],
     note: "Vendors supply machinery and civil work; we plan, coordinate and check.",
@@ -270,23 +276,23 @@ export const dairyProcessingData: TurnkeyPlantData = {
     relatedPlants: [
       {
         label: "Ice cream plant",
-        slug: "ice-cream-plant-setup",
+        slug: "turnkey-food-plant-setup/ice-cream-plant-setup",
         img: asset("img/1556911220-e15b29be8c8f.jpg"),
         icon: "cup",
         live: true,
       },
       {
-        label: "Functional beverage plant",
-        slug: "functional-beverage-plant-setup",
-        img: asset("img/1622597467836-f3285f2131b8.jpg"),
+        label: "RTD beverage plant",
+        slug: "turnkey-food-plant-setup/rtd-beverage-plant-setup",
+        img: asset("img/1544145945-f90425340c7e.jpg"),
         icon: "bottle",
         live: true,
       },
       {
-        label: "Frozen food plant",
-        slug: "frozen-food-plant-setup",
-        img: asset("img/1586528116311-ad8dd3c8310d.jpg"),
-        icon: "carton",
+        label: "Spray drying plant",
+        slug: "turnkey-food-plant-setup/spray-drying-plant-setup",
+        img: asset("img/1603909223429-69bb7101f420.jpg"),
+        icon: "flask",
         live: true,
       },
     ],

@@ -4,31 +4,31 @@ import type { ConsultantPageData } from "./types";
 export const essentialOilsExtractsData: ConsultantPageData = {
   page: {
     key: "essentialOil",
-    slug: "food-consultants/essential-oils-extracts",
-    title: "Essential Oil & Extract Consultants | C2Ex Consulting",
+    slug: "food-consulting/essential-oils-extracts",
+    title: "Essential Oil & Extract Consulting | C2Ex Consulting",
     description:
       "C2Ex supports essential oil and extract processing projects with technical consulting, extraction plant planning, feasibility and project development.",
     keywords: [
       "essential oil consultant",
-      "essential oil consultants",
-      "essential oil extraction consultants",
-      "essential oil processing consultants",
-      "essential oil manufacturing consultants",
-      "essential oil plant consultants",
-      "extraction process consultants",
-      "botanical extract processing consultants",
-      "natural extract processing consultants",
-      "oleoresin extraction consultants",
+      "essential oil consulting",
+      "essential oil extraction consulting",
+      "essential oil processing consulting",
+      "essential oil manufacturing consulting",
+      "essential oil plant consulting",
+      "extraction process consulting",
+      "botanical extract processing consulting",
+      "natural extract processing consulting",
+      "oleoresin extraction consulting",
     ],
-    breadcrumb: ["Home", "Food Consultants", "Essential Oil & Extract Consultants"],
+    breadcrumb: ["Home", "Food Consulting", "Essential Oil & Extract Consulting"],
     serviceType: "Essential oil and extract processing consulting",
     claudeSearch:
-      "Layer 2 essential oil and extract consulting page for C2Ex Consultants in India. Covers crop and yield assessment, steam distillation, cold press, solvent and CO₂ extraction, GC-MS testing, plant planning, DPR and turnkey project execution.",
+      "Layer 2 essential oil and extract consulting page for C2Ex Consulting in India. Covers crop and yield assessment, steam distillation, cold press, solvent and CO₂ extraction, GC-MS testing, plant planning, DPR and turnkey project execution.",
   },
   hero: {
-    eyebrow: "Food Consultants › Essential Oils & Extracts",
-    h1: { top: "Essential Oil & Extract", accent: "Consultants", tail: "for Processing Projects" },
-    text: "C2Ex works as essential oil consultants for growers, Farmer Producer Organisations (FPOs) and investors planning extraction projects. We assess your raw material, choose the right extraction method, plan the distillation or extraction unit and help you reach buyers with oil that meets their quality specifications.",
+    eyebrow: "Food Consulting › Essential Oils & Extracts",
+    h1: { top: "Essential Oil & Extract", accent: "Consulting", tail: "for Processing Projects" },
+    text: "C2Ex provides essential oil consulting for growers, Farmer Producer Organisations (FPOs) and investors planning extraction projects. We assess your raw material, choose the right extraction method, plan the distillation or extraction unit and help you reach buyers with oil that meets their quality specifications.",
     primary: "Discuss Your Project",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -45,11 +45,11 @@ export const essentialOilsExtractsData: ConsultantPageData = {
     heading: "Essential Oil and Extract Consulting Services",
     // [Team] editorial confirmation note omitted cleanly from published body.
     text: [
-      "Essential oil profit depends on three links: a steady supply of the right raw material, an extraction method that gives good yield and quality for that material, and buyers who trust your oil's purity. Weakness in any one link breaks the project. A still sized for peak harvest stands idle for months. A method chosen for low cost damages a delicate oil. As essential oil extraction consultants and essential oil processing consultants, C2Ex plans all three links together, from crop and yield assessment to plant design, quality testing and market entry. Our scope covers steam-distilled and cold-pressed oils and selected solvent and CO₂ extraction projects.",
+      "Essential oil profit depends on three links: a steady supply of the right raw material, an extraction method that gives good yield and quality for that material, and buyers who trust your oil's purity. Weakness in any one link breaks the project. A still sized for peak harvest stands idle for months. A method chosen for low cost damages a delicate oil. Through essential oil extraction consulting and essential oil processing consulting, C2Ex plans all three links together, from crop and yield assessment to plant design, quality testing and market entry. Our scope covers steam-distilled and cold-pressed oils and selected solvent and CO₂ extraction projects.",
     ],
   },
   audience: {
-    heading: "Who Needs Essential Oil Consultants?",
+    heading: "Who Needs Essential Oil Consulting?",
     img: asset("img/1608571423902-eed4a5ad8108.jpg"),
     imgAlt: "Essential oil dropper bottle and aromatic botanicals",
     motif: "drop",
@@ -67,7 +67,7 @@ export const essentialOilsExtractsData: ConsultantPageData = {
       },
       {
         who: "Aromatherapy, cosmetic and wellness brands",
-        text: "wanting their own oil supply, or natural extract processing consultants for a specific ingredient.",
+        text: "wanting their own oil supply, or natural extract processing consulting for a specific ingredient.",
         icon: "drop",
       },
       {
@@ -98,7 +98,7 @@ export const essentialOilsExtractsData: ConsultantPageData = {
         title: "Extraction Process and Technology Planning",
         // Omitted "Botanical extract processing consultants on our team handle selected herb and spice extracts [Verify scope]." pending scope confirmation.
         text: [
-          "Steam distillation for most herbs, leaves and spices; cold press for citrus peels and seeds; solvent or supercritical CO₂ extraction for delicate flowers and premium extracts. As extraction process consultants, we fix batch cycle, yields, energy use and quality parameters, and run trial distillations where needed. See ",
+          "Steam distillation for most herbs, leaves and spices; cold press for citrus peels and seeds; solvent or supercritical CO₂ extraction for delicate flowers and premium extracts. Through extraction process consulting, we fix batch cycle, yields, energy use and quality parameters, and run trial distillations where needed. See ",
           { text: "process development", to: "process" },
           ".",
         ],
@@ -107,7 +107,7 @@ export const essentialOilsExtractsData: ConsultantPageData = {
         icon: "factory",
         title: "Essential Oil Plant Setup and Machinery",
         text: [
-          "Working as essential oil plant consultants and essential oil manufacturing consultants, we plan stills, boilers, condensers, separators, storage and filling, plus pressure vessels and solvent recovery where needed. See ",
+          "Through essential oil plant consulting and essential oil manufacturing consulting, we plan stills, boilers, condensers, separators, storage and filling, plus pressure vessels and solvent recovery where needed. See ",
           { text: "essential oil extraction plant setup", to: "essentialOil" },
           " and ",
           { text: "machine design", to: "machine" },
@@ -223,9 +223,9 @@ export const essentialOilsExtractsData: ConsultantPageData = {
       },
     ],
     alsoSee: [
-      { label: "Food Consultants", key: "food" },
-      { label: "Agro-processing Consultants", key: "agro" },
-      { label: "Nutraceutical Consultants", key: "nutraceutical" },
+      { label: "Food Consulting", key: "food" },
+      { label: "Agro-processing Consulting", key: "agro" },
+      { label: "Nutraceutical Consulting", key: "nutraceutical" },
     ],
   },
   trust: {
@@ -244,9 +244,9 @@ export const essentialOilsExtractsData: ConsultantPageData = {
     ],
   },
   faqs: {
-    heading: "Frequently Asked Questions About Essential Oil Consultants",
+    heading: "Frequently Asked Questions About Essential Oil Consulting",
     eyebrow: "Questions clients ask",
-    title: ["Frequently Asked Questions", "About Essential Oil Consultants"],
+    title: ["Frequently Asked Questions", "About Essential Oil Consulting"],
     items: [
       {
         q: "What does an essential oil consultant do?",

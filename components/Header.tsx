@@ -3,15 +3,110 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll, useSpring } from "motion/react";
 import { nav } from "@/lib/content";
-import { BEVERAGE_SPECIALISTS, CONSULTANT_SPECIALTIES, CORE_CONSULTANT } from "@/lib/consultants/catalog";
-import { asset, consultants, pageHref, serviceGroups, services } from "@/lib/site";
+import {
+  asset,
+  consultantGroups,
+  consultants,
+  pageHref,
+  serviceGroups,
+  services,
+  type MotifName,
+} from "@/lib/site";
+import { plantCategories, plantFilters, type PlantCategoryKey } from "@/lib/plantDirectory";
 import { Motif } from "./Motifs";
 import { Arrow, ease } from "./motion";
 
 const servicesHubHref = pageHref("services");
-const consultantsHubHref = pageHref("consultants");
+const consultantsHubHref = pageHref("consulting");
 const plantSetupHref = pageHref("turnkey-food-plant-setup");
 const consultantsSegHref = pageHref(consultants.food.path, "#segments");
+
+type MegaMenuConfig = {
+  id: "services" | "consultants" | "turnkey";
+  label: string;
+  hubHref: string;
+  eyebrow: string;
+  heading: string;
+  allLabel: string;
+  groups: {
+    label: string;
+    items: { key: string; name: string; href: string; live: boolean; icon: MotifName }[];
+  }[];
+};
+
+const plantSectorFilters = plantFilters.filter(
+  (f): f is { key: Exclude<PlantCategoryKey, "all">; label: string; icon: MotifName } => f.key !== "all"
+);
+
+const MEGA_MENUS: MegaMenuConfig[] = [
+  {
+    id: "services",
+    label: "Services",
+    hubHref: servicesHubHref,
+    eyebrow: "24 Consulting Services",
+    heading: "From opportunity research to turnkey execution",
+    allLabel: "All services",
+    groups: serviceGroups.map((g) => ({
+      label: g.label,
+      items: g.items.map((k) => {
+        const s = services[k];
+        return {
+          key: k,
+          name: s.name,
+          href: s.live ? pageHref(s.path) : servicesHubHref,
+          live: s.live,
+          icon: s.icon,
+        };
+      }),
+    })),
+  },
+  {
+    id: "consultants",
+    label: "Consulting",
+    hubHref: consultantsHubHref,
+    eyebrow: "10 Consulting Practices",
+    heading: "From multi-sector overview to sector & beverage specialists",
+    allLabel: "All consulting",
+    groups: consultantGroups.map((g) => ({
+      label: g.label,
+      items: g.items.map((k) => {
+        const c = consultants[k];
+        return {
+          key: k,
+          name: c.name,
+          href: c.live ? pageHref(c.path) : consultantsSegHref,
+          live: c.live,
+          icon: c.icon,
+        };
+      }),
+    })),
+  },
+  {
+    id: "turnkey",
+    label: "Turnkey Solutions",
+    hubHref: plantSetupHref,
+    eyebrow: "24 Turnkey Plant Guides",
+    heading: "From concept and capacity planning to commercial plant setup",
+    allLabel: "All turnkey solutions",
+    groups: plantSectorFilters.map((f) => ({
+      label: f.label,
+      items: plantCategories
+        .filter((p) => p.key === f.key)
+        .map((p) => {
+          const plantPath = p.slug.startsWith("turnkey-food-plant-setup/")
+            ? p.slug
+            : `turnkey-food-plant-setup/${p.slug}`;
+          return {
+            key: p.slug,
+            name: p.name,
+            href: p.live ? pageHref(plantPath) : plantSetupHref,
+            live: Boolean(p.live),
+            icon: p.icon,
+          };
+        }),
+    })),
+  },
+];
 
 export function BrandMark({ full = false }: { full?: boolean }) {
   return (
@@ -29,13 +124,18 @@ export function BrandMark({ full = false }: { full?: boolean }) {
 /** `home` = rendered on the homepage; elsewhere, section links point back to it. */
 export default function Header({ home = true }: { home?: boolean }) {
   const to = (h: string) => (home ? h : pageHref("", h));
-  const links = [{ label: "Services", href: servicesHubHref }, { label: "Consultants", href: consultantsHubHref }, ...nav.map((l) => ({ ...l, href: to(l.href) }))];
+  const links = [
+    { label: "Services", href: servicesHubHref },
+    { label: "Consulting", href: consultantsHubHref },
+    { label: "Turnkey Solutions", href: plantSetupHref },
+    ...nav.map((l) => ({ ...l, href: to(l.href) })),
+  ];
   const { scrollY, scrollYProgress } = useScroll();
   const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 24 });
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
-  const [activeMenu, setActiveMenu] = useState<"services" | "consultants" | null>(null);
+  const [activeMenu, setActiveMenu] = useState<"services" | "consultants" | "turnkey" | null>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const clearCloseTimer = () => {
@@ -44,7 +144,7 @@ export default function Header({ home = true }: { home?: boolean }) {
       closeTimer.current = null;
     }
   };
-  const openMenu = (which: "services" | "consultants") => {
+  const openMenu = (which: "services" | "consultants" | "turnkey") => {
     clearCloseTimer();
     setActiveMenu(which);
   };
@@ -65,9 +165,6 @@ export default function Header({ home = true }: { home?: boolean }) {
     setHidden(y > 400 && y > prev && !open && !activeMenu);
   });
 
-  const svcOpen = activeMenu === "services";
-  const conOpen = activeMenu === "consultants";
-
   return (
     <motion.header
       className={`site-header${scrolled ? " is-scrolled" : ""}`}
@@ -77,192 +174,83 @@ export default function Header({ home = true }: { home?: boolean }) {
       <div className="wrap nav">
         <a href={home ? "#top" : pageHref("")} aria-label="C2Ex Consulting home"><BrandMark /></a>
         <nav className="nav-links" aria-label="Main navigation">
-          <div
-            className="nav-dd-wrap"
-            onMouseEnter={() => openMenu("services")}
-            onMouseLeave={scheduleClose}
-            onBlur={(e) => {
-              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) closeNow();
-            }}
-            onKeyDown={(e) => {
-              if (e.key === "Escape") closeNow();
-            }}
-          >
-            <a
-              href={servicesHubHref}
-              className={`nav-dd-trigger${svcOpen ? " open" : ""}`}
-              aria-expanded={svcOpen}
-              onFocus={() => openMenu("services")}
-            >
-              <span>Services</span>
-            </a>
-            <AnimatePresence>
-              {svcOpen && (
-                <motion.div
-                  className="nav-dd"
-                  onMouseEnter={() => openMenu("services")}
-                  onMouseLeave={scheduleClose}
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 6 }}
-                  transition={{ duration: 0.2, ease }}
+          {MEGA_MENUS.map((menu) => {
+            const isOpen = activeMenu === menu.id;
+            return (
+              <div
+                key={menu.id}
+                className="nav-dd-wrap"
+                onMouseEnter={() => openMenu(menu.id)}
+                onMouseLeave={scheduleClose}
+                onBlur={(e) => {
+                  if (!e.currentTarget.contains(e.relatedTarget as Node | null)) closeNow();
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape") closeNow();
+                }}
+              >
+                <a
+                  href={menu.hubHref}
+                  className={`nav-dd-trigger${isOpen ? " open" : ""}`}
+                  aria-expanded={isOpen}
+                  onFocus={() => openMenu(menu.id)}
                 >
-                  <div className="nav-dd-inner">
-                    <div className="nav-dd-head">
-                      <div>
-                        <small>24 Consulting Services</small>
-                        <strong>From opportunity research to turnkey execution</strong>
-                      </div>
-                      <a href={servicesHubHref} className="text-link" onClick={closeNow}>
-                        All services <Arrow />
-                      </a>
-                    </div>
-                    <div className="nav-dd-grid">
-                      {serviceGroups.map((g) => (
-                        <div key={g.label} className="nav-dd-col">
-                          <span className="nav-dd-group">{g.label}</span>
-                          <ul>
-                            {g.items.map((k) => {
-                              const s = services[k];
-                              return (
-                                <li key={k}>
-                                  <a
-                                    href={s.live ? pageHref(s.path) : servicesHubHref}
-                                    className={s.live ? "live" : ""}
-                                    onClick={closeNow}
-                                  >
-                                    <Motif name={s.icon} size={15} strokeWidth={2} />
-                                    <span>{s.name}</span>
-                                  </a>
-                                </li>
-                              );
-                            })}
-                          </ul>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-          <div
-            className="nav-dd-wrap"
-            onMouseEnter={() => openMenu("consultants")}
-            onMouseLeave={scheduleClose}
-            onBlur={(e) => {
-              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) closeNow();
-            }}
-            onKeyDown={(e) => {
-              if (e.key === "Escape") closeNow();
-            }}
-          >
-            <a
-              href={consultantsHubHref}
-              className={`nav-dd-trigger${conOpen ? " open" : ""}`}
-              aria-expanded={conOpen}
-              onFocus={() => openMenu("consultants")}
-            >
-              <span>Consultants</span>
-            </a>
-            <AnimatePresence>
-              {conOpen && (
-                <motion.div
-                  className="nav-dd nav-dd--compact"
-                  onMouseEnter={() => openMenu("consultants")}
-                  onMouseLeave={scheduleClose}
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 6 }}
-                  transition={{ duration: 0.2, ease }}
-                >
-                  <div className="nav-dd-inner">
-                    <div className="nav-dd-head">
-                      <div>
-                        <small>All 10 Consultant Practices · Overview, 6 Sectors &amp; 3 Beverage Specialists</small>
-                        <strong>Choose a multi-sector overview, industry sector or beverage specialist</strong>
-                      </div>
-                      <a href={consultantsHubHref} className="text-link" onClick={closeNow}>
-                        All Consultants <Arrow />
-                      </a>
-                    </div>
-                    {(() => {
-                      const core = consultants[CORE_CONSULTANT.key];
-                      return (
-                        <a
-                          href={pageHref(core.path)}
-                          className="nav-dd-seg nav-dd-core live"
-                          onClick={closeNow}
-                        >
-                          <span className="nav-dd-seg-main">
-                            <span className="nav-dd-seg-icon">
-                              <Motif name={core.icon} size={18} strokeWidth={1.8} />
-                            </span>
-                            <span className="nav-dd-seg-copy">
-                              <strong>{core.name}</strong>
-                              <small>{CORE_CONSULTANT.summary}</small>
-                            </span>
-                          </span>
-                          <span className="nav-dd-badge">{CORE_CONSULTANT.badge}</span>
-                        </a>
-                      );
-                    })()}
-                    <div className="nav-dd-segs">
-                      {CONSULTANT_SPECIALTIES.map(({ key, summary }) => {
-                        const c = consultants[key];
-                        return (
-                          <a
-                            key={key}
-                            href={c.live ? pageHref(c.path) : consultantsSegHref}
-                            className={`nav-dd-seg${c.live ? " live" : ""}`}
-                            onClick={closeNow}
-                          >
-                            <span className="nav-dd-seg-icon">
-                              <Motif name={c.icon} size={18} strokeWidth={1.8} />
-                            </span>
-                            <span className="nav-dd-seg-copy">
-                              <strong>{c.name}</strong>
-                              <small>{summary}</small>
-                            </span>
+                  <span>{menu.label}</span>
+                </a>
+                <AnimatePresence>
+                  {isOpen && (
+                    <motion.div
+                      className="nav-dd"
+                      onMouseEnter={() => openMenu(menu.id)}
+                      onMouseLeave={scheduleClose}
+                      initial={{ opacity: 0, y: 6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 6 }}
+                      transition={{ duration: 0.2, ease }}
+                    >
+                      <div className="nav-dd-inner">
+                        <div className="nav-dd-head">
+                          <div>
+                            <small>{menu.eyebrow}</small>
+                            <strong>{menu.heading}</strong>
+                          </div>
+                          <a href={menu.hubHref} className="text-link" onClick={closeNow}>
+                            {menu.allLabel} <Arrow />
                           </a>
-                        );
-                      })}
-                    </div>
-                    <div className="nav-dd-sub">
-                      <span className="nav-dd-group">Beverage Specialist Consultants</span>
-                      <div className="nav-dd-specs">
-                        {BEVERAGE_SPECIALISTS.map(({ key, summary }) => {
-                          const c = consultants[key];
-                          return (
-                            <a
-                              key={key}
-                              href={c.live ? pageHref(c.path) : consultantsSegHref}
-                              className={`nav-dd-seg${c.live ? " live" : ""}`}
-                              onClick={closeNow}
-                            >
-                              <span className="nav-dd-seg-icon">
-                                <Motif name={c.icon} size={17} strokeWidth={1.8} />
-                              </span>
-                              <span className="nav-dd-seg-copy">
-                                <strong>{c.name}</strong>
-                                <small>{summary}</small>
-                              </span>
-                            </a>
-                          );
-                        })}
+                        </div>
+                        <div className="nav-dd-grid">
+                          {menu.groups.map((g) => (
+                            <div key={g.label} className="nav-dd-col">
+                              <span className="nav-dd-group">{g.label}</span>
+                              <ul>
+                                {g.items.map((item) => (
+                                  <li key={item.key}>
+                                    <a
+                                      href={item.href}
+                                      className={item.live ? "live" : ""}
+                                      onClick={closeNow}
+                                    >
+                                      <Motif name={item.icon} size={15} strokeWidth={2} />
+                                      <span>{item.name}</span>
+                                    </a>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          ))}
+                        </div>
                       </div>
-                    </div>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-          {links.slice(2).map((l) => (
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            );
+          })}
+          {links.slice(3).map((l) => (
             <a key={l.href} href={l.href}><span>{l.label}</span></a>
           ))}
         </nav>
         <div className="nav-actions">
-          <a className="btn btn-line nav-pill-btn" href={plantSetupHref}>Plant Setup</a>
           <a className="btn btn-dark nav-cta" href="#contact">Discuss your project <Arrow /></a>
         </div>
         <button className={`menu-toggle${open ? " open" : ""}`} aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}>
@@ -279,7 +267,7 @@ export default function Header({ home = true }: { home?: boolean }) {
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.35, ease }}
           >
-            {[links[0], links[1], { label: "Plant Setup", href: plantSetupHref }, ...links.slice(2), { label: "Contact", href: "#contact" }].map((l, i) => (
+            {[...links, { label: "Contact", href: "#contact" }].map((l, i) => (
               <motion.a
                 key={l.href}
                 href={l.href}

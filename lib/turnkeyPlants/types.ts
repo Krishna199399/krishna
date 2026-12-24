@@ -25,8 +25,9 @@ export type TurnkeyPlantData = {
     heading: string;
     split: number;
     intro?: string;
-    items: { name: string; desc: string }[];
-    closingNote: string;
+    items?: { name: string; desc: string }[];
+    subSections?: { heading: string; body: string }[];
+    closingNote?: string;
   };
   configurations: {
     heading: string;
@@ -74,6 +75,11 @@ export type TurnkeyPlantData = {
     heading: string;
     split: number;
     body: string;
+  };
+  locations?: {
+    heading: string;
+    split: number;
+    body: Rich;
   };
   licences: {
     heading: string;

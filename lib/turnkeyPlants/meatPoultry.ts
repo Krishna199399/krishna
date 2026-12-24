@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const meatPoultryData: TurnkeyPlantData = {
   page: {
-    slug: "meat-poultry-processing-plant-setup",
-    plantCode: "PLANT 22",
+    slug: "turnkey-food-plant-setup/meat-poultry-processing-plant-setup",
+    plantCode: "PLANT 19",
     categoryLabel: "Other Industries",
     breadcrumbTitle: "Meat & Poultry Processing Plant",
     metaTitle: "Meat & Poultry Processing Plant Setup: Cost - C2Ex",
@@ -64,19 +64,19 @@ export const meatPoultryData: TurnkeyPlantData = {
     rows: [
       {
         tier: "Small-scale",
-        capacity: "500–1,000 birds/hour or 1–2 tonnes/day processed",
+        capacity: "100–250 birds/hour (or 100–200 kg/hour)",
         basis: "1 shift, semi-automatic line",
         bestFor: "Regional retail brands",
       },
       {
         tier: "Medium-scale",
-        capacity: "2,000–5,000 birds/hour",
+        capacity: "500–1,000 birds or kg/hour",
         basis: "2 shifts, automatic evisceration, air chilling",
         bestFor: "Integrators, QSR suppliers",
       },
       {
         tier: "Large-scale",
-        capacity: "10,000 birds/hour and above",
+        capacity: "2,000 birds/hour and above",
         basis: "Fully automated, further-processing lines",
         bestFor: "Large integrators, exporters",
       },
@@ -90,9 +90,9 @@ export const meatPoultryData: TurnkeyPlantData = {
     intro: "Indicative project investment, excluding land:",
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
-      { tier: "Small-scale", amount: "₹1–3 crore" },
-      { tier: "Medium-scale", amount: "₹10–30 crore" },
-      { tier: "Large-scale", amount: "₹50–150 crore onwards" },
+      { tier: "Small-scale", amount: "₹1–2 crore" },
+      { tier: "Medium-scale", amount: "₹3–10 crore" },
+      { tier: "Large-scale", amount: "₹15–20 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -162,6 +162,13 @@ export const meatPoultryData: TurnkeyPlantData = {
     split: 3,
     body: "Live birds or carcasses are the largest cost, followed by power, refrigeration, packaging and labour. By-products like feathers and offal can be rendered into meal. A small plant typically needs 25–40 people per shift.",
   },
+  locations: {
+    heading: "Where to Set Up a Meat & Poultry Processing Plant in India",
+    split: 5,
+    body: [
+      "Plants should sit close to poultry and livestock clusters and city markets. States worth comparing include Telangana, Andhra Pradesh, Maharashtra, Haryana and Tamil Nadu. Each state page lists raw materials, food parks and schemes.",
+    ],
+  },
   licences: {
     heading: "Licences and Approvals",
     split: 2,
@@ -230,7 +237,7 @@ export const meatPoultryData: TurnkeyPlantData = {
     items: [
       {
         q: "How much does a small poultry processing plant cost?",
-        a: "A small semi-automatic plant processing 500–1,000 birds per hour typically needs ₹1–3 crore excluding land. Refrigeration, ETP and automation drive the range. A DPR confirms the figure for your site.",
+        a: "A small semi-automatic plant processing 100–250 birds per hour typically needs ₹1–2 crore excluding land. Refrigeration, ETP and automation drive the range. A DPR confirms the figure for your site.",
       },
       {
         q: "What approvals does a meat plant need?",
@@ -278,10 +285,10 @@ export const meatPoultryData: TurnkeyPlantData = {
         live: true,
       },
       {
-        label: "RTE and RTC food plant",
-        slug: "rte-rtc-food-plant-setup",
-        img: asset("img/1547592180-85f173990554.jpg"),
-        icon: "crate",
+        label: "Animal feed plant",
+        slug: "turnkey-food-plant-setup/animal-feed-plant-setup",
+        img: asset("img/1574323347407-f5e1ad6d020b.jpg"),
+        icon: "wheat",
         live: true,
       },
     ],

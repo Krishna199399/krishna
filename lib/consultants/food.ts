@@ -5,23 +5,23 @@ import { asset, type ConsultantKey, type MotifName, type Rich, type ServiceKey }
 const img = (id: string) => asset(`img/${id}.jpg`);
 
 export const page = {
-  slug: "food-consultants",
-  title: "Food Consultants in India | C2Ex Consulting",
+  slug: "food-consulting",
+  title: "Food Consulting in India | C2Ex Consulting",
   description:
-    "Looking for food consultants? C2Ex supports food businesses with market research, feasibility, product development, manufacturing and project consulting.",
+    "Looking for food consulting? C2Ex supports food businesses with market research, feasibility, product development, manufacturing and project consulting.",
   keywords: [
-    "food consultant", "food consultants", "food consultant in India", "food and beverage consultant",
+    "food consultant", "food consulting", "food consultant in India", "food and beverage consultant",
     "food business consultant", "food industry consultant", "food consultancy services",
   ],
-  breadcrumb: ["Home", "Food Consultants"],
+  breadcrumb: ["Home", "Food Consulting"],
 };
 
 // 1 · Hero
 export const hero = {
-  eyebrow: "Food Consultants",
+  eyebrow: "Food Consulting",
   eyebrowTail: "Food, beverage, dairy, nutraceutical and agri-processing",
-  h1: { top: "Food Consultants", accent: "for Food & Beverage", tail: "Businesses" },
-  text: "C2Ex is a team of food consultants for entrepreneurs, startups and manufacturers in India. We help you choose the right business, develop the product, plan the plant and complete the project, with food technologists, engineers and finance specialists working as one team.",
+  h1: { top: "Food Consulting", accent: "for Food & Beverage", tail: "Businesses" },
+  text: "C2Ex is a food consulting team for entrepreneurs, startups and manufacturers in India. We help you choose the right business, develop the product, plan the plant and complete the project, with food technologists, engineers and finance specialists working as one team.",
   primary: "Discuss Your Requirement",
   secondary: "WhatsApp an Expert",
 };
@@ -59,7 +59,7 @@ export const scope = {
 
 // 3 · Audience
 export const audience = {
-  heading: "Who Needs Food Consultants?",
+  heading: "Who Needs Food Consulting?",
   intro: "Clients usually come to us at a decision point:",
   img: img("1610348725531-843dff563e2c"),
   items: [
@@ -78,43 +78,43 @@ export const audience = {
 export const segments = {
   heading: "Food Industry Segments Covered",
   intro:
-    "Food is not one industry. A dairy plant, a beverage line and an essential oil unit have very different processes, risks and rules. Our food industry consultants work in six segments, so you get a food sector consultant who already knows your category. Choose the one closest to your project to see the consulting support that applies to it. Each segment page explains its own challenges, process and related services in more detail.",
+    "Food is not one industry. A dairy plant, a beverage line and an essential oil unit have very different processes, risks and rules. Our food industry consulting spans six segments, so you get a food sector specialist who already knows your category. Choose the one closest to your project to see the consulting support that applies to it. Each segment page explains its own challenges, process and related services in more detail.",
   items: [
     {
       key: "processing", tags: ["RTE & RTC", "Snacks", "Bakery", "Spices", "Mills", "Frozen"],
       img: img("1565608087341-404b25492fee"), alt: "Cooks preparing food on a commercial production line",
-      text: "For ready-to-eat (RTE) and ready-to-cook (RTC) foods, snacks, bakery, spices, flour and dal mills, and frozen foods. Our food manufacturing consultant team covers plant setup, process development, machinery, layout and production capacity, for new units and for running plants that need more output.",
-      link: "food processing consultants",
+      text: "For ready-to-eat (RTE) and ready-to-cook (RTC) foods, snacks, bakery, spices, flour and dal mills, and frozen foods. Our food manufacturing consulting covers plant setup, process development, machinery, layout and production capacity, for new units and for running plants that need more output.",
+      link: "food processing consulting",
     },
     {
       key: "beverage", tags: ["Juices", "RTD", "Functional", "Plant-based"],
       img: img("1622597467836-f3285f2131b8"), alt: "Bottled cold-pressed juices",
       text: "For juices, ready-to-drink (RTD) beverages, functional drinks and plant-based beverages. Covers beverage product development, formulation, shelf life and manufacturing plant setup, and links to three specialist pages for brands that already know exactly what they need.",
-      link: "beverage consultants",
+      link: "beverage consulting",
     },
     {
       key: "dairy", tags: ["Milk", "Paneer & curd", "Ghee", "Ice cream", "Milk powder"],
       img: img("1550583724-b2692b85b150"), alt: "Milk and dairy products",
       text: "For milk processing, paneer, curd, ghee, ice cream and milk powder. Covers dairy plant planning, product and process development, machinery, cold chain and licensing support, for dairy entrepreneurs, cooperatives and private processors.",
-      link: "dairy consultants",
+      link: "dairy consulting",
     },
     {
       key: "nutraceutical", tags: ["Protein blends", "Herbal", "Fortified", "Supplements"],
       img: img("1579722821273-0f6c7d44362f"), alt: "Functional food and nutraceutical ingredients",
       text: "For protein blends, herbal and functional products, fortified foods and health supplements. Covers formulation, ingredient selection, testing, licensing support and manufacturing planning, whether you make products yourself or through a contract manufacturer.",
-      link: "nutraceutical consultants",
+      link: "nutraceutical consulting",
     },
     {
       key: "essentialOil", tags: ["Steam-distilled", "Cold-pressed", "Extracts"],
       img: img("1608571423902-eed4a5ad8108"), alt: "Amber dropper bottle of essential oil",
       text: "For steam-distilled and cold-pressed essential oils and selected extracts. Covers raw-material and market assessment, choice of extraction technology, yield planning, and plant and machinery setup for processing projects.",
-      link: "essential oil and extract consultants",
+      link: "essential oil and extract consulting",
     },
     {
       key: "agro", tags: ["FPOs", "Primary processing", "Value addition", "By-products"],
       img: img("1500382017468-9049fed747ef"), alt: "Farmland with crops ready for processing",
       text: "For farmers, FPOs and agri businesses that want to add value to crops instead of selling raw produce. Covers opportunity selection, primary processing, value-added products, by-product use and scheme-linked project planning.",
-      link: "agro-processing consultants",
+      link: "agro-processing consulting",
     },
   ] as { key: ConsultantKey; tags: string[]; img: string; alt: string; text: string; link: string }[],
   // Industry segment dropdown in the form (section 9).
@@ -175,13 +175,13 @@ export const trust = {
 
 // 8 · FAQ
 export const faqs = {
-  heading: "Frequently Asked Questions About Food Consultants",
+  heading: "Frequently Asked Questions About Food Consulting",
   items: [
     { q: "What does a food consultant do?", a: "A food consultant helps a business make and execute decisions about food products and manufacturing. This includes choosing a business, research and feasibility, product development, licensing, plant design, funding and project management." },
-    { q: "When should a business hire food consultants?", a: "Hire food consultants before a major commitment: choosing a product, buying land or machinery, applying for a bank loan, launching a new product or expanding a plant. Early advice usually costs far less than fixing a wrong decision." },
+    { q: "When should a business engage food consulting?", a: "Engage food consulting before a major commitment: choosing a product, buying land or machinery, applying for a bank loan, launching a new product or expanding a plant. Early advice usually costs far less than fixing a wrong decision." },
     { q: "What types of food businesses can benefit from consulting?", a: "Food processing, beverages, dairy, nutraceuticals, essential oils and agri-processing businesses all benefit. Clients range from first-time entrepreneurs, startups and FPOs to established manufacturers adding new product lines, moving to their own plant or expanding capacity." },
-    { q: "Do food consultants help with manufacturing plant setup?", a: "Yes. C2Ex plans the process, layout, machinery, utilities and licences, prepares the DPR, supports funding, supervises installation and stays through trial production. See our food processing plant setup service for details." },
-    { q: "Can food consultants assist with product development and formulation?", a: "Yes. Our food technologists develop new recipes, improve existing products, match benchmark products through reverse formulation and validate shelf life with lab tests. We then scale the recipe so your factory or co-packer can produce it consistently." },
+    { q: "Does food consulting help with manufacturing plant setup?", a: "Yes. C2Ex plans the process, layout, machinery, utilities and licences, prepares the DPR, supports funding, supervises installation and stays through trial production. See our food processing plant setup service for details." },
+    { q: "Can food consulting assist with product development and formulation?", a: "Yes. Our food technologists develop new recipes, improve existing products, match benchmark products through reverse formulation and validate shelf life with lab tests. We then scale the recipe so your factory or co-packer can produce it consistently." },
     { q: "How can a business get started with C2Ex?", a: "Share your idea, product or project through the form or WhatsApp. A team member will call within one working day, understand your stage, budget and goal, and suggest the right first step before any fee is discussed." },
   ],
 };

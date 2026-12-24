@@ -5,36 +5,36 @@ export const beveragePlantSetupData: ConsultantPageData = {
   page: {
     key: "beveragePlant",
     parent: "beverage",
-    slug: "food-consultants/beverage/plant-setup",
-    title: "Beverage Plant Setup Consultants | C2Ex Consulting",
+    slug: "food-consulting/beverage/plant-setup",
+    title: "Beverage Plant Setup Consulting | C2Ex Consulting",
     description:
       "Plan a beverage manufacturing facility with C2Ex consulting for plant layout, machinery, capacity planning, feasibility and project execution.",
     keywords: [
       "beverage plant setup consultant",
-      "beverage plant consultants",
-      "beverage manufacturing plant consultants",
-      "beverage factory setup consultants",
-      "beverage processing plant consultants",
-      "beverage plant design consultants",
-      "beverage production line consultants",
-      "beverage manufacturing project consultants",
-      "beverage factory project consultants",
+      "beverage plant consulting",
+      "beverage manufacturing plant consulting",
+      "beverage factory setup consulting",
+      "beverage processing plant consulting",
+      "beverage plant design consulting",
+      "beverage production line consulting",
+      "beverage manufacturing project consulting",
+      "beverage factory project consulting",
       "beverage plant setup services",
     ],
     breadcrumb: [
       "Home",
-      "Food Consultants",
-      "Beverage Consultants",
-      "Beverage Plant Setup Consultants",
+      "Food Consulting",
+      "Beverage Consulting",
+      "Beverage Plant Setup Consulting",
     ],
     serviceType: "Beverage manufacturing plant setup consulting",
     claudeSearch:
-      "Layer 3 specialist consultant page for C2Ex Beverage Plant Setup Consultants in India. Covers beverage factory capacity planning, line engineering, utilities, machinery specifications, techno-economic feasibility, bankable DPR and execution.",
+      "Layer 3 specialist consulting page for C2Ex Beverage Plant Setup Consulting in India. Covers beverage factory capacity planning, line engineering, utilities, machinery specifications, techno-economic feasibility, bankable DPR and execution.",
   },
   hero: {
-    eyebrow: "Beverage Consultants › Plant Setup",
-    h1: { top: "Beverage Plant Setup", accent: "Consultants", tail: "for Manufacturing Projects" },
-    text: "C2Ex works as beverage plant setup consultants for investors and manufacturers. We plan the capacity, production lines, machinery, layout and utilities for a new beverage factory or expansion, test the numbers through feasibility and a Detailed Project Report (DPR), and support the project until production starts.",
+    eyebrow: "Beverage Consulting › Plant Setup",
+    h1: { top: "Beverage Plant Setup", accent: "Consulting", tail: "for Manufacturing Projects" },
+    text: "C2Ex provides beverage plant setup consulting for investors and manufacturers. We plan the capacity, production lines, machinery, layout and utilities for a new beverage factory or expansion, test the numbers through feasibility and a Detailed Project Report (DPR), and support the project until production starts.",
     primary: "Discuss Your Beverage Plant",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -50,20 +50,20 @@ export const beveragePlantSetupData: ConsultantPageData = {
     eyebrow: "Factory & Line Chain",
     heading: "Beverage Manufacturing Plant Setup Consulting",
     text: [
-      "A beverage factory is a chain of steps that must run at the same speed: water treatment, syrup or base preparation, processing, filling, capping, labelling and packing. If one machine is undersized, the whole line slows down. If the preservation route is chosen late, half the equipment may need to change. A beverage plant setup consultant has to plan the whole chain, not single machines. As beverage manufacturing plant consultants and beverage plant consultants, C2Ex starts with your products, packs and realistic sales volume, then designs the line, utilities and building around them. We also test whether the project makes financial sense before you commit, and support funding, approvals and installation. For detailed line options for juices and ready-to-drink (RTD) beverages, see our ",
+      "A beverage factory is a chain of steps that must run at the same speed: water treatment, syrup or base preparation, processing, filling, capping, labelling and packing. If one machine is undersized, the whole line slows down. If the preservation route is chosen late, half the equipment may need to change. A beverage plant setup consultant has to plan the whole chain, not single machines. Through beverage manufacturing plant consulting and beverage plant consulting, C2Ex starts with your products, packs and realistic sales volume, then designs the line, utilities and building around them. We also test whether the project makes financial sense before you commit, and support funding, approvals and installation. For detailed line options for juices and ready-to-drink (RTD) beverages, see our ",
       { text: "RTD beverage plant setup", to: "rtd" },
       " service.",
     ],
   },
   audience: {
-    heading: "Who Needs Beverage Plant Setup Consultants?",
+    heading: "Who Needs Beverage Plant Setup Consulting?",
     img: asset("img/1581092160607-ee22621dd758.jpg"),
     imgAlt: "Commercial beverage manufacturing line and plant equipment setup",
     motif: "factory",
     items: [
       {
         who: "Investors",
-        text: "planning a new juice, RTD, functional drink or packaged water plant, who need beverage factory setup consultants to check the project before buying land or machinery.",
+        text: "planning a new juice, RTD, functional drink or packaged water plant, who need beverage factory setup consulting to check the project before buying land or machinery.",
         icon: "factory",
       },
       {
@@ -78,7 +78,7 @@ export const beveragePlantSetupData: ConsultantPageData = {
       },
       {
         who: "Existing beverage plants",
-        text: "expanding capacity or adding a new pack format, and needing beverage production line consultants to rebalance the line.",
+        text: "expanding capacity or adding a new pack format, and needing beverage production line consulting to rebalance the line.",
         icon: "gear",
       },
     ],
@@ -92,7 +92,7 @@ export const beveragePlantSetupData: ConsultantPageData = {
         icon: "crate",
         title: "Project Requirements and Capacity Assessment",
         text: [
-          "We fix products, pack sizes, bottles or packs per hour and shift pattern from your sales plan, with room for planned growth. As beverage processing plant consultants, we also check raw-material, water and power availability at the site.",
+          "We fix products, pack sizes, bottles or packs per hour and shift pattern from your sales plan, with room for planned growth. Through beverage processing plant consulting, we also check raw-material, water and power availability at the site.",
         ],
       },
       {
@@ -103,7 +103,7 @@ export const beveragePlantSetupData: ConsultantPageData = {
           {
             title: "Production Line Requirements",
             text: [
-              "Our beverage plant design consultants plan water treatment, mixing and batching, pasteurisation, hot fill, aseptic or carbonation, filling, capping, labelling, coding and secondary packing, matched to the product.",
+              "Our beverage plant design consulting covers water treatment, mixing and batching, pasteurisation, hot fill, aseptic or carbonation, filling, capping, labelling, coding and secondary packing, matched to the product.",
             ],
           },
           {
@@ -173,7 +173,7 @@ export const beveragePlantSetupData: ConsultantPageData = {
   },
   process: {
     heading: "Beverage Plant Setup Process",
-    intro: "Our beverage manufacturing project consultants follow six steps, from first study to regular production.",
+    intro: "Our beverage manufacturing project consulting follows six steps, from first study to regular production.",
     steps: [
       {
         name: "Requirement and capacity study",
@@ -235,9 +235,9 @@ export const beveragePlantSetupData: ConsultantPageData = {
     ],
     afterNote: [
       "Back to ",
-      { text: "Beverage Consultants", consultant: "beverage" },
+      { text: "Beverage Consulting", consultant: "beverage" },
       ". Still finalising the drink? See ",
-      { text: "beverage product development consultants", consultant: "beverageNpd" },
+      { text: "beverage product development consulting", consultant: "beverageNpd" },
       ".",
     ],
   },
@@ -249,7 +249,7 @@ export const beveragePlantSetupData: ConsultantPageData = {
       "Vendor-neutral machinery advice and line balancing, so you do not pay for speed one machine cannot use.",
       "Feasibility, DPR and scheme support built in, so funding does not hold up the project.",
       "Honest comparison of own plant versus co-packer before you commit.",
-      "As beverage factory project consultants, we stay through installation and trial runs.",
+      "With beverage factory project consulting, we stay through installation and trial runs.",
     ],
   },
   faqs: {

@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const honeyProcessingData: TurnkeyPlantData = {
   page: {
-    slug: "honey-processing-plant-setup",
-    plantCode: "PLANT 28",
+    slug: "turnkey-food-plant-setup/honey-processing-plant-setup",
+    plantCode: "PLANT 23",
     categoryLabel: "Other Industries",
     breadcrumbTitle: "Honey Processing Plant",
     metaTitle: "Honey Processing Plant Setup: Cost & Machinery - C2Ex",
@@ -80,7 +80,7 @@ export const honeyProcessingData: TurnkeyPlantData = {
       },
       {
         tier: "Large-scale",
-        capacity: "10–20 tonnes/day",
+        capacity: "5 tonnes/day and above",
         basis: "Automated processing, bulk and retail lines",
         bestFor: "Exporters, large brands",
       },
@@ -94,9 +94,9 @@ export const honeyProcessingData: TurnkeyPlantData = {
     intro: "Indicative project investment, excluding land:",
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
-      { tier: "Small-scale", amount: "₹15–40 lakh" },
-      { tier: "Medium-scale", amount: "₹1–3 crore" },
-      { tier: "Large-scale", amount: "₹8–20 crore onwards" },
+      { tier: "Small-scale", amount: "₹25–50 lakh" },
+      { tier: "Medium-scale", amount: "₹1–2 crore" },
+      { tier: "Large-scale", amount: "₹5 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -161,6 +161,13 @@ export const honeyProcessingData: TurnkeyPlantData = {
     heading: "Raw Materials and Operating Costs",
     split: 3,
     body: "Raw honey is the largest cost, and quality varies by source and season. Glass jars and labels are next. Testing costs are significant if you sell to export or premium buyers. A small unit typically needs 4–6 people per shift.",
+  },
+  locations: {
+    heading: "Where to Set Up a Honey Processing Plant in India",
+    split: 6,
+    body: [
+      "Honey plants should sit close to beekeeping clusters and collection centres. States worth comparing include Punjab, Bihar, Uttar Pradesh, Himachal Pradesh and West Bengal. Each state page lists raw materials, food parks and schemes.",
+    ],
   },
   licences: {
     heading: "Licences and Approvals",
@@ -229,7 +236,7 @@ export const honeyProcessingData: TurnkeyPlantData = {
     items: [
       {
         q: "How much does a small honey processing unit cost?",
-        a: "A small unit processing 200–500 kg per day typically needs ₹15–40 lakh excluding land. Moisture reduction and automatic filling drive the range. A DPR confirms the right figure for your project.",
+        a: "A small unit processing 200–500 kg per day typically needs ₹25–50 lakh excluding land. Moisture reduction and automatic filling drive the range. A DPR confirms the right figure for your project.",
       },
       {
         q: "Why does honey need moisture reduction?",
@@ -263,24 +270,24 @@ export const honeyProcessingData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
-        label: "Herbal extract plant",
-        slug: "herbal-extract-plant-setup",
-        img: asset("img/1603909223429-69bb7101f420.jpg"),
-        icon: "leaf",
+        label: "Herbal extract and essential oil plant",
+        slug: "turnkey-food-plant-setup/herbal-extract-essential-oil-plant-setup",
+        img: asset("img/1608571423902-eed4a5ad8108.jpg"),
+        icon: "drop",
         live: true,
       },
       {
         label: "Fruit and vegetable processing plant",
-        slug: "fruit-vegetable-processing-plant-setup",
+        slug: "turnkey-food-plant-setup/fruit-vegetable-processing-plant-setup",
         img: asset("img/1610348725531-843dff563e2c.jpg"),
         icon: "fruit",
         live: true,
       },
       {
-        label: "Food dehydration plant",
-        slug: "food-dehydration-plant-setup",
-        img: asset("img/1500382017468-9049fed747ef.jpg"),
-        icon: "leaf",
+        label: "Spice processing and premix plant",
+        slug: "turnkey-food-plant-setup/spice-processing-plant-setup",
+        img: asset("img/1596040033229-a9821ebd058d.jpg"),
+        icon: "chili",
         live: true,
       },
     ],

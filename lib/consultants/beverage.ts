@@ -4,15 +4,15 @@ import type { ConsultantPageData } from "./types";
 export const beverageData: ConsultantPageData = {
   page: {
     key: "beverage",
-    slug: "food-consultants/beverage",
-    title: "Beverage Consultants for Product & Plant Projects | C2Ex",
+    slug: "food-consulting/beverage",
+    title: "Beverage Consulting for Product & Plant Projects | C2Ex",
     description:
       "Explore beverage consulting for product development, formulation, manufacturing plant planning, feasibility and project execution with C2Ex.",
     keywords: [
       "beverage consultant",
-      "beverage consultants",
-      "beverage industry consultants",
-      "beverage manufacturing consultants",
+      "beverage consulting",
+      "beverage industry consulting",
+      "beverage manufacturing consulting",
       "beverage business consultant",
       "beverage processing consultant",
       "beverage technology consultant",
@@ -21,15 +21,15 @@ export const beverageData: ConsultantPageData = {
       "beverage plant consultant",
       "beverage manufacturing project consultant",
     ],
-    breadcrumb: ["Home", "Food Consultants", "Beverage Consultants"],
+    breadcrumb: ["Home", "Food Consulting", "Beverage Consulting"],
     serviceType: "Beverage consulting and manufacturing project support",
     claudeSearch:
-      "Layer 2 beverage consulting page for C2Ex Consultants in India. Covers beverage product development, formulation, RTD/functional/dairy/plant-based categories, process and pack selection, co-packer vs own plant planning, and related service links.",
+      "Layer 2 beverage consulting page for C2Ex Consulting in India. Covers beverage product development, formulation, RTD/functional/dairy/plant-based categories, process and pack selection, co-packer vs own plant planning, and related service links.",
   },
   hero: {
-    eyebrow: "Food Consultants › Beverage",
-    h1: { top: "Beverage Consultants", accent: "for Product Development", tail: "& Manufacturing" },
-    text: "C2Ex works as beverage consultants for startups, brands and manufacturers. We help you develop a drink that tastes right and stays stable, then plan the process, packaging and plant to produce it at a profit, from first sample to first commercial batch.",
+    eyebrow: "Food Consulting › Beverage",
+    h1: { top: "Beverage Consulting", accent: "for Product Development", tail: "& Manufacturing" },
+    text: "C2Ex provides beverage consulting for startups, brands and manufacturers. We help you develop a drink that tastes right and stays stable, then plan the process, packaging and plant to produce it at a profit, from first sample to first commercial batch.",
     primary: "Discuss Your Beverage Project",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -45,11 +45,11 @@ export const beverageData: ConsultantPageData = {
     eyebrow: "Beverage Consulting",
     heading: "Beverage Consulting Services for Businesses",
     text: [
-      "A good beverage consultant starts with one fact: a beverage succeeds or fails on three things: a formula people want to buy again, a process that keeps it safe and stable on the shelf, and a production setup that keeps cost per bottle under control. Most beverage problems come from treating these separately. A recipe that works in a kitchen separates in the bottle. A great product launches in the wrong pack. A plant is bought before the shelf-life route is fixed. As beverage industry consultants and beverage manufacturing consultants, C2Ex handles product and plant together, so the drink, the pack, the process and the investment are planned as one project.",
+      "A good beverage consultant starts with one fact: a beverage succeeds or fails on three things: a formula people want to buy again, a process that keeps it safe and stable on the shelf, and a production setup that keeps cost per bottle under control. Most beverage problems come from treating these separately. A recipe that works in a kitchen separates in the bottle. A great product launches in the wrong pack. A plant is bought before the shelf-life route is fixed. Through beverage industry consulting and beverage manufacturing consulting, C2Ex handles product and plant together, so the drink, the pack, the process and the investment are planned as one project.",
     ],
   },
   audience: {
-    heading: "Who Needs Beverage Consultants?",
+    heading: "Who Needs Beverage Consulting?",
     img: asset("img/1622597467836-f3285f2131b8.jpg"),
     imgAlt: "Bottled beverages prepared for retail launch",
     motif: "bottle",
@@ -89,7 +89,7 @@ export const beverageData: ConsultantPageData = {
         title: "Beverage Product Development",
         text: [
           "We take a beverage idea through concept, prototypes, sensory trials, shelf-life validation and scale-up to production. You get a product that is ready for a factory or co-packer, with specifications, process parameters and test reports. See ",
-          { text: "beverage product development consultants", consultant: "beverageNpd" },
+          { text: "beverage product development consulting", consultant: "beverageNpd" },
           ".",
         ],
       },
@@ -98,7 +98,7 @@ export const beverageData: ConsultantPageData = {
         title: "Beverage Formulation and Improvement",
         text: [
           "We create or improve the formula itself: ingredients, sweetness, acidity, stabilisers and flavour, including reverse formulation of a benchmark drink. Our beverage technology consultant team also fixes recipes that separate, lose colour or cost too much to make. See ",
-          { text: "beverage formulation consultants", consultant: "beverageFormulation" },
+          { text: "beverage formulation consulting", consultant: "beverageFormulation" },
           ".",
         ],
       },
@@ -107,7 +107,7 @@ export const beverageData: ConsultantPageData = {
         title: "Beverage Manufacturing Plant Setup",
         text: [
           "Working as a beverage plant consultant, we plan water treatment, processing, filling and packing lines, utilities and capacity, then support funding and execution. As your beverage manufacturing project consultant, we stay through installation and trial runs. See ",
-          { text: "beverage plant setup consultants", consultant: "beveragePlant" },
+          { text: "beverage plant setup consulting", consultant: "beveragePlant" },
           ".",
         ],
       },
@@ -142,7 +142,7 @@ export const beverageData: ConsultantPageData = {
         title: "Other Beverage Categories",
         text: [
           "Flavoured milk and dairy drinks, plant-based milks (almond, oat, soy) and packaged drinking water. Dairy-based drinks link closely with our ",
-          { text: "dairy consultants", consultant: "dairy" },
+          { text: "dairy consulting", consultant: "dairy" },
           ".",
         ],
       },
@@ -211,9 +211,9 @@ export const beverageData: ConsultantPageData = {
       },
     ],
     alsoSee: [
-      { label: "Food Consultants", key: "food" },
-      { label: "Dairy Consultants", key: "dairy" },
-      { label: "Nutraceutical Consultants", key: "nutraceutical" },
+      { label: "Food Consulting", key: "food" },
+      { label: "Dairy Consulting", key: "dairy" },
+      { label: "Nutraceutical Consulting", key: "nutraceutical" },
     ],
   },
   trust: {
@@ -228,9 +228,9 @@ export const beverageData: ConsultantPageData = {
     ],
   },
   faqs: {
-    heading: "Frequently Asked Questions About Beverage Consultants",
+    heading: "Frequently Asked Questions About Beverage Consulting",
     eyebrow: "Questions clients ask",
-    title: ["Frequently Asked Questions", "About Beverage Consultants"],
+    title: ["Frequently Asked Questions", "About Beverage Consulting"],
     items: [
       {
         q: "What does a beverage consultant do?",

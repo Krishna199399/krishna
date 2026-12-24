@@ -4,33 +4,33 @@ import type { ConsultantPageData } from "./types";
 export const dairyData: ConsultantPageData = {
   page: {
     key: "dairy",
-    slug: "food-consultants/dairy",
-    title: "Dairy Consultants for Processing & Plant Projects | C2Ex",
+    slug: "food-consulting/dairy",
+    title: "Dairy Consulting for Processing & Plant Projects | C2Ex",
     description:
       "C2Ex supports dairy businesses with processing plant planning, product development, technical consulting, feasibility studies and project execution.",
     keywords: [
       "dairy consultant",
-      "dairy consultants",
-      "dairy consultants in India",
-      "dairy processing consultants",
-      "dairy industry consultants",
-      "dairy plant consultants",
-      "milk processing consultants",
-      "dairy manufacturing consultants",
+      "dairy consulting",
+      "dairy consulting in India",
+      "dairy processing consulting",
+      "dairy industry consulting",
+      "dairy plant consulting",
+      "milk processing consulting",
+      "dairy manufacturing consulting",
       "dairy business consultant",
       "dairy project consultant",
       "dairy technology consultant",
     ],
-    breadcrumb: ["Home", "Food Consultants", "Dairy Consultants"],
+    breadcrumb: ["Home", "Food Consulting", "Dairy Consulting"],
     serviceType: "Dairy processing and manufacturing plant consulting",
     claudeSearch:
-      "Layer 2 dairy consultant page for C2Ex Consultants in India. Covers milk supply and cold-chain planning, dairy product development (paneer, curd, ghee, UHT, ice cream), machinery and CIP requirements, LPD costing, licensing and DPR.",
+      "Layer 2 dairy consulting page for C2Ex Consulting in India. Covers milk supply and cold-chain planning, dairy product development (paneer, curd, ghee, UHT, ice cream), machinery and CIP requirements, LPD costing, licensing and DPR.",
   },
   hero: {
-    eyebrow: "Food Consultants › Dairy",
-    h1: { top: "Dairy Consultants", accent: "for Dairy Processing", tail: "Businesses" },
+    eyebrow: "Food Consulting › Dairy",
+    h1: { top: "Dairy Consulting", accent: "for Dairy Processing", tail: "Businesses" },
     // [Verify] omitted pending team verification: ", guided by a dairy specialist with 35+ years in the sector"
-    text: "C2Ex works as dairy consultants for entrepreneurs, cooperatives and processors across India. We plan milk processing and value-added dairy plants around your milk supply and products, and support product development, compliance, funding and execution.",
+    text: "C2Ex provides dairy consulting for entrepreneurs, cooperatives and processors across India. We plan milk processing and value-added dairy plants around your milk supply and products, and support product development, compliance, funding and execution.",
     primary: "Discuss Your Dairy Project",
     secondary: "WhatsApp a Dairy Expert",
     tags: [
@@ -47,11 +47,11 @@ export const dairyData: ConsultantPageData = {
     eyebrow: "Dairy Consulting",
     heading: "Dairy Consulting Services for New and Existing Businesses",
     text: [
-      "Every dairy consultant learns early that dairy is the least forgiving food business. Raw milk spoils within hours without chilling, hygiene failures carry serious risk, and cold chain costs decide margins. A dairy project therefore starts with milk, not machines: how much milk you can collect, of what quality, from how far, and at what price. As dairy processing consultants and dairy industry consultants, C2Ex designs the plant, product mix and cold chain around that supply. For new units we take you from feasibility to commissioning. For running dairies we help add products such as paneer, curd, ghee or flavoured milk, improve yield, or expand capacity.",
+      "Every dairy consultant learns early that dairy is the least forgiving food business. Raw milk spoils within hours without chilling, hygiene failures carry serious risk, and cold chain costs decide margins. A dairy project therefore starts with milk, not machines: how much milk you can collect, of what quality, from how far, and at what price. Through dairy processing consulting and dairy industry consulting, C2Ex designs the plant, product mix and cold chain around that supply. For new units we take you from feasibility to commissioning. For running dairies we help add products such as paneer, curd, ghee or flavoured milk, improve yield, or expand capacity.",
     ],
   },
   audience: {
-    heading: "Who Needs Dairy Consultants?",
+    heading: "Who Needs Dairy Consulting?",
     img: asset("img/1550583724-b2692b85b150.jpg"),
     imgAlt: "Milk and value-added dairy production",
     motif: "carton",
@@ -103,7 +103,7 @@ export const dairyData: ConsultantPageData = {
         icon: "factory",
         title: "Dairy Plant Planning and Setup",
         text: [
-          "As dairy plant consultants, we size the plant in litres per day, plan reception, chilling, processing, packing and cold storage, and design hygienic zoning and utilities. See ",
+          "Through dairy plant consulting, we size the plant in litres per day, plan reception, chilling, processing, packing and cold storage, and design hygienic zoning and utilities. See ",
           { text: "dairy plant setup", to: "dairy" },
           ".",
         ],
@@ -118,13 +118,13 @@ export const dairyData: ConsultantPageData = {
           {
             title: "Milk Processing",
             text: [
-              "As milk processing consultants, we plan reception and testing, chillers and silos, clarifiers and separators, homogenisers, plate pasteurisers and, for long-life milk, ultra-high temperature (UHT) systems.",
+              "Through milk processing consulting, we plan reception and testing, chillers and silos, clarifiers and separators, homogenisers, plate pasteurisers and, for long-life milk, ultra-high temperature (UHT) systems.",
             ],
           },
           {
             title: "Dairy Product Manufacturing",
             text: [
-              "Our dairy manufacturing consultants plan paneer and curd vats, ghee boilers, ice cream freezers and hardening rooms, and, for large projects, evaporators and spray dryers for milk powder. Special requirements go to our ",
+              "Our dairy manufacturing consulting covers paneer and curd vats, ghee boilers, ice cream freezers and hardening rooms, and, for large projects, evaporators and spray dryers for milk powder. Special requirements go to our ",
               { text: "machine design", to: "machine" },
               " team.",
             ],
@@ -236,9 +236,9 @@ export const dairyData: ConsultantPageData = {
       { requirement: "One team for the full project", services: [{ label: "Turnkey Project Execution", to: "turnkey" }] },
     ],
     alsoSee: [
-      { label: "Food Consultants", key: "food" },
-      { label: "Beverage Consultants", key: "beverage" },
-      { label: "Food Processing Consultants", key: "processing" },
+      { label: "Food Consulting", key: "food" },
+      { label: "Beverage Consulting", key: "beverage" },
+      { label: "Food Processing Consulting", key: "processing" },
     ],
   },
   trust: {
@@ -252,9 +252,9 @@ export const dairyData: ConsultantPageData = {
     ],
   },
   faqs: {
-    heading: "Frequently Asked Questions About Dairy Consultants",
+    heading: "Frequently Asked Questions About Dairy Consulting",
     eyebrow: "Questions clients ask",
-    title: ["Frequently Asked Questions", "About Dairy Consultants"],
+    title: ["Frequently Asked Questions", "About Dairy Consulting"],
     items: [
       {
         q: "What does a dairy consultant do?",
@@ -285,7 +285,7 @@ export const dairyData: ConsultantPageData = {
   form: {
     eyebrow: "Tell us about your milk supply",
     heading: ["Discuss Your", "Dairy Project"],
-    text: "Looking for dairy consultants in India for a new plant or an expansion? Tell us your milk supply, location, target products and budget. Our dairy team will call within one working day, review your milk supply and outline the right first step.",
+    text: "Looking for dairy consulting in India for a new plant or an expansion? Tell us your milk supply, location, target products and budget. Our dairy team will call within one working day, review your milk supply and outline the right first step.",
     button: "Discuss Your Dairy Project",
     replyNote: "Our team replies within one working day.",
     companyLabel: "Company or cooperative (optional)",

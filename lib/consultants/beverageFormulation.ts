@@ -5,13 +5,13 @@ export const beverageFormulationData: ConsultantPageData = {
   page: {
     key: "beverageFormulation",
     parent: "beverage",
-    slug: "food-consultants/beverage/formulation",
-    title: "Beverage Formulation Consultants | C2Ex Consulting",
+    slug: "food-consulting/beverage/formulation",
+    title: "Beverage Formulation Consulting | C2Ex Consulting",
     description:
       "Get beverage formulation consulting for ingredient selection, recipe development, product improvement, testing and preparation for commercial production.",
     keywords: [
       "beverage formulation consultant",
-      "beverage formulation consultants",
+      "beverage formulation consulting",
       "beverage formulation services",
       "beverage formulation development",
       "beverage recipe development consultant",
@@ -23,18 +23,18 @@ export const beverageFormulationData: ConsultantPageData = {
     ],
     breadcrumb: [
       "Home",
-      "Food Consultants",
-      "Beverage Consultants",
-      "Beverage Formulation Consultants",
+      "Food Consulting",
+      "Beverage Consulting",
+      "Beverage Formulation Consulting",
     ],
     serviceType: "Beverage formulation and recipe development consulting",
     claudeSearch:
-      "Layer 3 specialist consultant page for C2Ex Beverage Formulation Consultants in India. Focuses on beverage recipe creation, sugar reduction, clean-label reformulation, benchmark reverse formulation, ingredient specs, tasting rounds and unit cost.",
+      "Layer 3 specialist consulting page for C2Ex Beverage Formulation Consulting in India. Focuses on beverage recipe creation, sugar reduction, clean-label reformulation, benchmark reverse formulation, ingredient specs, tasting rounds and unit cost.",
   },
   hero: {
-    eyebrow: "Beverage Consultants › Formulation",
-    h1: { top: "Beverage Formulation", accent: "Consultants", tail: "for Product Development" },
-    text: "C2Ex works as beverage formulation consultants for brands, startups and manufacturers. We create new drink formulas, improve existing ones and match benchmark products, balancing taste, stability, cost and label so the recipe works in a factory, not just in a lab.",
+    eyebrow: "Beverage Consulting › Formulation",
+    h1: { top: "Beverage Formulation", accent: "Consulting", tail: "for Product Development" },
+    text: "C2Ex provides beverage formulation consulting for brands, startups and manufacturers. We create new drink formulas, improve existing ones and match benchmark products, balancing taste, stability, cost and label so the recipe works in a factory, not just in a lab.",
     primary: "Discuss Your Formula",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -51,12 +51,12 @@ export const beverageFormulationData: ConsultantPageData = {
     heading: "Beverage Formulation Consulting Services",
     text: [
       "A beverage formulation consultant works on the composition of the drink: which ingredients, in what ratios, with what sweetness, acidity, body and flavour. A small change in one ingredient can change taste, colour, stability and cost together. Our beverage formulation services and beverage formulation development cover three needs: creating a new formula from a brief, improving an existing recipe that has taste, cost or stability problems, and reverse formulating a benchmark product. Each formula is built with the intended process and pack in mind, because a recipe that works cold in a beaker may behave very differently after heat treatment or months on a shelf. For the full concept-to-launch journey, see ",
-      { text: "beverage product development consultants", consultant: "beverageNpd" },
+      { text: "beverage product development consulting", consultant: "beverageNpd" },
       ".",
     ],
   },
   audience: {
-    heading: "Who Needs Beverage Formulation Consultants?",
+    heading: "Who Needs Beverage Formulation Consulting?",
     img: asset("img/1544145945-f90425340c7e.jpg"),
     imgAlt: "Prepared chilled drinks formulated for sensory stability and factory scaling",
     motif: "flask",
@@ -219,9 +219,9 @@ export const beverageFormulationData: ConsultantPageData = {
     ],
     afterNote: [
       "Back to ",
-      { text: "Beverage Consultants", consultant: "beverage" },
+      { text: "Beverage Consulting", consultant: "beverage" },
       ". Need the full journey from concept to production? See ",
-      { text: "beverage product development consultants", consultant: "beverageNpd" },
+      { text: "beverage product development consulting", consultant: "beverageNpd" },
       ".",
     ],
   },

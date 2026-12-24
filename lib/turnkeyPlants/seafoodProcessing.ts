@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const seafoodProcessingData: TurnkeyPlantData = {
   page: {
-    slug: "seafood-processing-plant-setup",
-    plantCode: "PLANT 23",
+    slug: "turnkey-food-plant-setup/seafood-processing-plant-setup",
+    plantCode: "PLANT 20",
     categoryLabel: "Other Industries",
     breadcrumbTitle: "Seafood Processing Plant",
     metaTitle: "Seafood Processing Plant Setup: Cost & IQF Guide - C2Ex",
@@ -68,19 +68,19 @@ export const seafoodProcessingData: TurnkeyPlantData = {
     rows: [
       {
         tier: "Small-scale",
-        capacity: "2–5 tonnes/day raw material",
+        capacity: "500 kg–2 tonnes/day",
         basis: "1 shift, plate or blast freezer",
         bestFor: "Domestic suppliers, pre-processing",
       },
       {
         tier: "Medium-scale",
-        capacity: "10–25 tonnes/day",
+        capacity: "3–5 tonnes/day",
         basis: "2 shifts, IQF, cold store",
         bestFor: "Regional exporters",
       },
       {
         tier: "Large-scale",
-        capacity: "50 tonnes/day and above",
+        capacity: "15–20 tonnes/day and above",
         basis: "Multiple IQF lines, value addition",
         bestFor: "Large exporters",
       },
@@ -94,9 +94,9 @@ export const seafoodProcessingData: TurnkeyPlantData = {
     intro: "Indicative project investment, excluding land:",
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
-      { tier: "Small-scale", amount: "₹1–3 crore" },
-      { tier: "Medium-scale", amount: "₹8–20 crore" },
-      { tier: "Large-scale", amount: "₹40–100 crore onwards" },
+      { tier: "Small-scale", amount: "₹40 lakh–1.5 crore" },
+      { tier: "Medium-scale", amount: "₹2–4 crore" },
+      { tier: "Large-scale", amount: "₹15–20 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -166,6 +166,13 @@ export const seafoodProcessingData: TurnkeyPlantData = {
     split: 3,
     body: "Raw shrimp or fish is the biggest cost and varies with catch and farm harvests. Power, ice, packaging and labour follow. Processing is labour-intensive; a small plant may need 30–60 people per shift.",
   },
+  locations: {
+    heading: "Where to Set Up a Seafood Processing Plant in India",
+    split: 5,
+    body: [
+      "Seafood plants must sit near landing centres, aquaculture clusters or ports. States worth comparing include Andhra Pradesh, Gujarat, Kerala, Tamil Nadu, West Bengal and Odisha. Each state page lists raw materials, food parks and schemes.",
+    ],
+  },
   licences: {
     heading: "Licences and Approvals",
     split: 2,
@@ -231,7 +238,7 @@ export const seafoodProcessingData: TurnkeyPlantData = {
     items: [
       {
         q: "How much does a small seafood processing plant cost?",
-        a: "A small plant handling 2–5 tonnes of raw material per day typically needs ₹1–3 crore excluding land. Freezer type and cold storage drive the range. A DPR confirms your exact figure.",
+        a: "A small plant handling 500 kg to 2 tonnes of raw material per day typically needs ₹40 lakh to ₹1.5 crore excluding land. Freezer type and cold storage drive the range. A DPR confirms your exact figure.",
       },
       {
         q: "What approvals are needed to export seafood?",
@@ -279,10 +286,10 @@ export const seafoodProcessingData: TurnkeyPlantData = {
         live: true,
       },
       {
-        label: "Food dehydration plant",
-        slug: "food-dehydration-plant-setup",
-        img: asset("img/1500382017468-9049fed747ef.jpg"),
-        icon: "leaf",
+        label: "Animal feed plant",
+        slug: "turnkey-food-plant-setup/animal-feed-plant-setup",
+        img: asset("img/1574323347407-f5e1ad6d020b.jpg"),
+        icon: "wheat",
         live: true,
       },
     ],

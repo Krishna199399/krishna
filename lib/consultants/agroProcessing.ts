@@ -4,31 +4,31 @@ import type { ConsultantPageData } from "./types";
 export const agroProcessingData: ConsultantPageData = {
   page: {
     key: "agro",
-    slug: "food-consultants/agro-processing",
-    title: "Agro-processing Consultants for Value Addition Projects | C2Ex",
+    slug: "food-consulting/agro-processing",
+    title: "Agro-processing Consulting for Value Addition Projects | C2Ex",
     description:
       "C2Ex supports agro-processing projects through opportunity assessment, agricultural value addition, feasibility, processing plant planning and execution.",
     keywords: [
       "agro-processing consultant",
-      "agro-processing consultants",
-      "agricultural processing consultants",
-      "agricultural value addition consultants",
-      "agro-based industry consultants",
-      "agro-industrial project consultants",
-      "agricultural processing project consultants",
+      "agro-processing consulting",
+      "agricultural processing consulting",
+      "agricultural value addition consulting",
+      "agro-based industry consulting",
+      "agro-industrial project consulting",
+      "agricultural processing project consulting",
       "agribusiness consultant",
       "agricultural business consultant",
       "agro-processing project consultant",
     ],
-    breadcrumb: ["Home", "Food Consultants", "Agro-processing Consultants"],
+    breadcrumb: ["Home", "Food Consulting", "Agro-processing Consulting"],
     serviceType: "Agro-processing and agricultural value addition consulting",
     claudeSearch:
-      "Layer 2 agro-processing consultant page for C2Ex Consultants in India. Covers agricultural value addition, primary processing, food and ingredient processing, crop and market study, feasibility, PMFME and AIF funding, DPR and turnkey project execution.",
+      "Layer 2 agro-processing consulting page for C2Ex Consulting in India. Covers agricultural value addition, primary processing, food and ingredient processing, crop and market study, feasibility, PMFME and AIF funding, DPR and turnkey project execution.",
   },
   hero: {
-    eyebrow: "Food Consultants › Agro-processing",
-    h1: { top: "Agro-processing", accent: "Consultants", tail: "for Agricultural Value Addition" },
-    text: "C2Ex works as agro-processing consultants for farmers, Farmer Producer Organisations (FPOs), agri businesses and investors. We help you turn crops into graded, processed and branded products, choosing the right product, plant size and funding route so the unit earns well beyond harvest-time prices.",
+    eyebrow: "Food Consulting › Agro-processing",
+    h1: { top: "Agro-processing", accent: "Consulting", tail: "for Agricultural Value Addition" },
+    text: "C2Ex provides agro-processing consulting for farmers, Farmer Producer Organisations (FPOs), agri businesses and investors. We help you turn crops into graded, processed and branded products, choosing the right product, plant size and funding route so the unit earns well beyond harvest-time prices.",
     primary: "Discuss Your Crop",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -44,13 +44,13 @@ export const agroProcessingData: ConsultantPageData = {
     eyebrow: "Agro-processing Consulting",
     heading: "Agro-processing Consulting Services",
     text: [
-      "Raw produce sells at the lowest price of the year, at harvest, to whoever is buying. Processing changes that. Even simple steps such as cleaning, grading, drying and packing let a farmer group store produce, sell later and reach better buyers. Further processing into flours, powders, oils, pulps or ready products adds more value again. But an agro-processing unit only pays when the product has a market, the plant matches the crop volume and season, and the funding is planned well. As agricultural value addition consultants and agricultural processing consultants, C2Ex plans all four together. Our focus is processing and value addition, not general farming advice; cultivation planning is handled by our ",
+      "Raw produce sells at the lowest price of the year, at harvest, to whoever is buying. Processing changes that. Even simple steps such as cleaning, grading, drying and packing let a farmer group store produce, sell later and reach better buyers. Further processing into flours, powders, oils, pulps or ready products adds more value again. But an agro-processing unit only pays when the product has a market, the plant matches the crop volume and season, and the funding is planned well. Through agricultural value addition consulting and agricultural processing consulting, C2Ex plans all four together. Our focus is processing and value addition, not general farming advice; cultivation planning is handled by our ",
       { text: "Smart Agriculture team", href: "https://c2exconsulting.com/agricultural-project-consultants-india/" },
       " where needed.",
     ],
   },
   audience: {
-    heading: "Who Needs Agro-processing Consultants?",
+    heading: "Who Needs Agro-processing Consulting?",
     img: asset("img/1500382017468-9049fed747ef.jpg"),
     imgAlt: "Agricultural farmland crops harvested for sorting and value addition",
     motif: "wheat",
@@ -72,7 +72,7 @@ export const agroProcessingData: ConsultantPageData = {
       },
       {
         who: "Investors",
-        text: "planning agro-based industries near a raw-material belt, who need agro-based industry consultants to test the idea first.",
+        text: "planning agro-based industries near a raw-material belt, who need agro-based industry consulting to test the idea first.",
         icon: "factory",
       },
       {
@@ -114,7 +114,7 @@ export const agroProcessingData: ConsultantPageData = {
         icon: "factory",
         title: "Processing Plant and Project Development",
         text: [
-          "As agro-industrial project consultants, we size and design the plant, plan storage and utilities, prepare the Detailed Project Report (DPR) and scheme applications, and support execution. See ",
+          "Through agro-industrial project consulting, we size and design the plant, plan storage and utilities, prepare the Detailed Project Report (DPR) and scheme applications, and support execution. See ",
           { text: "primary processing plant setup", to: "primary" },
           ".",
         ],
@@ -152,7 +152,7 @@ export const agroProcessingData: ConsultantPageData = {
   },
   process: {
     heading: "Planning an Agro-processing Project",
-    intro: "Our agricultural processing project consultants follow five steps, so the product is chosen before the plant is designed.",
+    intro: "Our agricultural processing project consulting follows five steps, so the product is chosen before the plant is designed.",
     steps: [
       {
         name: "Crop and market study",
@@ -236,9 +236,9 @@ export const agroProcessingData: ConsultantPageData = {
       },
     ],
     alsoSee: [
-      { label: "Food Consultants", key: "food" },
-      { label: "Essential Oil & Extract Consultants", key: "essentialOil" },
-      { label: "Food Processing Consultants", key: "processing" },
+      { label: "Food Consulting", key: "food" },
+      { label: "Essential Oil & Extract Consulting", key: "essentialOil" },
+      { label: "Food Processing Consulting", key: "processing" },
     ],
   },
   trust: {
@@ -252,9 +252,9 @@ export const agroProcessingData: ConsultantPageData = {
     ],
   },
   faqs: {
-    heading: "Frequently Asked Questions About Agro-processing Consultants",
+    heading: "Frequently Asked Questions About Agro-processing Consulting",
     eyebrow: "Questions clients ask",
-    title: ["Frequently Asked Questions", "About Agro-processing Consultants"],
+    title: ["Frequently Asked Questions", "About Agro-processing Consulting"],
     items: [
       {
         q: "What does an agro-processing consultant do?",
@@ -278,11 +278,11 @@ export const agroProcessingData: ConsultantPageData = {
       },
       {
         q: "Do you provide farming or cultivation advice?",
-        a: "This page covers processing and value addition. Where cultivation planning is needed to secure raw material, our Smart Agriculture and agricultural project consultants support it as a separate service with its own scope.",
+        a: "This page covers processing and value addition. Where cultivation planning is needed to secure raw material, our Smart Agriculture and agricultural project consulting support it as a separate service with its own scope.",
         richA: [
           "This page covers processing and value addition. Where cultivation planning is needed to secure raw material, our ",
           {
-            text: "Smart Agriculture and agricultural project consultants",
+            text: "Smart Agriculture and agricultural project consulting",
             href: "https://c2exconsulting.com/agricultural-project-consultants-india/",
           },
           " support it as a separate service with its own scope.",

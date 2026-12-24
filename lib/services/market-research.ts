@@ -7,7 +7,7 @@ const img = (id: string) => asset(`img/${id}.jpg`);
 export const marketResearchData: ServicePageData = {
   page: {
     key: "research" as ServiceKey,
-    slug: "market-research-consultants-india",
+    slug: "market-research-consulting-india",
     title: "Food & FMCG Market Research Company in India - C2Ex",
     description:
       "Market research and market surveys for food, beverage and FMCG businesses: market sizing, consumer research, competitor and pricing analysis. Talk to C2Ex.",

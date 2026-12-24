@@ -3,7 +3,7 @@ import type { TurnkeyPlantData } from "./types";
 
 export const milletProcessingData: TurnkeyPlantData = {
   page: {
-    slug: "millet-processing-plant-setup",
+    slug: "turnkey-food-plant-setup/millet-processing-plant-setup",
     plantCode: "PLANT 02",
     categoryLabel: "Ingredients",
     breadcrumbTitle: "Millet Processing Plant",
@@ -83,9 +83,9 @@ export const milletProcessingData: TurnkeyPlantData = {
     intro: "Indicative project investment, excluding land:",
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
-      { tier: "Small-scale", amount: "₹30–75 lakh" },
+      { tier: "Small-scale", amount: "₹40–75 lakh" },
       { tier: "Medium-scale", amount: "₹1.5–4 crore" },
-      { tier: "Large-scale", amount: "₹8–15 crore onwards" },
+      { tier: "Large-scale", amount: "₹10–20 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -152,6 +152,13 @@ export const milletProcessingData: TurnkeyPlantData = {
     heading: "Raw Materials and Operating Costs",
     split: 3,
     body: "Raw grain is your biggest cost, and prices swing with the harvest. Buying in season needs working capital and good storage. Other cost drivers are power, packaging and labour. A small unit typically needs 5–8 people per shift. By-products like husk and bran can be sold as fuel or feed.",
+  },
+  locations: {
+    heading: "Where to Set Up a Millet Processing Plant in India",
+    split: 5,
+    body: [
+      "Millet plants should sit close to growing belts and FPOs. States worth comparing include Karnataka, Rajasthan, Maharashtra, Madhya Pradesh and Odisha. Each state page lists raw materials, food parks and schemes.",
+    ],
   },
   licences: {
     heading: "Licences and Approvals",
@@ -220,7 +227,7 @@ export const milletProcessingData: TurnkeyPlantData = {
     items: [
       {
         q: "How much does a small millet processing unit cost?",
-        a: "A small cleaning, dehulling and flour unit typically needs ₹30–75 lakh excluding land. The range depends on capacity, number of millet types and whether you add value-added lines. A DPR confirms the exact figure.",
+        a: "A small cleaning, dehulling and flour unit typically needs ₹40–75 lakh excluding land. The range depends on capacity, number of millet types and whether you add value-added lines. A DPR confirms the exact figure.",
       },
       {
         q: "Which machine is most important in a millet plant?",
@@ -254,24 +261,24 @@ export const milletProcessingData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
-        label: "Pulses and dal mill",
-        slug: "pulses-dal-mill-plant-setup",
+        label: "Pulses, grains and dal mill",
+        slug: "turnkey-food-plant-setup/pulses-grains-dal-mill-plant-setup",
         img: asset("img/1500382017468-9049fed747ef.jpg"),
         icon: "wheat",
         live: true,
       },
       {
-        label: "Snacks and namkeen plant",
-        slug: "snacks-namkeen-plant-setup",
+        label: "Extruded snacks plant",
+        slug: "turnkey-food-plant-setup/extruded-snacks-plant-setup",
         img: asset("img/1565608087341-404b25492fee.jpg"),
         icon: "bowl",
         live: true,
       },
       {
-        label: "Food premix plant",
-        slug: "food-premix-ingredient-plant-setup",
-        img: asset("img/1596040033229-a9821ebd058d.jpg"),
-        icon: "jar",
+        label: "RTC food plant",
+        slug: "turnkey-food-plant-setup/rtc-food-plant-setup",
+        img: asset("img/1547592180-85f173990554.jpg"),
+        icon: "crate",
         live: true,
       },
     ],

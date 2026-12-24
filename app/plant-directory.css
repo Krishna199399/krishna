@@ -144,7 +144,7 @@
 
 .pd-filters { margin-bottom: 0; }
 
-/* ---------- 28-Category Plant Grid ---------- */
+/* ---------- 24-Category Plant Grid ---------- */
 .pd-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

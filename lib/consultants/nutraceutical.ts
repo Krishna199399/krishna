@@ -4,30 +4,30 @@ import { asset } from "../site";
 export const nutraceuticalData: ConsultantPageData = {
   page: {
     key: "nutraceutical",
-    slug: "food-consultants/nutraceutical",
-    title: "Nutraceutical Consultants for Product & Manufacturing | C2Ex",
+    slug: "food-consulting/nutraceutical",
+    title: "Nutraceutical Consulting for Product & Manufacturing | C2Ex",
     description:
       "C2Ex offers nutraceutical consulting for product development, formulation, testing, manufacturing planning and project requirements.",
     keywords: [
       "nutraceutical consultant",
-      "nutraceutical consultants",
-      "nutraceutical manufacturing consultants",
-      "nutraceutical industry consultants",
-      "nutraceutical product development consultants",
-      "nutraceutical formulation consultants",
+      "nutraceutical consulting",
+      "nutraceutical manufacturing consulting",
+      "nutraceutical industry consulting",
+      "nutraceutical product development consulting",
+      "nutraceutical formulation consulting",
       "nutraceutical business consultant",
       "nutraceutical manufacturing project consultant",
       "nutraceutical product development services",
     ],
-    breadcrumb: ["Home", "Food Consultants", "Nutraceutical Consultants"],
+    breadcrumb: ["Home", "Food Consulting", "Nutraceutical Consulting"],
     serviceType: "Nutraceutical consulting and manufacturing support",
     claudeSearch:
-      "Layer 2 nutraceutical consulting page for C2Ex Consultants in India. Covers protein, herbal, functional and fortified formulation, FSSAI and AYUSH regulatory alignment, third-party lab testing, GMP plant or co-packer setup, and DPR support.",
+      "Layer 2 nutraceutical consulting page for C2Ex Consulting in India. Covers protein, herbal, functional and fortified formulation, FSSAI and AYUSH regulatory alignment, third-party lab testing, GMP plant or co-packer setup, and DPR support.",
   },
   hero: {
-    eyebrow: "Food Consultants › Nutraceutical",
-    h1: { top: "Nutraceutical", accent: "Consultants", tail: "for Product Development & Manufacturing" },
-    text: "C2Ex works as nutraceutical consultants for brands and manufacturers developing protein, herbal, functional and fortified products. We help you build a formula that works, test it, prepare the licensing path and plan manufacturing, whether through your own unit or a contract manufacturer.",
+    eyebrow: "Food Consulting › Nutraceutical",
+    h1: { top: "Nutraceutical", accent: "Consulting", tail: "for Product Development & Manufacturing" },
+    text: "C2Ex provides nutraceutical consulting for brands and manufacturers developing protein, herbal, functional and fortified products. We help you build a formula that works, test it, prepare the licensing path and plan manufacturing, whether through your own unit or a contract manufacturer.",
     primary: "Discuss Your Product",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -43,11 +43,11 @@ export const nutraceuticalData: ConsultantPageData = {
     eyebrow: "Nutraceutical Consulting",
     heading: "Nutraceutical Consulting Services",
     text: [
-      "A nutraceutical consultant works where food meets health. Nutraceuticals sit between the two, and that brings two extra demands: the formula must deliver what the label says, and the label must stay within what regulations allow. A good nutraceutical product balances active ingredients, taste, stability and cost, and backs every claim with tests. As nutraceutical industry consultants, C2Ex helps you develop the formulation, validate it through laboratory testing, understand the licensing route under the Food Safety and Standards Authority of India (FSSAI) nutraceutical and health supplement rules, and plan production. We support your compliance work; approvals are granted by the authorities, not by us.",
+      "A nutraceutical consultant works where food meets health. Nutraceuticals sit between the two, and that brings two extra demands: the formula must deliver what the label says, and the label must stay within what regulations allow. A good nutraceutical product balances active ingredients, taste, stability and cost, and backs every claim with tests. Through nutraceutical industry consulting, C2Ex helps you develop the formulation, validate it through laboratory testing, understand the licensing route under the Food Safety and Standards Authority of India (FSSAI) nutraceutical and health supplement rules, and plan production. We support your compliance work; approvals are granted by the authorities, not by us.",
     ],
   },
   audience: {
-    heading: "Who Needs Nutraceutical Consultants?",
+    heading: "Who Needs Nutraceutical Consulting?",
     img: asset("img/1579722821273-0f6c7d44362f.jpg"),
     imgAlt: "Functional food and nutraceutical ingredients prepared for testing",
     motif: "flask",
@@ -91,7 +91,7 @@ export const nutraceuticalData: ConsultantPageData = {
         icon: "flask",
         title: "Product Development and Formulation",
         text: [
-          "Our nutraceutical formulation consultants and nutraceutical product development consultants develop new formulations or match a benchmark product through reverse formulation, choosing active ingredients, carriers, flavours and dosage format to meet your target claim, taste and price. Our nutraceutical product development services end with a validated formula and full specifications. See ",
+          "Through nutraceutical formulation consulting and nutraceutical product development consulting, we develop new formulations or match a benchmark product through reverse formulation, choosing active ingredients, carriers, flavours and dosage format to meet your target claim, taste and price. Our nutraceutical product development services end with a validated formula and full specifications. See ",
           { text: "food product development", to: "npd" },
           " and ",
           { text: "reverse formulation", to: "reverse" },
@@ -113,7 +113,7 @@ export const nutraceuticalData: ConsultantPageData = {
         icon: "factory",
         title: "Manufacturing and Plant Planning",
         text: [
-          "As nutraceutical manufacturing consultants, we prepare a technology transfer pack for contract manufacturing. For your own unit, our nutraceutical manufacturing project consultant team plans blending, granulation, encapsulation or filling lines, clean areas and a Good Manufacturing Practice (GMP) layout. See ",
+          "Through nutraceutical manufacturing consulting, we prepare a technology transfer pack for contract manufacturing. For your own unit, our nutraceutical manufacturing project consultant team plans blending, granulation, encapsulation or filling lines, clean areas and a Good Manufacturing Practice (GMP) layout. See ",
           { text: "food processing plant setup", to: "plant" },
           ".",
         ],
@@ -207,9 +207,9 @@ export const nutraceuticalData: ConsultantPageData = {
       },
     ],
     alsoSee: [
-      { label: "Food Consultants", key: "food" },
-      { label: "Beverage Consultants", key: "beverage" },
-      { label: "Essential Oil & Extract Consultants", key: "essentialOil" },
+      { label: "Food Consulting", key: "food" },
+      { label: "Beverage Consulting", key: "beverage" },
+      { label: "Essential Oil & Extract Consulting", key: "essentialOil" },
     ],
   },
   trust: {
@@ -223,9 +223,9 @@ export const nutraceuticalData: ConsultantPageData = {
     ],
   },
   faqs: {
-    heading: "Frequently Asked Questions About Nutraceutical Consultants",
+    heading: "Frequently Asked Questions About Nutraceutical Consulting",
     eyebrow: "Questions clients ask",
-    title: ["Frequently Asked Questions", "About Nutraceutical Consultants"],
+    title: ["Frequently Asked Questions", "About Nutraceutical Consulting"],
     items: [
       {
         q: "What does a nutraceutical consultant do?",

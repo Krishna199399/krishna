@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const foodDehydrationData: TurnkeyPlantData = {
   page: {
-    slug: "food-dehydration-plant-setup",
-    plantCode: "PLANT 24",
+    slug: "turnkey-food-plant-setup/food-dehydration-plant-setup",
+    plantCode: "PLANT 21",
     categoryLabel: "Fruits & Vegetables",
     breadcrumbTitle: "Food Dehydration Plant",
     metaTitle: "Food Dehydration Plant Setup: Cost & Dryers - C2Ex",
@@ -69,19 +69,19 @@ export const foodDehydrationData: TurnkeyPlantData = {
     rows: [
       {
         tier: "Small-scale",
-        capacity: "100–300 kg fresh produce/batch",
+        capacity: "100–250 kg/hour",
         basis: "Tray or cabinet dryers, 1 shift",
         bestFor: "FPOs, rural enterprises",
       },
       {
         tier: "Medium-scale",
-        capacity: "1–3 tonnes fresh/day",
+        capacity: "500–1,000 kg/hour",
         basis: "Multiple tray dryers or small belt dryer",
         bestFor: "Regional ingredient suppliers",
       },
       {
         tier: "Large-scale",
-        capacity: "10 tonnes fresh/day and above",
+        capacity: "2–5 tonnes/hour",
         basis: "Continuous belt dryer or freeze dryer",
         bestFor: "Exporters, ingredient brands",
       },
@@ -95,9 +95,9 @@ export const foodDehydrationData: TurnkeyPlantData = {
     intro: "Indicative project investment, excluding land:",
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
-      { tier: "Small-scale", amount: "₹15–50 lakh" },
+      { tier: "Small-scale", amount: "₹25–75 lakh" },
       { tier: "Medium-scale", amount: "₹1–4 crore" },
-      { tier: "Large-scale", amount: "₹10–40 crore onwards (freeze drying higher)" },
+      { tier: "Large-scale", amount: "₹10–40 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -168,6 +168,13 @@ export const foodDehydrationData: TurnkeyPlantData = {
     split: 3,
     body: "Fresh produce is cheap in season, but you need a lot of it: 7–12 kg fresh for 1 kg dried in many cases. Energy is a major cost, so the heat source matters. A small unit typically needs 6–10 people per shift.",
   },
+  locations: {
+    heading: "Where to Set Up a Food Dehydration Plant in India",
+    split: 6,
+    body: [
+      "Dehydration units should sit close to onion, garlic, fruit and vegetable belts. States worth comparing include Gujarat, Maharashtra, Madhya Pradesh, Karnataka and Rajasthan. Each state page lists raw materials, food parks and schemes.",
+    ],
+  },
   licences: {
     heading: "Licences and Approvals",
     split: 2,
@@ -235,7 +242,7 @@ export const foodDehydrationData: TurnkeyPlantData = {
     items: [
       {
         q: "How much does a small food dehydration unit cost?",
-        a: "A small unit with tray or cabinet dryers typically needs ₹15–50 lakh excluding land. Belt dryers cost more, and freeze-drying plants run into crores. A DPR confirms your figure.",
+        a: "A small unit with tray or cabinet dryers typically needs ₹25–75 lakh excluding land. Belt dryers cost more, and freeze-drying plants run into crores. A DPR confirms your figure.",
       },
       {
         q: "Freeze dryer or hot-air dryer?",
@@ -269,24 +276,24 @@ export const foodDehydrationData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
+        label: "Spray drying plant",
+        slug: "turnkey-food-plant-setup/spray-drying-plant-setup",
+        img: asset("img/1603909223429-69bb7101f420.jpg"),
+        icon: "flask",
+        live: true,
+      },
+      {
         label: "Fruit and vegetable processing plant",
-        slug: "fruit-vegetable-processing-plant-setup",
+        slug: "turnkey-food-plant-setup/fruit-vegetable-processing-plant-setup",
         img: asset("img/1610348725531-843dff563e2c.jpg"),
         icon: "fruit",
         live: true,
       },
       {
-        label: "Spice processing plant",
-        slug: "spice-processing-plant-setup",
+        label: "Spice processing and premix plant",
+        slug: "turnkey-food-plant-setup/spice-processing-plant-setup",
         img: asset("img/1596040033229-a9821ebd058d.jpg"),
         icon: "chili",
-        live: true,
-      },
-      {
-        label: "Herbal extract plant",
-        slug: "herbal-extract-plant-setup",
-        img: asset("img/1603909223429-69bb7101f420.jpg"),
-        icon: "leaf",
         live: true,
       },
     ],

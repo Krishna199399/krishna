@@ -67,7 +67,7 @@ export function buildConsultantSchema(data: ConsultantPageData) {
       itemListElement: data.page.parent
         ? [
             { "@type": "ListItem", position: 1, name: data.page.breadcrumb[0], item: `${SITE_URL}/` },
-            { "@type": "ListItem", position: 2, name: data.page.breadcrumb[1], item: `${SITE_URL}/food-consultants/` },
+            { "@type": "ListItem", position: 2, name: data.page.breadcrumb[1], item: `${SITE_URL}/food-consulting/` },
             {
               "@type": "ListItem",
               position: 3,
@@ -78,7 +78,7 @@ export function buildConsultantSchema(data: ConsultantPageData) {
           ]
         : [
             { "@type": "ListItem", position: 1, name: data.page.breadcrumb[0], item: `${SITE_URL}/` },
-            { "@type": "ListItem", position: 2, name: data.page.breadcrumb[1], item: `${SITE_URL}/food-consultants/` },
+            { "@type": "ListItem", position: 2, name: data.page.breadcrumb[1], item: `${SITE_URL}/food-consulting/` },
             { "@type": "ListItem", position: 3, name: data.page.breadcrumb[2], item: url },
           ],
     },

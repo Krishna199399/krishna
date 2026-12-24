@@ -16,7 +16,7 @@ type FilterKey = "all" | "core" | "sectors" | "specialists";
 const pad = (n: number) => String(n).padStart(2, "0");
 
 const FILTERS: { key: FilterKey; label: string; count: string }[] = [
-  { key: "all", label: "All Consultants", count: "10" },
+  { key: "all", label: "All Consulting", count: "10" },
   { key: "core", label: "Core Overview", count: "01" },
   { key: "sectors", label: "Industry Sectors", count: "06" },
   { key: "specialists", label: "Beverage Specialists", count: "03" },
@@ -50,15 +50,15 @@ export default function ConsultantsHub() {
           >
             <ol>
               <li><a href={pageHref("")}>Home</a></li>
-              <li><span aria-current="page">Consultants</span></li>
+              <li><span aria-current="page">Consulting</span></li>
             </ol>
           </motion.nav>
 
           <div className="section-head split">
             <div>
-              <Reveal><Eyebrow>All {total} C2Ex Consultant Practices</Eyebrow></Reveal>
+              <Reveal><Eyebrow>All {total} C2Ex Consulting Practices</Eyebrow></Reveal>
               <h1>
-                <span className="h1-line"><SplitText text="Consultants Across" delay={0.1} /></span>
+                <span className="h1-line"><SplitText text="Consulting Across" delay={0.1} /></span>
                 <span className="h1-line"><SplitText className="serif-accent" text="Food, Beverage & Agri" delay={0.3} /></span>
               </h1>
             </div>
@@ -77,7 +77,7 @@ export default function ConsultantsHub() {
 
       <ClientLogosSection variant="service" />
 
-      <section id="all-consultants" style={{ paddingTop: 20 }}>
+      <section id="all-consulting" style={{ paddingTop: 20 }}>
         <div className="wrap">
           <div className="exp-tabs con-hub-tabs" role="tablist" aria-label="Filter consultant practices">
             {FILTERS.map((f) => {
@@ -134,7 +134,7 @@ export default function ConsultantsHub() {
                       </div>
                       <h3>{food.name}</h3>
                       <p>{hero.text}</p>
-                      <span className="seg-foot">See food consultants <Arrow /></span>
+                      <span className="seg-foot">See food consulting <Arrow /></span>
                     </div>
                   </ConsultantLink>
                 </article>
@@ -146,7 +146,7 @@ export default function ConsultantsHub() {
                 <div className="hub-group-head">
                   <div>
                     <Eyebrow>Practices 02–07 · Sector Hubs</Eyebrow>
-                    <h2>Industry Sector Consultants</h2>
+                    <h2>Industry Sector Consulting</h2>
                   </div>
                   <span>{segments.items.length} practices</span>
                 </div>
@@ -180,7 +180,7 @@ export default function ConsultantsHub() {
                 <div className="hub-group-head">
                   <div>
                     <Eyebrow>Practices 08–10 · Stage Specialists</Eyebrow>
-                    <h2>Beverage Specialist Consultants</h2>
+                    <h2>Beverage Specialist Consulting</h2>
                   </div>
                   <span>{BEVERAGE_SPECIALISTS.length} specialist pages</span>
                 </div>

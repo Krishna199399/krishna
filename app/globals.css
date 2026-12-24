@@ -98,7 +98,7 @@ h2 { font-weight: 700; font-size: clamp(2.1rem, 4.2vw, 3.55rem); line-height: 1.
 .brand img { display: block; height: 60px; width: auto; }
 .brand-full img { height: 104px; }
 @media (max-width: 650px) { .brand img { height: 50px; } .brand-full img { height: 88px; } }
-.nav-links { display: flex; gap: 22px; font-size: .86rem; font-weight: 500; color: var(--ink-2); }
+.nav-links { display: flex; gap: 18px; font-size: .86rem; font-weight: 500; color: var(--ink-2); }
 .nav-links a { position: relative; padding: 4px 0; white-space: nowrap; }
 .nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: right; transition: transform .45s cubic-bezier(.22,1,.36,1); }
 .nav-links a:hover { color: var(--ink); }
@@ -122,23 +122,7 @@ h2 { font-weight: 700; font-size: clamp(2.1rem, 4.2vw, 3.55rem); line-height: 1.
 .nav-dd-col a svg { flex: none; margin-top: 2px; color: var(--teal-deep); opacity: .75; }
 .nav-dd-col a.live { font-weight: 600; color: var(--ink); }
 .nav-dd-col a:hover { background: var(--paper-2); color: var(--teal-deep); }
-.nav-dd--compact { width: min(880px, calc(100vw - 40px)); }
-.nav-links .nav-dd-core { justify-content: space-between; align-items: center; margin-bottom: 12px; background: var(--paper-2); }
-.nav-dd-seg-main { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
-.nav-dd-badge { flex: none; font: 700 .66rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--teal-deep); background: #e8f4f1; padding: 6px 10px; border-radius: 999px; }
-.nav-dd-segs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.nav-dd-sub { margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--line-2); }
-.nav-dd-specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.nav-links .nav-dd-seg { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--paper); white-space: normal; transition: background-color .25s, border-color .25s, transform .25s; }
-.nav-links .nav-dd-seg::after { display: none; }
-.nav-links .nav-dd-seg:hover { background: var(--paper-2); border-color: var(--teal-deep); transform: translateY(-1px); }
-.nav-dd-seg-icon { width: 34px; height: 34px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); color: var(--teal-deep); margin-top: 1px; }
-.nav-dd-seg-copy { display: grid; gap: 3px; min-width: 0; }
-.nav-dd-seg-copy strong { font: 600 .86rem/1.25 var(--display); color: var(--ink); letter-spacing: -.015em; }
-.nav-dd-seg-copy small { font: 400 .74rem/1.35 var(--sans); color: var(--muted); }
-.nav-links .nav-dd-seg:hover .nav-dd-seg-copy strong { color: var(--teal-deep); }
 .nav-actions { display: flex; align-items: center; gap: 10px; flex: none; }
-.nav-pill-btn { padding: 10px 16px; font-size: .84rem; }
 .nav-cta { padding: 11px 18px; font-size: .85rem; }
 .scroll-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: linear-gradient(90deg, var(--teal), var(--blue), var(--violet)); transform-origin: left; }
 .menu-toggle { display: none; width: 44px; height: 44px; position: relative; }

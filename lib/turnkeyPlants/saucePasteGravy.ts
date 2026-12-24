@@ -3,7 +3,7 @@ import type { TurnkeyPlantData } from "./types";
 
 export const saucePasteGravyData: TurnkeyPlantData = {
   page: {
-    slug: "sauce-paste-gravy-plant-setup",
+    slug: "turnkey-food-plant-setup/sauce-paste-gravy-plant-setup",
     plantCode: "PLANT 14",
     categoryLabel: "Fruits & Vegetables",
     breadcrumbTitle: "Sauce, Paste & Gravy Plant",
@@ -92,8 +92,8 @@ export const saucePasteGravyData: TurnkeyPlantData = {
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
       { tier: "Small-scale", amount: "₹40 lakh–1 crore" },
-      { tier: "Medium-scale", amount: "₹2–6 crore" },
-      { tier: "Large-scale", amount: "₹12–30 crore onwards" },
+      { tier: "Medium-scale", amount: "₹2–5 crore" },
+      { tier: "Large-scale", amount: "₹5 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -160,6 +160,13 @@ export const saucePasteGravyData: TurnkeyPlantData = {
     heading: "Raw Materials and Operating Costs",
     split: 3,
     body: "Inputs include tomato paste, ginger, garlic, chillies, vinegar, sugar, spices, oil and packaging. Tomato paste and packaging are often the biggest cost drivers. A small unit typically needs 8–12 people per shift.",
+  },
+  locations: {
+    heading: "Where to Set Up a Sauce Plant in India",
+    split: 5,
+    body: [
+      "Sauce plants sit best near tomato, chilli, ginger and garlic belts or near their HoReCa buyers. States worth comparing include Karnataka, Maharashtra, Madhya Pradesh, Tamil Nadu and Haryana. Each state page lists raw materials, food parks and schemes.",
+    ],
   },
   licences: {
     heading: "Licences and Approvals",
@@ -260,24 +267,24 @@ export const saucePasteGravyData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
-        label: "RTE and RTC food plant",
-        slug: "rte-rtc-food-plant-setup",
+        label: "Spice processing and premix plant",
+        slug: "turnkey-food-plant-setup/spice-processing-plant-setup",
+        img: asset("img/1596040033229-a9821ebd058d.jpg"),
+        icon: "chili",
+        live: true,
+      },
+      {
+        label: "RTC food plant",
+        slug: "turnkey-food-plant-setup/rtc-food-plant-setup",
         img: asset("img/1547592180-85f173990554.jpg"),
         icon: "crate",
         live: true,
       },
       {
         label: "Fruit and vegetable processing plant",
-        slug: "fruit-vegetable-processing-plant-setup",
+        slug: "turnkey-food-plant-setup/fruit-vegetable-processing-plant-setup",
         img: asset("img/1610348725531-843dff563e2c.jpg"),
         icon: "fruit",
-        live: true,
-      },
-      {
-        label: "Spice processing plant",
-        slug: "spice-processing-plant-setup",
-        img: asset("img/1596040033229-a9821ebd058d.jpg"),
-        icon: "chili",
         live: true,
       },
     ],

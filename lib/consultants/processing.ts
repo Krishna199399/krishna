@@ -4,33 +4,33 @@ import type { ConsultantPageData } from "./types";
 export const processingData: ConsultantPageData = {
   page: {
     key: "processing",
-    slug: "food-consultants/food-processing",
-    title: "Food Processing Consultants | C2Ex Consulting",
+    slug: "food-consulting/food-processing",
+    title: "Food Processing Consulting | C2Ex Consulting",
     description:
       "C2Ex provides food processing consulting for manufacturing projects, plant setup, process development, feasibility studies and project execution.",
     keywords: [
-      "food processing consultants",
+      "food processing consulting",
       "food processing consultant",
-      "food processing industry consultants",
-      "food processing consultants in India",
-      "food manufacturing consultants",
-      "food processing plant consultants",
-      "food factory consultants",
-      "food production consultants",
-      "food processing project consultants",
-      "food processing plant design consultants",
-      "food manufacturing project consultants",
-      "food production technology consultants",
+      "food processing industry consulting",
+      "food processing consulting in India",
+      "food manufacturing consulting",
+      "food processing plant consulting",
+      "food factory consulting",
+      "food production consulting",
+      "food processing project consulting",
+      "food processing plant design consulting",
+      "food manufacturing project consulting",
+      "food production technology consulting",
     ],
-    breadcrumb: ["Home", "Food Consultants", "Food Processing Consultants"],
+    breadcrumb: ["Home", "Food Consulting", "Food Processing Consulting"],
     serviceType: "Food processing manufacturing consulting",
     claudeSearch:
-      "Sector consultant page for C2Ex Food Processing Consultants in India. Covers plant planning, process development, machinery selection and layout for RTE/RTC, snacks, bakery, spices, flour and dal mills, frozen foods and fruits and vegetables.",
+      "Sector consulting page for C2Ex Food Processing Consulting in India. Covers plant planning, process development, machinery selection and layout for RTE/RTC, snacks, bakery, spices, flour and dal mills, frozen foods and fruits and vegetables.",
   },
   hero: {
-    eyebrow: "Food Consultants › Food Processing",
-    h1: { top: "Food Processing", accent: "Consultants", tail: "for Manufacturing Businesses" },
-    text: "C2Ex works as food processing consultants for businesses that are planning, building, expanding or improving a food manufacturing unit. Our food technologists and engineers turn your product and budget into a workable process, plant layout, machinery plan and bankable project.",
+    eyebrow: "Food Consulting › Food Processing",
+    h1: { top: "Food Processing", accent: "Consulting", tail: "for Manufacturing Businesses" },
+    text: "C2Ex provides food processing consulting for businesses that are planning, building, expanding or improving a food manufacturing unit. Our food technologists and engineers turn your product and budget into a workable process, plant layout, machinery plan and bankable project.",
     primary: "Discuss Your Project",
     secondary: "WhatsApp an Expert",
     tags: [
@@ -47,18 +47,18 @@ export const processingData: ConsultantPageData = {
     eyebrow: "Food Processing Consulting",
     heading: "Food Processing Consulting for New and Existing Businesses",
     text: [
-      "Food processing consultants solve one core problem: turning raw material into a safe, consistent product at a cost that leaves a margin. For a new unit, that means choosing the right process, sizing the plant, selecting machinery and getting licences and funding in place before money is spent. For an existing unit, that means finding where yield, time and money are lost, then fixing it or adding capacity without stopping production. As food processing industry consultants, C2Ex covers both. We work across ready-to-eat (RTE) and ready-to-cook (RTC) foods, snacks, bakery, spices, flour and dal milling, frozen foods and fruit and vegetable processing, from the first feasibility study to the first commercial batch.",
+      "Food processing consulting solves one core problem: turning raw material into a safe, consistent product at a cost that leaves a margin. For a new unit, that means choosing the right process, sizing the plant, selecting machinery and getting licences and funding in place before money is spent. For an existing unit, that means finding where yield, time and money are lost, then fixing it or adding capacity without stopping production. Through food processing industry consulting, C2Ex covers both. We work across ready-to-eat (RTE) and ready-to-cook (RTC) foods, snacks, bakery, spices, flour and dal milling, frozen foods and fruit and vegetable processing, from the first feasibility study to the first commercial batch.",
     ],
   },
   audience: {
-    heading: "Who Needs Food Processing Consultants?",
+    heading: "Who Needs Food Processing Consulting?",
     img: asset("img/1581092160607-ee22621dd758.jpg"),
     imgAlt: "Food processing machinery and manufacturing floor",
     motif: "factory",
     items: [
       {
         who: "First-time manufacturers",
-        text: "setting up a food factory and looking for food factory consultants who can produce a plan that a bank and an equipment vendor will both accept.",
+        text: "setting up a food factory and looking for food factory consulting that can produce a plan that a bank and an equipment vendor will both accept.",
         icon: "factory",
       },
       {
@@ -83,18 +83,18 @@ export const processingData: ConsultantPageData = {
       },
     ],
     outro:
-      "Most of our clients are looking for food processing consultants in India who can stay with the project after the report is delivered, not just write it.",
+      "Most of our clients are looking for food processing consulting in India that stays with the project after the report is delivered, not just writes it.",
   },
   pillars: {
     heading: "Food Processing Plant and Manufacturing Consulting",
     intro:
-      "As food manufacturing consultants, we cover the three areas that decide whether a plant works on paper and on the floor.",
+      "Through our food manufacturing consulting, we cover the three areas that decide whether a plant works on paper and on the floor.",
     items: [
       {
         icon: "factory",
         title: "Food Processing Plant Planning and Setup",
         text: [
-          "Working as food processing plant consultants, we size the plant to your market and raw material, plan land, buildings, utilities and hygiene zoning, and prepare the licence path. For full plant projects, see ",
+          "With food processing plant consulting, we size the plant to your market and raw material, plan land, buildings, utilities and hygiene zoning, and prepare the licence path. For full plant projects, see ",
           { text: "food processing plant setup", to: "plant" },
           " and, for cleaning, grading, milling and drying units, ",
           { text: "primary processing plant setup", to: "primary" },
@@ -107,7 +107,7 @@ export const processingData: ConsultantPageData = {
         icon: "flask",
         title: "Processing Technology and Process Development",
         text: [
-          "We turn a lab or kitchen recipe into a repeatable industrial process: process flow, critical control points, time and temperature parameters, trials and standard operating procedures (SOPs). Our food production technology consultants also test new equipment or methods, such as retort, freezing or extrusion, before you invest. See ",
+          "We turn a lab or kitchen recipe into a repeatable industrial process: process flow, critical control points, time and temperature parameters, trials and standard operating procedures (SOPs). Our food production technology consulting also tests new equipment or methods, such as retort, freezing or extrusion, before you invest. See ",
           { text: "process development", to: "process" },
           ".",
         ],
@@ -130,7 +130,7 @@ export const processingData: ConsultantPageData = {
           {
             title: "Plant Layout and Production Flow",
             text: [
-              "Our food processing plant design consultants plan one-way material flow, separate raw and finished areas, and balance the line so no single machine limits output.",
+              "Our food processing plant design consulting plans one-way material flow, separates raw and finished areas, and balances the line so no single machine limits output.",
             ],
           },
         ],
@@ -171,7 +171,7 @@ export const processingData: ConsultantPageData = {
   process: {
     heading: "From Project Evaluation to Manufacturing Execution",
     intro:
-      "As food processing project consultants, we follow a fixed sequence so each decision is made with the right information.",
+      "Through food processing project consulting, we follow a fixed sequence so each decision is made with the right information.",
     steps: [
       {
         name: "Requirement assessment",
@@ -207,7 +207,7 @@ export const processingData: ConsultantPageData = {
       },
     ],
     outro:
-      "Our food manufacturing project consultants stay involved until the first commercial batch meets specification.",
+      "Our food manufacturing project consulting stays involved until the first commercial batch meets specification.",
   },
   servicesDir: {
     heading: "Food Processing Consulting Services Offered by C2Ex",
@@ -252,9 +252,9 @@ export const processingData: ConsultantPageData = {
       },
     ],
     alsoSee: [
-      { label: "Food Consultants", key: "food" },
-      { label: "Beverage Consultants", key: "beverage" },
-      { label: "Agro-processing Consultants", key: "agro" },
+      { label: "Food Consulting", key: "food" },
+      { label: "Beverage Consulting", key: "beverage" },
+      { label: "Agro-processing Consulting", key: "agro" },
     ],
   },
   trust: {
@@ -264,18 +264,18 @@ export const processingData: ConsultantPageData = {
       "Food technologists and engineers on the same project, so the recipe, the process and the machinery fit together.",
       "Vendor-neutral machinery advice, based on your product and capacity.",
       "Experience with both new units and running plants, so we understand production pressures as well as project planning.",
-      "Practical food production consultants who work on the floor during trials, not only on reports.",
+      "Practical food production consulting that works on the floor during trials, not only on reports.",
       "Feasibility, DPR and scheme support built into the plan, not added at the end.",
     ],
   },
   faqs: {
-    heading: "Frequently Asked Questions About Food Processing Consultants",
+    heading: "Frequently Asked Questions About Food Processing Consulting",
     eyebrow: "Questions clients ask",
-    title: ["Frequently Asked Questions", "About Food Processing Consultants"],
+    title: ["Frequently Asked Questions", "About Food Processing Consulting"],
     items: [
       {
-        q: "What do food processing consultants do?",
-        a: "They help businesses plan, set up and improve food manufacturing units. This covers process design, plant layout, machinery selection, capacity planning, licences, project reports and support during installation and trial production.",
+        q: "What does food processing consulting cover?",
+        a: "It helps businesses plan, set up and improve food manufacturing units. This covers process design, plant layout, machinery selection, capacity planning, licences, project reports and support during installation and trial production.",
       },
       {
         q: "How do you decide the right production capacity?",

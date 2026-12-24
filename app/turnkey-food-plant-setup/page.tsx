@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   other: {
     "claude:search":
-      "Turnkey food manufacturing plant setup solutions directory across 28 product categories with live search, 6 sector filters, 4 project-planning modules, and enquiry form.",
+      "Turnkey food manufacturing plant setup solutions directory across 24 product categories with live search, 6 sector filters, 4 project-planning modules, and enquiry form.",
   },
 };
 

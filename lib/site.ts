@@ -39,10 +39,10 @@ type Service = { name: string; path: string; live: boolean; icon: MotifName };
 
 export const services = {
   opportunity: { name: "Business Opportunity Identification", path: "identification-on-new-business-opportunity", live: true, icon: "bean" },
-  research: { name: "Market Research & Market Survey", path: "market-research-consultants-india", live: true, icon: "bowl" },
+  research: { name: "Market Research & Market Survey", path: "market-research-consulting-india", live: true, icon: "bowl" },
   feasibility: { name: "Market Feasibility Study", path: "market-feasibility-study", live: true, icon: "crate" },
   tev: { name: "Techno-Economic Feasibility Study", path: "techno-economic-feasibility", live: true, icon: "gear" },
-  dpr: { name: "Bankable Detailed Project Report", path: "bankable-detailed-project-report-consultants-india", live: true, icon: "carton" },
+  dpr: { name: "Bankable Detailed Project Report", path: "bankable-detailed-project-report-consulting-india", live: true, icon: "carton" },
   schemes: { name: "Government Schemes & Subsidy Consulting", path: "schemes-subsidies", live: true, icon: "leaf" },
   npd: { name: "Food Product Development", path: "food-product-development", live: true, icon: "flask" },
   reverse: { name: "Reverse Formulation Development", path: "reverse-formulation", live: true, icon: "flask" },
@@ -82,20 +82,29 @@ export const serviceGroups: { label: string; items: ServiceKey[] }[] = [
 type Consultant = { name: string; path: string; live: boolean; icon: MotifName };
 
 export const consultants = {
-  food: { name: "Food Consultants", path: "food-consultants", live: true, icon: "bowl" },
-  processing: { name: "Food Processing Consultants", path: "food-consultants/food-processing", live: true, icon: "factory" },
-  beverage: { name: "Beverage Consultants", path: "food-consultants/beverage", live: true, icon: "bottle" },
-  dairy: { name: "Dairy Consultants", path: "food-consultants/dairy", live: true, icon: "carton" },
-  nutraceutical: { name: "Nutraceutical Consultants", path: "food-consultants/nutraceutical", live: true, icon: "flask" },
-  essentialOil: { name: "Essential Oil & Extract Consultants", path: "food-consultants/essential-oils-extracts", live: true, icon: "drop" },
-  agro: { name: "Agro-processing Consultants", path: "food-consultants/agro-processing", live: true, icon: "wheat" },
-  beverageNpd: { name: "Beverage Product Development Consultants", path: "food-consultants/beverage/product-development", live: true, icon: "flask" },
-  beverageFormulation: { name: "Beverage Formulation Consultants", path: "food-consultants/beverage/formulation", live: true, icon: "jar" },
-  beveragePlant: { name: "Beverage Plant Setup Consultants", path: "food-consultants/beverage/plant-setup", live: true, icon: "factory" },
+  food: { name: "Food Consulting", path: "food-consulting", live: true, icon: "bowl" },
+  processing: { name: "Food Processing Consulting", path: "food-consulting/food-processing", live: true, icon: "factory" },
+  beverage: { name: "Beverage Consulting", path: "food-consulting/beverage", live: true, icon: "bottle" },
+  dairy: { name: "Dairy Consulting", path: "food-consulting/dairy", live: true, icon: "carton" },
+  nutraceutical: { name: "Nutraceutical Consulting", path: "food-consulting/nutraceutical", live: true, icon: "flask" },
+  essentialOil: { name: "Essential Oil & Extract Consulting", path: "food-consulting/essential-oils-extracts", live: true, icon: "drop" },
+  agro: { name: "Agro-processing Consulting", path: "food-consulting/agro-processing", live: true, icon: "wheat" },
+  beverageNpd: { name: "Beverage Product Development Consulting", path: "food-consulting/beverage/product-development", live: true, icon: "flask" },
+  beverageFormulation: { name: "Beverage Formulation Consulting", path: "food-consulting/beverage/formulation", live: true, icon: "jar" },
+  beveragePlant: { name: "Beverage Plant Setup Consulting", path: "food-consulting/beverage/plant-setup", live: true, icon: "factory" },
 } satisfies Record<string, Consultant>;
 
 export type ConsultantKey = keyof typeof consultants;
 export type SegmentConsultantKey = "processing" | "beverage" | "dairy" | "nutraceutical" | "essentialOil" | "agro";
+
+export const consultantGroups: { label: string; items: ConsultantKey[] }[] = [
+  { label: "Multi-Sector & Agri-Food", items: ["food", "processing", "agro"] },
+  { label: "Dairy, Nutrition & Extracts", items: ["dairy", "nutraceutical", "essentialOil"] },
+  {
+    label: "Beverage Consulting",
+    items: ["beverage", "beverageNpd", "beverageFormulation", "beveragePlant"],
+  },
+];
 
 /** Text with inline links: plain strings, internal service/consultant links, or explicit href links. */
 export type Rich = (

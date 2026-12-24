@@ -7,7 +7,7 @@ const img = (id: string) => asset(`img/${id}.jpg`);
 export const dprData: ServicePageData = {
   page: {
     key: "dpr" as ServiceKey,
-    slug: "bankable-detailed-project-report-consultants-india",
+    slug: "bankable-detailed-project-report-consulting-india",
     title: "Bankable DPR – Project Report for Bank Loan - C2Ex",
     description:
       "Bank-ready detailed project reports for food processing, dairy, beverage and agri units: market, technical plan, project cost, CMA data and projections.",

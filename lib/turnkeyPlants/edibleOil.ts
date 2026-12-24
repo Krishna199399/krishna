@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const edibleOilData: TurnkeyPlantData = {
   page: {
-    slug: "edible-oil-plant-setup",
-    plantCode: "PLANT 09",
+    slug: "turnkey-food-plant-setup/edible-oil-plant-setup",
+    plantCode: "PLANT 10",
     categoryLabel: "Ingredients",
     breadcrumbTitle: "Edible Oil Plant",
     metaTitle: "Edible Oil Plant Setup: Cost, Machinery & Capacity - C2Ex",
@@ -65,13 +65,13 @@ export const edibleOilData: TurnkeyPlantData = {
     rows: [
       {
         tier: "Small-scale",
-        capacity: "1–5 tonnes seed/day",
+        capacity: "500 kg–1 tonne/day",
         basis: "1–2 shifts, cold press or expeller, filter press",
         bestFor: "Premium brands, FPOs",
       },
       {
         tier: "Medium-scale",
-        capacity: "10–50 tonnes seed/day",
+        capacity: "5–10 tonnes/day",
         basis: "Multiple expellers, filtration, auto filling",
         bestFor: "Regional oil brands",
       },
@@ -91,9 +91,9 @@ export const edibleOilData: TurnkeyPlantData = {
     intro: "Indicative project investment, excluding land:",
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
-      { tier: "Small-scale", amount: "₹25–80 lakh" },
+      { tier: "Small-scale", amount: "₹25 lakh–1.5 crore" },
       { tier: "Medium-scale", amount: "₹2–8 crore" },
-      { tier: "Large-scale", amount: "₹40–150 crore onwards" },
+      { tier: "Large-scale", amount: "₹40–50 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -162,6 +162,13 @@ export const edibleOilData: TurnkeyPlantData = {
     split: 3,
     body: "Oilseed is 80% or more of your running cost, so buying price decides profit. Oil cake sales offset part of it. Other drivers: packaging, power and labour. A small unit typically needs 4–8 people per shift.",
   },
+  locations: {
+    heading: "Where to Set Up an Edible Oil Plant in India",
+    split: 5,
+    body: [
+      "Oil mills should sit close to their oilseed belt. States worth comparing include Rajasthan for mustard, Gujarat for groundnut, Madhya Pradesh for soybean, Kerala for coconut and Andhra Pradesh. Each state page lists raw materials, food parks and schemes.",
+    ],
+  },
   licences: {
     heading: "Licences and Approvals",
     split: 2,
@@ -228,7 +235,7 @@ export const edibleOilData: TurnkeyPlantData = {
     items: [
       {
         q: "How much does a small cold-pressed oil unit cost?",
-        a: "A small cold-press or wooden ghani unit typically needs ₹25–80 lakh excluding land, depending on the number of presses, filtration and filling. A DPR confirms the right figure for your seeds and capacity.",
+        a: "A small cold-press or wooden ghani unit typically needs ₹25 lakh to ₹1.5 crore excluding land, depending on the number of presses, filtration and filling. A DPR confirms the right figure for your seeds and capacity.",
       },
       {
         q: "Cold-pressed or expeller: which is better?",
@@ -262,24 +269,24 @@ export const edibleOilData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
-        label: "Pulses and dal mill",
-        slug: "pulses-dal-mill-plant-setup",
+        label: "Pulses, grains and dal mill",
+        slug: "turnkey-food-plant-setup/pulses-grains-dal-mill-plant-setup",
         img: asset("img/1500382017468-9049fed747ef.jpg"),
         icon: "wheat",
         live: true,
       },
       {
-        label: "Essential oil and oleoresin plant",
-        slug: "essential-oil-oleoresin-plant-setup",
+        label: "Herbal extract and essential oil plant",
+        slug: "turnkey-food-plant-setup/herbal-extract-essential-oil-plant-setup",
         img: asset("img/1608571423902-eed4a5ad8108.jpg"),
         icon: "drop",
         live: true,
       },
       {
-        label: "Millet processing plant",
-        slug: "millet-processing-plant-setup",
-        img: asset("img/1574323347407-f5e1ad6d020b.jpg"),
-        icon: "wheat",
+        label: "Protein extraction plant",
+        slug: "turnkey-food-plant-setup/protein-extraction-plant-setup",
+        img: asset("img/1579722821273-0f6c7d44362f.jpg"),
+        icon: "flask",
         live: true,
       },
     ],

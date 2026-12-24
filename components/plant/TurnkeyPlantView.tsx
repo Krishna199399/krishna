@@ -303,6 +303,7 @@ export default function TurnkeyPlantView({ data }: { data: TurnkeyPlantData }) {
       { id: "machinery", label: data.machinery.heading },
       { id: "process", label: data.processFlow.heading },
       { id: "utilities", label: data.utilities.heading },
+      ...(data.locations ? [{ id: "locations", label: data.locations.heading }] : []),
       { id: "licences", label: data.licences.heading },
       { id: "roadmap", label: data.projectMoves.heading },
       { id: "faqs", label: data.faqs.heading },
@@ -439,17 +440,31 @@ export default function TurnkeyPlantView({ data }: { data: TurnkeyPlantData }) {
             <div className="tp-sec" id="product-scope">
               <SplitHeading text={data.productFamilies.heading} split={data.productFamilies.split} />
               {data.productFamilies.intro && <p className="tp-p">{data.productFamilies.intro}</p>}
-              <ul className="tp-bullet-cards">
-                {data.productFamilies.items.map((item, i) => (
-                  <li key={item.name}>
-                    <span className="tp-idx">{pad(i + 1)}</span>
-                    <p><strong>{item.name}:</strong> {item.desc}</p>
-                  </li>
-                ))}
-              </ul>
-              <aside className="tp-callout">
-                <p>{data.productFamilies.closingNote}</p>
-              </aside>
+              {data.productFamilies.subSections && (
+                <div className="tp-util-grid">
+                  {data.productFamilies.subSections.map((sub) => (
+                    <div key={sub.heading} className="tp-util-item">
+                      <h3>{sub.heading}</h3>
+                      <p>{sub.body}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              {data.productFamilies.items && (
+                <ul className="tp-bullet-cards">
+                  {data.productFamilies.items.map((item, i) => (
+                    <li key={item.name}>
+                      <span className="tp-idx">{pad(i + 1)}</span>
+                      <p><strong>{item.name}:</strong> {item.desc}</p>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {data.productFamilies.closingNote && (
+                <aside className="tp-callout">
+                  <p>{data.productFamilies.closingNote}</p>
+                </aside>
+              )}
             </div>
 
             {/* Configurations */}
@@ -607,6 +622,15 @@ export default function TurnkeyPlantView({ data }: { data: TurnkeyPlantData }) {
               </div>
             </div>
 
+            {data.locations && (
+              <div className="tp-sec" id="locations">
+                <SplitHeading text={data.locations.heading} split={data.locations.split} />
+                <div className="tp-callout">
+                  <p><RichText parts={data.locations.body} /></p>
+                </div>
+              </div>
+            )}
+
             {/* Licences */}
             <div className="tp-sec" id="licences">
               <SplitHeading text={data.licences.heading} split={data.licences.split} />
@@ -722,10 +746,14 @@ export default function TurnkeyPlantView({ data }: { data: TurnkeyPlantData }) {
               <div className="tp-related-box">
                 <span className="tp-related-label">{data.readyPlan.relatedHeading}</span>
                 <div className="tp-related-grid">
-                  {data.readyPlan.relatedPlants.map((rp, i) => (
+                  {data.readyPlan.relatedPlants.map((rp, i) => {
+                    const rpPath = rp.slug.startsWith("turnkey-food-plant-setup/")
+                      ? rp.slug
+                      : `turnkey-food-plant-setup/${rp.slug}`;
+                    return (
                     <a
                       key={rp.slug}
-                      href={rp.live ? pageHref(rp.slug) : "#contact"}
+                      href={rp.live ? pageHref(rpPath) : "#contact"}
                       className="tp-related-card"
                       onClick={rp.live ? undefined : (e) => dispatchInquiry(rp.label, e)}
                     >
@@ -745,7 +773,8 @@ export default function TurnkeyPlantView({ data }: { data: TurnkeyPlantData }) {
                         <span className="tp-related-foot"><Arrow /></span>
                       </div>
                     </a>
-                  ))}
+                    );
+                  })}
                 </div>
               </div>
             </div>

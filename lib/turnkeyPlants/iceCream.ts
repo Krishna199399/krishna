@@ -3,8 +3,8 @@ import type { TurnkeyPlantData } from "./types";
 
 export const iceCreamData: TurnkeyPlantData = {
   page: {
-    slug: "ice-cream-plant-setup",
-    plantCode: "PLANT 16",
+    slug: "turnkey-food-plant-setup/ice-cream-plant-setup",
+    plantCode: "PLANT 15",
     categoryLabel: "Dairy & Frozen",
     breadcrumbTitle: "Ice Cream Plant",
     metaTitle: "Ice Cream Plant Setup: Cost, Machinery & Capacity - C2Ex",
@@ -71,13 +71,13 @@ export const iceCreamData: TurnkeyPlantData = {
       },
       {
         tier: "Medium-scale",
-        capacity: "2,000–5,000 litres/day",
+        capacity: "1,000–1,500 litres/day",
         basis: "2 shifts, continuous freezer, cup filling",
         bestFor: "Regional brands",
       },
       {
         tier: "Large-scale",
-        capacity: "20,000 litres/day and above",
+        capacity: "2–5 tonnes/day",
         basis: "Multiple continuous freezers, stick and cone lines",
         bestFor: "National brands",
       },
@@ -92,8 +92,8 @@ export const iceCreamData: TurnkeyPlantData = {
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
       { tier: "Small-scale", amount: "₹50 lakh–1.5 crore" },
-      { tier: "Medium-scale", amount: "₹4–10 crore" },
-      { tier: "Large-scale", amount: "₹25–60 crore onwards" },
+      { tier: "Medium-scale", amount: "₹2–4 crore" },
+      { tier: "Large-scale", amount: "₹8 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -161,6 +161,13 @@ export const iceCreamData: TurnkeyPlantData = {
     split: 3,
     body: "Inputs include milk, cream, milk powder, sugar, stabilisers, flavours and packaging. Electricity and cold chain logistics are big ongoing costs. Sales peak sharply in summer, so plan cash flow for slow months. A small unit typically needs 8–15 people per shift.",
   },
+  locations: {
+    heading: "Where to Set Up an Ice Cream Plant in India",
+    split: 5,
+    body: [
+      "Ice cream plants need reliable milk supply and a short cold chain to their market. States worth comparing include Gujarat, Maharashtra, Karnataka, Uttar Pradesh and Punjab. Each state page lists raw materials, food parks and schemes.",
+    ],
+  },
   licences: {
     heading: "Licences and Approvals",
     split: 2,
@@ -211,7 +218,7 @@ export const iceCreamData: TurnkeyPlantData = {
       ],
       [
         "Plant and refrigeration planning with our ",
-        { text: "dairy consultants", consultant: "dairy" },
+        { text: "dairy consulting", consultant: "dairy" },
       ],
       [
         { text: "Turnkey project execution", to: "turnkey" },
@@ -259,23 +266,23 @@ export const iceCreamData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
-        label: "Dairy processing plant",
-        slug: "dairy-processing-plant-setup",
-        img: asset("img/1550583724-b2692b85b150.jpg"),
+        label: "Frozen food plant",
+        slug: "turnkey-food-plant-setup/frozen-food-plant-setup",
+        img: asset("img/1586528116311-ad8dd3c8310d.jpg"),
         icon: "carton",
         live: true,
       },
       {
-        label: "Chocolate and confectionery plant",
-        slug: "chocolate-confectionery-plant-setup",
+        label: "Nutraceutical gummies, candies and chocolates plant",
+        slug: "turnkey-food-plant-setup/nutraceutical-gummies-candies-chocolates-plant-setup",
         img: asset("img/1509440159596-0249088772ff.jpg"),
         icon: "bean",
         live: true,
       },
       {
-        label: "Frozen food plant",
-        slug: "frozen-food-plant-setup",
-        img: asset("img/1586528116311-ad8dd3c8310d.jpg"),
+        label: "Dairy processing plant",
+        slug: "turnkey-food-plant-setup/dairy-processing-plant-setup",
+        img: asset("img/1550583724-b2692b85b150.jpg"),
         icon: "carton",
         live: true,
       },

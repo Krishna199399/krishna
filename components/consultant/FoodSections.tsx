@@ -137,7 +137,7 @@ export function Hero() {
                     <li key={s.key}>
                       <a href={c.live ? pageHref(c.path) : "#segments"}>
                         <Motif name={c.icon} size={17} strokeWidth={2.2} />
-                        <span>{c.name.replace(" Consultants", "")}</span>
+                        <span>{c.name.replace(" Consulting", "")}</span>
                       </a>
                     </li>
                   );

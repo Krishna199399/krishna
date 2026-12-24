@@ -3,7 +3,7 @@ import type { TurnkeyPlantData } from "./types";
 
 export const fruitVegetableData: TurnkeyPlantData = {
   page: {
-    slug: "fruit-vegetable-processing-plant-setup",
+    slug: "turnkey-food-plant-setup/fruit-vegetable-processing-plant-setup",
     plantCode: "PLANT 05",
     categoryLabel: "Fruits & Vegetables",
     breadcrumbTitle: "Fruit & Vegetable Processing Plant",
@@ -91,8 +91,8 @@ export const fruitVegetableData: TurnkeyPlantData = {
     columns: ["Configuration", "Indicative project investment"],
     tierRows: [
       { tier: "Small-scale", amount: "₹40 lakh–1.2 crore" },
-      { tier: "Medium-scale", amount: "₹3–8 crore" },
-      { tier: "Large-scale", amount: "₹20–50 crore onwards" },
+      { tier: "Medium-scale", amount: "₹1.5–5 crore" },
+      { tier: "Large-scale", amount: "₹10 crore onwards" },
     ],
     budgetColumns: ["Component", "What it covers"],
     budgetRows: [
@@ -159,6 +159,13 @@ export const fruitVegetableData: TurnkeyPlantData = {
     heading: "Raw Materials and Operating Costs",
     split: 3,
     body: "Fruit is your biggest cost and is highly seasonal. You will buy a lot in a short window, so working capital and storage planning are critical. Other drivers: packaging, sugar, fuel and labour. Small units need 8–15 people in season.",
+  },
+  locations: {
+    heading: "Where to Set Up a Fruit & Vegetable Processing Plant in India",
+    split: 5,
+    body: [
+      "Processing plants must sit inside fruit and vegetable belts to cut losses. States worth comparing include Maharashtra, Andhra Pradesh, Uttar Pradesh, Himachal Pradesh, Punjab and Karnataka. Each state page lists raw materials, food parks and schemes.",
+    ],
   },
   licences: {
     heading: "Licences and Approvals",
@@ -261,8 +268,8 @@ export const fruitVegetableData: TurnkeyPlantData = {
     relatedHeading: "Related plant guides:",
     relatedPlants: [
       {
-        label: "Juice processing plant",
-        slug: "juice-processing-plant-setup",
+        label: "Juice and pulp extraction plant",
+        slug: "turnkey-food-plant-setup/juice-pulp-extraction-plant-setup",
         img: asset("img/1622597467836-f3285f2131b8.jpg"),
         icon: "citrus",
         live: true,
@@ -275,10 +282,10 @@ export const fruitVegetableData: TurnkeyPlantData = {
         live: true,
       },
       {
-        label: "Sauce and gravy plant",
-        slug: "sauce-paste-gravy-plant-setup",
-        img: asset("img/1604908176997-125f25cc6f3d.jpg"),
-        icon: "jar",
+        label: "Frozen food plant",
+        slug: "frozen-food-plant-setup",
+        img: asset("img/1586528116311-ad8dd3c8310d.jpg"),
+        icon: "carton",
         live: true,
       },
     ],
