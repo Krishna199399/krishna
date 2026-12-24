@@ -781,7 +781,7 @@ export const keralaData: StatePageData = {
         "state": "Karnataka",
         "slug": "karnataka",
         "summary": "coffee, spices and millets",
-        "live": false
+        "live": true
       },
       {
         "state": "Tamil Nadu",

@@ -608,7 +608,7 @@ export const goaData: StatePageData = {
         "state": "Karnataka",
         "slug": "karnataka",
         "summary": "coastal cashew, coconut and spices",
-        "live": false
+        "live": true
       },
       {
         "state": "Maharashtra",

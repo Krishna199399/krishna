@@ -174,7 +174,9 @@ export const pulsesGrainsDalMillData: TurnkeyPlantData = {
       { text: "Rajasthan", path: "locations/india/rajasthan" },
       ", ",
       { text: "Uttar Pradesh", path: "locations/india/uttar-pradesh" },
-      " and Karnataka. Each state page lists raw materials, food parks and schemes.",
+      " and ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

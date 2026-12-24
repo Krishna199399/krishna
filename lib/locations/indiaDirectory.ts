@@ -7,9 +7,9 @@ export const indiaHubMeta = {
   slug: "locations/india",
   title: "Food Processing & Manufacturing Opportunities by State in India | C2Ex Consulting",
   description:
-    "Explore C2Ex Regional Opportunity Intelligence across 33 Indian states and union territories: agricultural raw materials, ODOP districts, food parks, state policies and feasibility planning.",
+    "Explore C2Ex Regional Opportunity Intelligence across 34 Indian states and union territories: agricultural raw materials, ODOP districts, food parks, state policies and feasibility planning.",
   claudeSearch:
-    "Regional Opportunity Intelligence hub for India covering 6 regions and 33 states/UTs with state-wise raw materials, ODOP districts, Mega Food Parks, state policies and enquiry form.",
+    "Regional Opportunity Intelligence hub for India covering 6 regions and 34 states/UTs with state-wise raw materials, ODOP districts, Mega Food Parks, state policies and enquiry form.",
   breadcrumb: ["Home", "Opportunities by State"],
 };
 
@@ -17,10 +17,10 @@ export const indiaHubHero = {
   eyebrow: "REGIONAL OPPORTUNITY INTELLIGENCE",
   h1Top: "Food manufacturing opportunities across",
   h1Accent: "India’s states.",
-  copy: "Every Indian state brings a different mix of raw materials, ODOP district clusters, industrial infrastructure and state-level incentives. Compare regional manufacturing strengths across all 33 state and union territory guides before selecting a location or planning a plant.",
+  copy: "Every Indian state brings a different mix of raw materials, ODOP district clusters, industrial infrastructure and state-level incentives. Compare regional manufacturing strengths across all 34 state and union territory guides before selecting a location or planning a plant.",
   img: img("1500382017468-9049fed747ef"),
   imgAlt: "Agricultural crops and processing belts across India",
-  statValue: "33 State & UT Guides",
+  statValue: "34 State & UT Guides",
   statLabel: "Organized across 6 Indian regions",
 };
 
@@ -29,7 +29,7 @@ export const indiaHubIntro = {
   heading: "Compare regional resources, clusters and schemes.",
   copy: "Browse by geographic region or search by state, union territory or crop to open a detailed guide covering sourcing areas, ODOP district mapping, food parks, state schemes and investor feasibility checks.",
   searchPlaceholder: "Search state, union territory, crop or district...",
-  emptyText: "No matching states or union territories found. Clear your filter to view all 33 guides.",
+  emptyText: "No matching states or union territories found. Clear your filter to view all 34 guides.",
   cardAction: "Explore state guide",
 };
 
@@ -237,6 +237,17 @@ export const INDIA_STATES: StateDirectoryEntry[] = [
     highlights: ["Tomato","Potato","Green chilli"],
     img: img("1500382017468-9049fed747ef"),
     icon: "leaf",
+    live: true,
+  },
+  {
+    slug: "karnataka",
+    name: "Karnataka",
+    isUt: false,
+    region: "south",
+    summary: "Millets, coffee, fruits and vegetables with access to the Bengaluru market.",
+    highlights: ["Ragi and millets", "Coffee", "Fruits and vegetables"],
+    img: img("1544145945-f90425340c7e"),
+    icon: "bean",
     live: true,
   },
   {

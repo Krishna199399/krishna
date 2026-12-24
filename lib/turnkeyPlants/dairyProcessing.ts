@@ -183,7 +183,9 @@ export const dairyProcessingData: TurnkeyPlantData = {
       { text: "Punjab", path: "locations/india/punjab" },
       ", ",
       { text: "Maharashtra", path: "locations/india/maharashtra" },
-      " and Karnataka. Each state page lists raw materials, food parks and schemes.",
+      " and ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

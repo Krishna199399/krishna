@@ -172,7 +172,9 @@ export const extrudedSnacksData: TurnkeyPlantData = {
     heading: "Where to Set Up an Extruded Snacks Plant in India",
     split: 6,
     body: [
-      "Plants benefit from steady maize and grain supply and fast access to retail markets. States worth comparing include Karnataka, ",
+      "Plants benefit from steady maize and grain supply and fast access to retail markets. States worth comparing include ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ", ",
       { text: "Bihar", path: "locations/india/bihar" },
       " and ",
       { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },

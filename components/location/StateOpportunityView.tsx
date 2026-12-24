@@ -66,21 +66,38 @@ function StateRichText({ parts }: { parts: StateRich }) {
 function StateBlocks({ blocks, className = "tp-p" }: { blocks: StateBlock[]; className?: string }) {
   return (
     <>
-      {blocks.map((b, i) =>
-        b.type === "p" ? (
-          <p key={i} className={className}>
-            <StateRichText parts={b.content} />
-          </p>
-        ) : (
-          <ul key={i} className="st-ul">
-            {b.items.map((item, j) => (
-              <li key={j}>
-                <StateRichText parts={item} />
-              </li>
-            ))}
-          </ul>
-        )
-      )}
+      {blocks.map((b, i) => {
+        if (b.type === "p") {
+          return (
+            <p key={i} className={className}>
+              <StateRichText parts={b.content} />
+            </p>
+          );
+        }
+        if (b.type === "ul") {
+          return (
+            <ul key={i} className="st-ul">
+              {b.items.map((item, j) => (
+                <li key={j}>
+                  <StateRichText parts={item} />
+                </li>
+              ))}
+            </ul>
+          );
+        }
+        if (b.type === "h3") {
+          return (
+            <h3 key={i} className="tp-h3" style={{ marginTop: i > 0 ? "20px" : 0 }}>
+              {b.text}
+            </h3>
+          );
+        }
+        return (
+          <aside key={i} className={b.tone === "teal" ? "tp-callout tp-callout--teal" : "tp-callout"}>
+            <p><StateRichText parts={b.content} /></p>
+          </aside>
+        );
+      })}
     </>
   );
 }
@@ -412,6 +429,11 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
               </h1>
               <Reveal delay={0.28}>
                 <p className="tp-lead"><StateRichText parts={data.lead} /></p>
+                {data.leadSecondary && (
+                  <p className="tp-lead" style={{ marginTop: "12px" }}>
+                    <StateRichText parts={data.leadSecondary} />
+                  </p>
+                )}
               </Reveal>
               <Reveal delay={0.36} className="tp-head-actions">
                 <Magnetic
@@ -573,6 +595,11 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
                   </li>
                 ))}
               </ol>
+              {data.evaluation.outro && (
+                <div className="tp-p-top">
+                  <StateBlocks blocks={data.evaluation.outro} />
+                </div>
+              )}
               <div className="tp-inline-action">
                 <a
                   href="#contact"

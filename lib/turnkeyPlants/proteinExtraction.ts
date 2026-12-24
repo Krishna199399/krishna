@@ -194,7 +194,9 @@ export const proteinExtractionData: TurnkeyPlantData = {
       { text: "Rajasthan", path: "locations/india/rajasthan" },
       " and ",
       { text: "Gujarat", path: "locations/india/gujarat" },
-      " for pulses and peanut, and Karnataka for millets. Each state page lists raw materials, food parks and schemes.",
+      " for pulses and peanut, and ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      " for millets. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

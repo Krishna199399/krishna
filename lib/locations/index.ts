@@ -12,6 +12,7 @@ import { haryanaData } from "./states/haryana";
 import { himachalPradeshData } from "./states/himachal-pradesh";
 import { jammuKashmirData } from "./states/jammu-kashmir";
 import { jharkhandData } from "./states/jharkhand";
+import { karnatakaData } from "./states/karnataka";
 import { keralaData } from "./states/kerala";
 import { ladakhData } from "./states/ladakh";
 import { madhyaPradeshData } from "./states/madhya-pradesh";
@@ -48,6 +49,7 @@ export const STATE_PAGES: Record<string, StatePageData> = {
   "himachal-pradesh": himachalPradeshData,
   "jammu-kashmir": jammuKashmirData,
   "jharkhand": jharkhandData,
+  "karnataka": karnatakaData,
   "kerala": keralaData,
   "ladakh": ladakhData,
   "madhya-pradesh": madhyaPradeshData,

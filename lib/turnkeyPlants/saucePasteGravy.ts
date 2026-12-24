@@ -165,7 +165,9 @@ export const saucePasteGravyData: TurnkeyPlantData = {
     heading: "Where to Set Up a Sauce Plant in India",
     split: 5,
     body: [
-      "Sauce plants sit best near tomato, chilli, ginger and garlic belts or near their HoReCa buyers. States worth comparing include Karnataka, ",
+      "Sauce plants sit best near tomato, chilli, ginger and garlic belts or near their HoReCa buyers. States worth comparing include ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ", ",
       { text: "Maharashtra", path: "locations/india/maharashtra" },
       ", ",
       { text: "Madhya Pradesh", path: "locations/india/madhya-pradesh" },

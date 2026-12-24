@@ -217,7 +217,9 @@ export const rtcFoodData: TurnkeyPlantData = {
     heading: "Where to Set Up an RTC Food Plant in India",
     split: 5,
     body: [
-      "RTC plants work best close to grain, pulse and vegetable supply and to their main markets. States worth comparing include Karnataka, ",
+      "RTC plants work best close to grain, pulse and vegetable supply and to their main markets. States worth comparing include ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ", ",
       { text: "Tamil Nadu", path: "locations/india/tamil-nadu" },
       ", ",
       { text: "Andhra Pradesh", path: "locations/india/andhra-pradesh" },

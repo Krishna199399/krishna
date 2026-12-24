@@ -196,7 +196,9 @@ export const juicePulpData: TurnkeyPlantData = {
       { text: "Himachal Pradesh", path: "locations/india/himachal-pradesh" },
       " for apple, ",
       { text: "Punjab", path: "locations/india/punjab" },
-      " for kinnow and Karnataka for mixed fruit. Each state page lists raw materials, food parks and schemes.",
+      " for kinnow and ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      " for mixed fruit. Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

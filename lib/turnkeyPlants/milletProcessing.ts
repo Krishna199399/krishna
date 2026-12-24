@@ -157,7 +157,9 @@ export const milletProcessingData: TurnkeyPlantData = {
     heading: "Where to Set Up a Millet Processing Plant in India",
     split: 5,
     body: [
-      "Millet plants should sit close to growing belts and FPOs. States worth comparing include Karnataka, ",
+      "Millet plants should sit close to growing belts and FPOs. States worth comparing include ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ", ",
       { text: "Rajasthan", path: "locations/india/rajasthan" },
       ", ",
       { text: "Maharashtra", path: "locations/india/maharashtra" },

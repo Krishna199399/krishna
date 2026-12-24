@@ -14,7 +14,9 @@ export type StateRich = StateRichSpan[];
 
 export type StateBlock =
   | { type: "p"; content: StateRich }
-  | { type: "ul"; items: StateRich[] };
+  | { type: "ul"; items: StateRich[] }
+  | { type: "h3"; text: string }
+  | { type: "callout"; tone?: "teal"; content: StateRich };
 
 export type StateTable = {
   headers: string[];
@@ -43,6 +45,7 @@ export type StatePageData = {
   h1Top: string;
   h1Accent: string;
   lead: StateRich;
+  leadSecondary?: StateRich;
   landscape: {
     heading: string;
     blocks: StateBlock[];
@@ -83,6 +86,7 @@ export type StatePageData = {
     heading: string;
     intro: StateBlock[];
     items: StateRich[];
+    outro?: StateBlock[];
     ctaLabel: string;
   };
   c2exSupport: {

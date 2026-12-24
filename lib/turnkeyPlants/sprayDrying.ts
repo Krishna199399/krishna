@@ -182,7 +182,9 @@ export const sprayDryingData: TurnkeyPlantData = {
     heading: "Where to Set Up a Spray Drying Plant in India",
     split: 5,
     body: [
-      "Plants should sit close to their raw material or their buyers. States worth comparing include Karnataka and ",
+      "Plants should sit close to their raw material or their buyers. States worth comparing include ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      " and ",
       { text: "Kerala", path: "locations/india/kerala" },
       " for coffee and coconut, ",
       { text: "Assam", path: "locations/india/assam" },

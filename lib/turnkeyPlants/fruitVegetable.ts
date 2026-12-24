@@ -174,7 +174,9 @@ export const fruitVegetableData: TurnkeyPlantData = {
       { text: "Himachal Pradesh", path: "locations/india/himachal-pradesh" },
       ", ",
       { text: "Punjab", path: "locations/india/punjab" },
-      " and Karnataka. Each state page lists raw materials, food parks and schemes.",
+      " and ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ". Each state page lists raw materials, food parks and schemes.",
     ],
   },
   licences: {

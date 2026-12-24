@@ -761,7 +761,7 @@ export const telanganaData: StatePageData = {
         "state": "Karnataka",
         "slug": "karnataka",
         "summary": "millets, coffee and horticulture",
-        "live": false
+        "live": true
       },
       {
         "state": "Maharashtra",

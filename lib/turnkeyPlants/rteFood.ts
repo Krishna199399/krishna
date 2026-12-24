@@ -220,7 +220,9 @@ export const rteFoodData: TurnkeyPlantData = {
     heading: "Where to Set Up an RTE Food Plant in India",
     split: 5,
     body: [
-      "RTE plants sit best close to their retail markets and to nut, grain and millet supply. States worth comparing include Karnataka, ",
+      "RTE plants sit best close to their retail markets and to nut, grain and millet supply. States worth comparing include ",
+      { text: "Karnataka", path: "locations/india/karnataka" },
+      ", ",
       { text: "Maharashtra", path: "locations/india/maharashtra" },
       ", ",
       { text: "Gujarat", path: "locations/india/gujarat" },

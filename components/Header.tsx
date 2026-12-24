@@ -114,7 +114,7 @@ const MEGA_MENUS: MegaMenuConfig[] = [
     id: "locations",
     label: "Opportunities by State",
     hubHref: locationsHubHref,
-    eyebrow: "Regional Opportunity Intelligence · 33 States & UTs",
+    eyebrow: `Regional Opportunity Intelligence · ${INDIA_STATES.length} States & UTs`,
     heading: "Explore raw materials, districts, food parks and schemes across 6 regions",
     allLabel: "All states & UTs",
     groups: INDIA_REGIONS.map((r) => ({
