@@ -22,6 +22,7 @@ import { trapOverlayWheel, useLenisLock } from "./SmoothScroll";
 const servicesHubHref = pageHref("services");
 const consultantsHubHref = pageHref("consulting");
 const plantSetupHref = pageHref("turnkey-food-plant-setup");
+const businessOpportunitiesHref = pageHref("business-opportunities");
 const locationsHubHref = pageHref("locations/india");
 const consultantsSegHref = pageHref(consultants.food.path, "#segments");
 
@@ -220,6 +221,147 @@ export default function Header({ home = true }: { home?: boolean }) {
     setHidden(y > 400 && y > prev && !open && !activeMenu);
   });
 
+  const renderMegaMenu = (menu: MegaMenuConfig) => {
+    const isOpen = activeMenu === menu.id;
+    return (
+      <div
+        key={menu.id}
+        ref={(el) => {
+          ddWrapRefs.current[menu.id] = el;
+        }}
+        className="nav-dd-wrap"
+        data-lenis-prevent={isOpen ? "" : undefined}
+        onMouseEnter={() => openMenu(menu.id)}
+        onMouseLeave={scheduleClose}
+        onBlur={(e) => {
+          if (!e.currentTarget.contains(e.relatedTarget as Node | null)) closeNow();
+        }}
+        onKeyDown={(e) => {
+          if (e.key === "Escape") closeNow();
+        }}
+      >
+        <a
+          href={menu.hubHref}
+          className={`nav-dd-trigger${isOpen ? " open" : ""}`}
+          aria-expanded={isOpen}
+          onFocus={() => openMenu(menu.id)}
+        >
+          <span>{menu.label}</span>
+        </a>
+        <AnimatePresence>
+          {isOpen && (
+            <motion.div
+              className="nav-dd"
+              data-lenis-prevent=""
+              onMouseEnter={() => openMenu(menu.id)}
+              onMouseLeave={scheduleClose}
+              initial={{ opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 6 }}
+              transition={{ duration: 0.2, ease }}
+            >
+              <div
+                className="nav-dd-inner"
+                ref={(el) => {
+                  ddInnerRefs.current[menu.id] = el;
+                }}
+              >
+                <div className="nav-dd-head">
+                  <div>
+                    <small>{menu.eyebrow}</small>
+                    <strong>{menu.heading}</strong>
+                  </div>
+                  <a href={menu.hubHref} className="text-link" onClick={closeNow}>
+                    {menu.allLabel} <Arrow />
+                  </a>
+                </div>
+                <div className="nav-dd-grid">
+                  {menu.groups.map((g) => (
+                    <div key={g.label} className="nav-dd-col">
+                      <span className="nav-dd-group">{g.label}</span>
+                      <ul>
+                        {g.items.map((item) => (
+                          <li key={item.key}>
+                            <a
+                              href={item.href}
+                              className={item.live ? "live" : ""}
+                              onClick={closeNow}
+                            >
+                              <Motif name={item.icon} size={15} strokeWidth={2} />
+                              <span>{item.name}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </div>
+    );
+  };
+
+  const renderMobileAccordion = (menu: MegaMenuConfig, stepNum: number) => {
+    const isExp = expandedGroup === menu.id;
+    const totalItems = menu.groups.reduce((acc, g) => acc + g.items.length, 0);
+    return (
+      <div key={menu.id} className={`mobile-acc${isExp ? " is-open" : ""}`}>
+        <button
+          type="button"
+          className="mobile-acc-head"
+          aria-expanded={isExp}
+          onClick={() => setExpandedGroup(isExp ? null : menu.id)}
+        >
+          <small>{String(stepNum).padStart(2, "0")}</small>
+          <span className="mobile-acc-title">{menu.label}</span>
+          <span className="mobile-acc-count">{totalItems}</span>
+          <span className="mobile-acc-plus" aria-hidden="true"><i /><i /></span>
+        </button>
+        <AnimatePresence initial={false}>
+          {isExp && (
+            <motion.div
+              className="mobile-acc-body"
+              initial={{ height: 0, opacity: 0 }}
+              animate={{ height: "auto", opacity: 1 }}
+              exit={{ height: 0, opacity: 0 }}
+              transition={{ duration: 0.24, ease }}
+            >
+              <div className="mobile-acc-inner">
+                <a
+                  href={menu.hubHref}
+                  className="mobile-acc-all"
+                  onClick={() => setOpen(false)}
+                >
+                  {menu.allLabel} <Arrow />
+                </a>
+                {menu.groups.map((g) => (
+                  <div key={g.label} className="mobile-acc-group">
+                    <span className="mobile-acc-glabel">{g.label}</span>
+                    <div className="mobile-acc-links">
+                      {g.items.map((item) => (
+                        <a
+                          key={item.key}
+                          href={item.href}
+                          onClick={() => setOpen(false)}
+                        >
+                          <Motif name={item.icon} size={14} strokeWidth={2} />
+                          <span>{item.name}</span>
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </div>
+    );
+  };
+
   return (
     <>
       <motion.header
@@ -228,90 +370,11 @@ export default function Header({ home = true }: { home?: boolean }) {
         transition={{ duration: 0.45, ease }}
       >
       <div className="wrap nav">
-        <a href={home ? "#top" : pageHref("")} aria-label="C2Ex Consulting home"><BrandMark /></a>
+        <a href={home ? "#top" : pageHref("")} className="nav-brand" aria-label="C2Ex Consulting home"><BrandMark /></a>
         <nav className="nav-links" aria-label="Main navigation">
-          {MEGA_MENUS.map((menu) => {
-            const isOpen = activeMenu === menu.id;
-            return (
-              <div
-                key={menu.id}
-                ref={(el) => {
-                  ddWrapRefs.current[menu.id] = el;
-                }}
-                className="nav-dd-wrap"
-                data-lenis-prevent={isOpen ? "" : undefined}
-                onMouseEnter={() => openMenu(menu.id)}
-                onMouseLeave={scheduleClose}
-                onBlur={(e) => {
-                  if (!e.currentTarget.contains(e.relatedTarget as Node | null)) closeNow();
-                }}
-                onKeyDown={(e) => {
-                  if (e.key === "Escape") closeNow();
-                }}
-              >
-                <a
-                  href={menu.hubHref}
-                  className={`nav-dd-trigger${isOpen ? " open" : ""}`}
-                  aria-expanded={isOpen}
-                  onFocus={() => openMenu(menu.id)}
-                >
-                  <span>{menu.label}</span>
-                </a>
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      className="nav-dd"
-                      data-lenis-prevent=""
-                      onMouseEnter={() => openMenu(menu.id)}
-                      onMouseLeave={scheduleClose}
-                      initial={{ opacity: 0, y: 6 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: 6 }}
-                      transition={{ duration: 0.2, ease }}
-                    >
-                      <div
-                        className="nav-dd-inner"
-                        ref={(el) => {
-                          ddInnerRefs.current[menu.id] = el;
-                        }}
-                      >
-                        <div className="nav-dd-head">
-                          <div>
-                            <small>{menu.eyebrow}</small>
-                            <strong>{menu.heading}</strong>
-                          </div>
-                          <a href={menu.hubHref} className="text-link" onClick={closeNow}>
-                            {menu.allLabel} <Arrow />
-                          </a>
-                        </div>
-                        <div className="nav-dd-grid">
-                          {menu.groups.map((g) => (
-                            <div key={g.label} className="nav-dd-col">
-                              <span className="nav-dd-group">{g.label}</span>
-                              <ul>
-                                {g.items.map((item) => (
-                                  <li key={item.key}>
-                                    <a
-                                      href={item.href}
-                                      className={item.live ? "live" : ""}
-                                      onClick={closeNow}
-                                    >
-                                      <Motif name={item.icon} size={15} strokeWidth={2} />
-                                      <span>{item.name}</span>
-                                    </a>
-                                  </li>
-                                ))}
-                              </ul>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-            );
-          })}
+          {MEGA_MENUS.slice(0, 3).map(renderMegaMenu)}
+          <a href={businessOpportunitiesHref}><span>Business Opportunities</span></a>
+          {MEGA_MENUS.slice(3).map(renderMegaMenu)}
           {links.slice(4).map((l) => (
             <a key={l.href} href={l.href}><span>{l.label}</span></a>
           ))}
@@ -365,63 +428,20 @@ export default function Header({ home = true }: { home?: boolean }) {
               transition={{ duration: 0.28, ease }}
             >
               <div className="mobile-nav-pillars">
-                {MEGA_MENUS.map((menu, i) => {
-                  const isExp = expandedGroup === menu.id;
-                  const totalItems = menu.groups.reduce((acc, g) => acc + g.items.length, 0);
-                  return (
-                    <div key={menu.id} className={`mobile-acc${isExp ? " is-open" : ""}`}>
-                      <button
-                        type="button"
-                        className="mobile-acc-head"
-                        aria-expanded={isExp}
-                        onClick={() => setExpandedGroup(isExp ? null : menu.id)}
-                      >
-                        <small>{String(i + 1).padStart(2, "0")}</small>
-                        <span className="mobile-acc-title">{menu.label}</span>
-                        <span className="mobile-acc-count">{totalItems}</span>
-                        <span className="mobile-acc-plus" aria-hidden="true"><i /><i /></span>
-                      </button>
-                      <AnimatePresence initial={false}>
-                        {isExp && (
-                          <motion.div
-                            className="mobile-acc-body"
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: "auto", opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.24, ease }}
-                          >
-                            <div className="mobile-acc-inner">
-                              <a
-                                href={menu.hubHref}
-                                className="mobile-acc-all"
-                                onClick={() => setOpen(false)}
-                              >
-                                {menu.allLabel} <Arrow />
-                              </a>
-                              {menu.groups.map((g) => (
-                                <div key={g.label} className="mobile-acc-group">
-                                  <span className="mobile-acc-glabel">{g.label}</span>
-                                  <div className="mobile-acc-links">
-                                    {g.items.map((item) => (
-                                      <a
-                                        key={item.key}
-                                        href={item.href}
-                                        onClick={() => setOpen(false)}
-                                      >
-                                        <Motif name={item.icon} size={14} strokeWidth={2} />
-                                        <span>{item.name}</span>
-                                      </a>
-                                    ))}
-                                  </div>
-                                </div>
-                              ))}
-                            </div>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
-                    </div>
-                  );
-                })}
+                {MEGA_MENUS.slice(0, 3).map((menu, i) => renderMobileAccordion(menu, i + 1))}
+                <div className="mobile-acc">
+                  <a
+                    href={businessOpportunitiesHref}
+                    className="mobile-acc-head mobile-direct-link"
+                    onClick={() => setOpen(false)}
+                  >
+                    <small>04</small>
+                    <span className="mobile-acc-title">Business Opportunities</span>
+                    <span className="mobile-acc-count">Ideas</span>
+                    <Arrow />
+                  </a>
+                </div>
+                {MEGA_MENUS.slice(3).map((menu) => renderMobileAccordion(menu, 5))}
               </div>
 
               <div className="mobile-sec-grid">

@@ -138,21 +138,25 @@ function PlantFormCard({
           <span className="fixed">{data.readyPlan.formLabel} *</span>
         </label>
 
-        <div className="field-row">
-          <label className="field">
-            <select name="investment" defaultValue="" required>
-              <option value="" disabled>{data.investment.columns[1]}</option>
-              {data.investment.tierRows.map((tr) => (
-                <option key={tr.tier} value={`${tr.tier} (${tr.amount})`}>{tr.tier}: {tr.amount}</option>
-              ))}
-            </select>
-            <span className="fixed">{data.configurations.columns[0]} *</span>
-          </label>
-          <label className="field">
-            <input name="location" type="text" placeholder=" " autoComplete="address-level1" />
-            <span>Location</span>
-          </label>
-        </div>
+        <label className="field">
+          <select
+            name="investment"
+            defaultValue=""
+            aria-label={`${data.configurations.columns[0]} (${data.investment.columns[1]})`}
+            required
+          >
+            <option value="" disabled>{data.investment.columns[1]}</option>
+            {data.investment.tierRows.map((tr) => (
+              <option key={tr.tier} value={`${tr.tier} (${tr.amount})`}>{tr.tier}: {tr.amount}</option>
+            ))}
+          </select>
+          <span className="fixed">{data.configurations.columns[0]} *</span>
+        </label>
+
+        <label className="field">
+          <input name="location" type="text" placeholder=" " autoComplete="address-level1" />
+          <span>Location</span>
+        </label>
 
         <label className="field">
           <textarea name="note" placeholder=" " rows={2} />

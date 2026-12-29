@@ -4,9 +4,10 @@ import { useEffect, useRef, useState, type MouseEvent, type Ref } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { INDIA_STATES, STATE_OF_INTEREST_OPTIONS } from "@/lib/locations/indiaDirectory";
 import type { StateBlock, StatePageData, StateRich, StateTable } from "@/lib/locations/types";
+import { isStateOpportunityIndexable } from "@/lib/opportunities";
 import { contact, pageHref } from "@/lib/site";
 import ClientLogosSection from "../ClientLogos";
-import { Motif } from "../Motifs";
+import { DrawMotif, Motif } from "../Motifs";
 import { Arrow, Eyebrow, Magnetic, Reveal, SplitText, ease } from "../motion";
 import { ServiceLink } from "../ServiceLinks";
 import { trapOverlayWheel, useLenisLock } from "../SmoothScroll";
@@ -462,7 +463,7 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
         </div>
       </section>
 
-      <section className="tp-blog-section">
+      <section className="tp-blog-section st-main-section">
         <div className="wrap tp-blog-shell">
           <article className="tp-article">
             <nav className="tp-toc" aria-label={data.name}>
@@ -612,7 +613,7 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
             </div>
 
             {/* Section 8: C2Ex Support */}
-            <div className="tp-sec" id="support">
+            <div className="tp-sec tp-sec-last" id="support">
               <SplitSectionHeading text={data.c2exSupport.heading} />
               <StateBlocks blocks={data.c2exSupport.intro} />
               <ul className="tp-help-list">
@@ -626,7 +627,7 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
               <div className="tp-p-top">
                 <StateBlocks blocks={data.c2exSupport.outro} />
               </div>
-              <div className="tp-inline-action">
+              <div className="tp-inline-action" style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
                 <a
                   href="#contact"
                   className="btn btn-dark"
@@ -634,63 +635,14 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
                 >
                   {data.c2exSupport.ctaLabel} <Arrow />
                 </a>
-              </div>
-            </div>
-
-            {/* Section 9: Explore Across India */}
-            <div className="tp-sec" id="across-india">
-              <SplitSectionHeading text={data.exploreIndia.heading} />
-              <StateBlocks blocks={data.exploreIndia.blocks} />
-              <div className="tp-related-box">
-                <span className="tp-related-label">{data.exploreIndia.cardLabelPrefix}:</span>
-                <div className="tp-related-grid">
-                  {data.exploreIndia.cards.map((card, i) => {
-                    const cardMeta = INDIA_STATES.find((s) => s.slug === card.slug);
-                    const inner = (
-                      <>
-                        {cardMeta?.img && (
-                          <div className="tp-related-media">
-                            <img className="fill-img" src={cardMeta.img} alt={card.state} loading="lazy" decoding="async" />
-                            <span className="tp-related-num">{pad(i + 1)}</span>
-                          </div>
-                        )}
-                        <div className="tp-related-body">
-                          <strong>{card.state}</strong>
-                          <span className="tp-related-foot">
-                            {card.live ? <Arrow /> : <span className="st-pending-tag">Reference</span>}
-                          </span>
-                        </div>
-                        <p className="tp-caption" style={{ padding: "0 14px 12px", marginTop: 0 }}>
-                          {card.summary}
-                        </p>
-                      </>
-                    );
-                    return card.live ? (
-                      <a key={card.slug} href={pageHref(`locations/india/${card.slug}`)} className="tp-related-card">
-                        {inner}
-                      </a>
-                    ) : (
-                      <div key={card.slug} className="tp-related-card st-related-card--pending">
-                        {inner}
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
-
-            {/* Section 10: Closing Plan */}
-            <div className="tp-sec tp-sec-last" id="plan-project">
-              <SplitSectionHeading text={data.closingPlan.heading} />
-              <StateBlocks blocks={data.closingPlan.blocks} />
-              <div className="tp-inline-action">
-                <a
-                  href="#contact"
-                  className="btn btn-dark"
-                  onClick={(e) => handleCtaClick(data.closingPlan.ctaLabel, e)}
-                >
-                  {data.closingPlan.ctaLabel} <Arrow />
-                </a>
+                {isStateOpportunityIndexable(data.slug) && (
+                  <a
+                    href={pageHref(`business-opportunities/state/${data.slug}`)}
+                    className="btn btn-line"
+                  >
+                    Explore Business Opportunities in {data.name} <Arrow />
+                  </a>
+                )}
               </div>
             </div>
           </article>
@@ -709,6 +661,85 @@ export default function StateOpportunityView({ data }: { data: StatePageData }) 
               highlighted={highlighted}
             />
           </aside>
+        </div>
+      </section>
+
+      <section className="tp-blog-section st-tail-section">
+        <div className="wrap st-tail-wrap">
+          {/* Section 9: Explore Across India */}
+          <div className="tp-sec" id="across-india">
+            <div className="st-tail-head">
+              <SplitSectionHeading text={data.exploreIndia.heading} />
+              <div className="st-tail-copy">
+                <StateBlocks blocks={data.exploreIndia.blocks} />
+              </div>
+            </div>
+            <div className="tp-related-box">
+              <span className="tp-related-label">{data.exploreIndia.cardLabelPrefix}:</span>
+              <div className="tp-related-grid">
+                {data.exploreIndia.cards.map((card, i) => {
+                  const cardMeta = INDIA_STATES.find((s) => s.slug === card.slug);
+                  const inner = (
+                    <>
+                      {cardMeta?.img && (
+                        <div className="tp-related-media">
+                          <img className="fill-img" src={cardMeta.img} alt={card.state} loading="lazy" decoding="async" />
+                          <span className="tp-related-num">{pad(i + 1)}</span>
+                        </div>
+                      )}
+                      <div className="tp-related-body">
+                        <strong>{card.state}</strong>
+                        <span className="tp-related-foot">
+                          {card.live ? <Arrow /> : <span className="st-pending-tag">Reference</span>}
+                        </span>
+                      </div>
+                      <p className="tp-caption" style={{ padding: "0 14px 12px", marginTop: 0 }}>
+                        {card.summary}
+                      </p>
+                    </>
+                  );
+                  return card.live ? (
+                    <a key={card.slug} href={pageHref(`locations/india/${card.slug}`)} className="tp-related-card">
+                      {inner}
+                    </a>
+                  ) : (
+                    <div key={card.slug} className="tp-related-card st-related-card--pending">
+                      {inner}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+
+          {/* Section 10: Closing Plan */}
+          <div className="tp-sec tp-sec-last" id="plan-project">
+            <div className="st-plan-band">
+              <div className="st-plan-art" aria-hidden="true">
+                <DrawMotif name={data.icon} size={160} strokeWidth={0.85} />
+              </div>
+              <div className="st-plan-copy">
+                <SplitSectionHeading text={data.closingPlan.heading} />
+                <StateBlocks blocks={data.closingPlan.blocks} />
+              </div>
+              <div className="st-plan-cta">
+                <a
+                  href="#contact"
+                  className="btn btn-light"
+                  onClick={(e) => handleCtaClick(data.closingPlan.ctaLabel, e, true)}
+                >
+                  {data.closingPlan.ctaLabel} <Arrow />
+                </a>
+                <div className="st-plan-links">
+                  <a href={contact.phoneHref}>{contact.phone}</a>
+                  <span aria-hidden="true">·</span>
+                  <a href={contact.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
+                  <span aria-hidden="true">·</span>
+                  <a href={`mailto:${contact.email}`}>{contact.email}</a>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

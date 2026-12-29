@@ -11,7 +11,6 @@ export const nav = [
   { label: "Our approach", href: "#journey" },
   { label: "Capabilities", href: "#capabilities" },
   { label: "Industries", href: "#industries" },
-  { label: "About C2Ex", href: "#about" },
 ];
 
 export const hero = {

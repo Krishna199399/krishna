@@ -1,0 +1,3050 @@
+[
+  {
+    "opportunity_id": "OP-B1-001",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Aseptic Mango Pulp Processing Unit",
+    "slug": "aseptic-mango-pulp-processing-unit",
+    "primary_category": "Fruits & vegetables",
+    "secondary_tags": [
+      "Mango",
+      "Fruit pulp",
+      "B2B ingredient",
+      "Export"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Turn seasonal mangoes into shelf-stable aseptic pulp for beverage, dairy, bakery and export buyers who need consistent fruit supply all year.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Stainless-steel aseptic pulp line with mangoes on a sorting conveyor and filled aseptic bags in drums",
+    "raw_materials": [
+      "Mango (Alphonso, Totapuri, Kesar)",
+      "Guava, papaya (off-season)"
+    ],
+    "process_stages": [
+      "Sorting",
+      "washing",
+      "blanching",
+      "pulping",
+      "refining",
+      "deaeration",
+      "sterilisation",
+      "aseptic filling"
+    ],
+    "machinery_groups": [
+      "Fruit washer and sorting conveyor",
+      "pulper/finisher",
+      "deaerator",
+      "tubular steriliser",
+      "aseptic bag-in-drum filler",
+      "CIP"
+    ],
+    "plant_setup": {
+      "title": "Fruit & Vegetable Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/fruit-vegetable-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Jharkhand",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 8000000,
+    "investment_max_inr": 12000000,
+    "investment_display_range": "₹80 lakh–₹1.2 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-002",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Tomato Paste & Puree Processing Unit",
+    "slug": "tomato-paste-puree-processing-unit",
+    "primary_category": "Fruits & vegetables",
+    "secondary_tags": [
+      "Tomato",
+      "Concentrate",
+      "B2B ingredient"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Process fresh tomatoes into paste and puree for sauce makers, ready-meal brands and kitchens that need a stable, ready-to-use tomato base.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Tomatoes entering a hot-break line with a forced-circulation evaporator and filled paste drums",
+    "raw_materials": [
+      "Tomato"
+    ],
+    "process_stages": [
+      "Sorting",
+      "washing",
+      "crushing",
+      "hot/cold break",
+      "pulping",
+      "concentration",
+      "pasteurisation",
+      "hot or aseptic filling"
+    ],
+    "machinery_groups": [
+      "Washer",
+      "crusher",
+      "break tank",
+      "pulper/finisher",
+      "evaporator",
+      "pasteuriser",
+      "filling line"
+    ],
+    "plant_setup": {
+      "title": "Sauce, Paste & Gravy Manufacturing Plant Setup",
+      "url": "/turnkey-food-plant-setup/sauce-paste-gravy-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Chhattisgarh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Jharkhand",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Bihar",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 4000000,
+    "investment_max_inr": 10000000,
+    "investment_display_range": "₹40 lakh–₹1 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-003",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Dehydrated Onion & Garlic Flakes and Powder Unit",
+    "slug": "dehydrated-onion-garlic-flakes-and-powder-unit",
+    "primary_category": "Fruits & vegetables",
+    "secondary_tags": [
+      "Onion",
+      "Garlic",
+      "Dehydration",
+      "Export",
+      "B2B ingredient"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Dry onions and garlic into flakes, granules and powder for seasoning, snack, soup and ready-meal makers who need long-life, easy-to-dose ingredients.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Belt dryer discharging white onion flakes beside sacks of fresh onions and jars of onion powder",
+    "raw_materials": [
+      "Onion",
+      "Garlic"
+    ],
+    "process_stages": [
+      "Peeling",
+      "washing",
+      "slicing",
+      "belt/tray drying",
+      "milling/grading",
+      "sieving",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Peeler",
+      "slicer",
+      "washer",
+      "belt or tray dryer",
+      "mill",
+      "vibro-sifter",
+      "packing machine"
+    ],
+    "plant_setup": {
+      "title": "Food Dehydration & Drying Plant Setup",
+      "url": "/turnkey-food-plant-setup/food-dehydration-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Gujarat",
+        "relevance_type": "existing processing ecosystem",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Rajasthan",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 7500000,
+    "investment_display_range": "₹25 lakh–₹75 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-004",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Frozen French Fries Processing Unit",
+    "slug": "frozen-french-fries-processing-unit",
+    "primary_category": "Frozen foods",
+    "secondary_tags": [
+      "Potato",
+      "Frozen",
+      "Food service",
+      "Export"
+    ],
+    "product_type": "food_service",
+    "card_description": "Supply consistent frozen fries to quick-service restaurants, food-service distributors and export buyers using processing-grade potatoes and an IQF line.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Potato strips leaving a fryer into an IQF tunnel, with packed frozen fries cartons",
+    "raw_materials": [
+      "Processing-grade potato",
+      "Edible oil"
+    ],
+    "process_stages": [
+      "Washing",
+      "steam peeling",
+      "cutting",
+      "blanching",
+      "drying",
+      "par-frying",
+      "IQF freezing",
+      "packing",
+      "cold storage"
+    ],
+    "machinery_groups": [
+      "Steam peeler",
+      "cutter",
+      "blancher",
+      "dryer",
+      "par-fryer",
+      "IQF tunnel",
+      "packing",
+      "cold store"
+    ],
+    "plant_setup": {
+      "title": "Frozen Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/frozen-food-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Gujarat",
+        "relevance_type": "existing processing ecosystem",
+        "relevance_level": "high"
+      },
+      {
+        "state": "Uttarakhand",
+        "relevance_type": "infrastructure support",
+        "relevance_level": "low"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Punjab",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 80000000,
+    "investment_max_inr": 150000000,
+    "investment_display_range": "₹8 crore–₹15 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "5Cr+"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-005",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "IQF Frozen Vegetables Processing Unit",
+    "slug": "iqf-frozen-vegetables-processing-unit",
+    "primary_category": "Frozen foods",
+    "secondary_tags": [
+      "Peas",
+      "Sweet corn",
+      "Mixed vegetables",
+      "Frozen"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Freeze peas, sweet corn and mixed vegetables at peak freshness for retail packs, hotels and caterers that need year-round, ready-to-cook vegetables.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Green peas on an IQF fluidised-bed freezer with frozen vegetable retail packs",
+    "raw_materials": [
+      "Green peas",
+      "Sweet corn",
+      "Mixed vegetables"
+    ],
+    "process_stages": [
+      "Receiving",
+      "shelling/cutting",
+      "washing",
+      "blanching",
+      "cooling",
+      "IQF freezing",
+      "packing",
+      "cold storage"
+    ],
+    "machinery_groups": [
+      "Pea sheller / corn cutter",
+      "washer",
+      "blancher",
+      "cooler",
+      "IQF freezer",
+      "packing",
+      "cold store"
+    ],
+    "plant_setup": {
+      "title": "Frozen Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/frozen-food-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Himachal Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Sikkim",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 7500000,
+    "investment_max_inr": 20000000,
+    "investment_display_range": "₹75 lakh–₹2 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-006",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Frozen Paratha & Flatbread Manufacturing",
+    "slug": "frozen-paratha-flatbread-manufacturing",
+    "primary_category": "Frozen foods",
+    "secondary_tags": [
+      "Wheat",
+      "Flatbread",
+      "Frozen",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Make frozen parathas and flatbreads for retail, food service and diaspora markets looking for authentic breads that cook in minutes.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Paratha sheeting and lamination line with frozen paratha stacks and retail packs",
+    "raw_materials": [
+      "Wheat flour (maida/atta)",
+      "Edible fat"
+    ],
+    "process_stages": [
+      "Dough mixing",
+      "sheeting/lamination",
+      "portioning",
+      "pressing",
+      "par-cooking (optional)",
+      "IQF freezing",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Dough mixer",
+      "sheeter/laminator",
+      "press",
+      "griddle (optional)",
+      "spiral/IQF freezer",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Frozen Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/frozen-food-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 7500000,
+    "investment_max_inr": 20000000,
+    "investment_display_range": "₹75 lakh–₹2 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-007",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Millet Flour & Multigrain Atta Mill",
+    "slug": "millet-flour-multigrain-atta-mill",
+    "primary_category": "Grains, cereals & pulses",
+    "secondary_tags": [
+      "Millets",
+      "Ragi",
+      "Jowar",
+      "Flour"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Mill cleaned millets into flour and multigrain atta for households, bakeries and food makers looking for familiar formats with millet ingredients.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Destoner and pulveriser line with ragi grain and packed millet flour pouches",
+    "raw_materials": [
+      "Ragi",
+      "Jowar",
+      "Bajra",
+      "Other millets",
+      "Wheat (for blends)"
+    ],
+    "process_stages": [
+      "Cleaning",
+      "destoning",
+      "grading",
+      "dehulling (where needed)",
+      "milling",
+      "sifting",
+      "blending",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Pre-cleaner",
+      "destoner",
+      "grader",
+      "dehuller",
+      "pulveriser/stone mill",
+      "sifter",
+      "blender",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Millet Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/millet-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Odisha",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 4000000,
+    "investment_max_inr": 7500000,
+    "investment_display_range": "₹40 lakh–₹75 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-008",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Millet-Based Breakfast Cereal Manufacturing",
+    "slug": "millet-based-breakfast-cereal-manufacturing",
+    "primary_category": "Grains, cereals & pulses",
+    "secondary_tags": [
+      "Millets",
+      "Breakfast cereal",
+      "Extrusion"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Make flakes, muesli and puffed cereals from millets for shoppers who want familiar grains in a modern breakfast or snack format.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Extruder and flaking rollers producing millet flakes with cereal box packs",
+    "raw_materials": [
+      "Millets",
+      "Oats",
+      "Dried fruit",
+      "Sugar/jaggery"
+    ],
+    "process_stages": [
+      "Cleaning",
+      "milling",
+      "conditioning",
+      "extrusion or flaking",
+      "toasting",
+      "coating",
+      "cooling",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Cleaner",
+      "mill",
+      "conditioner",
+      "extruder or flaking mill",
+      "toaster",
+      "coating drum",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Millet Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/millet-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 4000000,
+    "investment_max_inr": 7500000,
+    "investment_display_range": "₹40 lakh–₹75 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-009",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Ready-to-Cook Breakfast Mix Manufacturing (Idli, Dosa, Upma)",
+    "slug": "ready-to-cook-breakfast-mix-manufacturing-idli-dosa-upma",
+    "primary_category": "RTE / RTC",
+    "secondary_tags": [
+      "Rice",
+      "Pulses",
+      "Millets",
+      "Instant mix"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Blend and pack instant idli, dosa, upma and similar mixes for busy households, hostels and caterers who want quick, consistent traditional meals.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Ribbon blender and pouch-packing machine with instant dosa and upma mix packs",
+    "raw_materials": [
+      "Rice",
+      "Urad dal",
+      "Semolina",
+      "Millets",
+      "Spices",
+      "Salt"
+    ],
+    "process_stages": [
+      "Cleaning",
+      "roasting (where needed)",
+      "milling",
+      "blending",
+      "seasoning",
+      "dosing",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Roaster",
+      "pulveriser",
+      "sifter",
+      "ribbon blender",
+      "auger filler",
+      "pouch packer"
+    ],
+    "plant_setup": {
+      "title": "RTC Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/rtc-food-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "RTE / RTC unit setup",
+        "url": "/rte-rtc-products-manufacturing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 10000000,
+    "investment_display_range": "₹25 lakh–₹1 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-010",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Retort-Processed Ready-to-Eat Meals",
+    "slug": "retort-processed-ready-to-eat-meals",
+    "primary_category": "RTE / RTC",
+    "secondary_tags": [
+      "Ready meals",
+      "Retort pouch",
+      "Shelf-stable"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Produce shelf-stable curries, dals and rice dishes in retort pouches for travellers, institutions and export buyers who need meals without refrigeration.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Retort autoclave with trays of curry pouches beside a pouch filling and sealing station",
+    "raw_materials": [
+      "Pulses",
+      "Vegetables",
+      "Rice",
+      "Spices",
+      "Edible oil",
+      "Dairy"
+    ],
+    "process_stages": [
+      "Ingredient prep",
+      "cooking",
+      "filling",
+      "sealing",
+      "retort sterilisation",
+      "cooling",
+      "incubation testing",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Steam kettles",
+      "filler",
+      "vacuum sealer",
+      "retort",
+      "incubation room",
+      "QC lab"
+    ],
+    "plant_setup": {
+      "title": "RTC Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/rtc-food-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "RTE / RTC unit setup",
+        "url": "/rte-rtc-products-manufacturing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 8000000,
+    "investment_max_inr": 50000000,
+    "investment_display_range": "₹80 lakh–₹5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-011",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Toor & Pulse Dal Milling Unit",
+    "slug": "toor-pulse-dal-milling-unit",
+    "primary_category": "Grains, cereals & pulses",
+    "secondary_tags": [
+      "Tur",
+      "Pulses",
+      "Dal",
+      "Milling"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Dehusk, split and polish pulses into packed dal for retailers, wholesalers and institutions that buy a daily staple in steady volumes.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Dal mill with dehulling rollers, polished toor dal on a grader and stacked dal bags",
+    "raw_materials": [
+      "Tur/arhar",
+      "Chana",
+      "Moong",
+      "Urad"
+    ],
+    "process_stages": [
+      "Cleaning",
+      "grading",
+      "pitting",
+      "oil/water treatment",
+      "drying",
+      "dehusking/splitting",
+      "polishing",
+      "sorting",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Cleaner",
+      "grader",
+      "pitting machine",
+      "conditioner",
+      "dryer",
+      "dehuller/splitter",
+      "polisher",
+      "colour sorter",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Pulses, Grains & Dal Mill Plant Setup",
+      "url": "/turnkey-food-plant-setup/pulses-grains-dal-mill-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Bihar",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Odisha",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 7000000,
+    "investment_display_range": "₹25 lakh–₹70 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-012",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Spice Grinding, Blending & Masala Packing Unit",
+    "slug": "spice-grinding-blending-masala-packing-unit",
+    "primary_category": "Spices & seasonings",
+    "secondary_tags": [
+      "Chilli",
+      "Turmeric",
+      "Coriander",
+      "Masala blends"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Clean, grind and blend spices into powders and masalas for households, restaurants and exporters who want consistent taste, colour and pack quality.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Spice pulveriser and blender line with chilli and turmeric powder and masala retail packs",
+    "raw_materials": [
+      "Chilli",
+      "Turmeric",
+      "Coriander",
+      "Cumin",
+      "Other whole spices"
+    ],
+    "process_stages": [
+      "Cleaning",
+      "grading",
+      "drying",
+      "grinding",
+      "sifting",
+      "blending",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Destoner",
+      "grader",
+      "dryer",
+      "pulveriser (cryogenic optional)",
+      "sifter",
+      "ribbon blender",
+      "packing machine"
+    ],
+    "plant_setup": {
+      "title": "Spice Processing & Food Premix Plant Setup",
+      "url": "/turnkey-food-plant-setup/spice-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Jammu & Kashmir",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 6000000,
+    "investment_display_range": "₹25 lakh–₹60 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-013",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Turmeric Curing, Polishing & Powder Unit",
+    "slug": "turmeric-curing-polishing-powder-unit",
+    "primary_category": "Spices & seasonings",
+    "secondary_tags": [
+      "Turmeric",
+      "Primary processing",
+      "Export"
+    ],
+    "product_type": "intermediate",
+    "card_description": "Boil, dry, polish and grind turmeric rhizomes into fingers and powder for traders, spice brands and exporters that need clean, graded material.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Turmeric boiling vats and polishing drum with golden fingers and powder",
+    "raw_materials": [
+      "Fresh turmeric rhizome"
+    ],
+    "process_stages": [
+      "Washing",
+      "boiling/steaming",
+      "drying",
+      "polishing",
+      "grading",
+      "grinding",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Washer",
+      "boiler/steam cooker",
+      "dryer",
+      "polishing drum",
+      "grader",
+      "pulveriser",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Spice Processing & Food Premix Plant Setup",
+      "url": "/turnkey-food-plant-setup/spice-processing-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Chhattisgarh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 6000000,
+    "investment_display_range": "₹25 lakh–₹60 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-014",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Steam-Sterilised Spice Powders for Food Manufacturers",
+    "slug": "steam-sterilised-spice-powders-for-food-manufacturers",
+    "primary_category": "Spices & seasonings",
+    "secondary_tags": [
+      "Spices",
+      "B2B ingredient",
+      "Food safety"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Supply microbiologically safe, steam-sterilised spice powders to snack, sauce and ready-meal makers that need tested, specification-grade ingredients.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Steam sterilisation unit with stainless hopper and tested spice powder in lined bags",
+    "raw_materials": [
+      "Chilli",
+      "Black pepper",
+      "Turmeric",
+      "Coriander"
+    ],
+    "process_stages": [
+      "Cleaning",
+      "steam sterilisation",
+      "drying/cooling",
+      "grinding",
+      "sifting",
+      "testing",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Cleaner",
+      "steam steriliser",
+      "dryer/cooler",
+      "grinder",
+      "sifter",
+      "QC lab"
+    ],
+    "plant_setup": {
+      "title": "Spice Processing & Food Premix Plant Setup",
+      "url": "/turnkey-food-plant-setup/spice-processing-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 50000000,
+    "investment_display_range": "₹25 lakh–₹5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-015",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Extruded Corn & Multigrain Puffs Manufacturing",
+    "slug": "extruded-corn-multigrain-puffs-manufacturing",
+    "primary_category": "Snacks & savoury",
+    "secondary_tags": [
+      "Maize",
+      "Extrusion",
+      "Snacks"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Extrude corn, rice and multigrain blends into puffs, rings and curls for value packs, school snacks and private-label buyers.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Twin-screw extruder producing corn puffs into a flavouring drum and pouch packer",
+    "raw_materials": [
+      "Maize grits",
+      "Rice",
+      "Millets",
+      "Seasonings",
+      "Edible oil"
+    ],
+    "process_stages": [
+      "Raw material blending",
+      "extrusion",
+      "drying",
+      "flavour coating",
+      "cooling",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Mixer",
+      "extruder",
+      "dryer/toaster",
+      "flavouring drum",
+      "packing machine"
+    ],
+    "plant_setup": {
+      "title": "Extruded Snacks Plant Setup",
+      "url": "/turnkey-food-plant-setup/extruded-snacks-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Rajasthan",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Bihar",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Odisha",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 6000000,
+    "investment_display_range": "₹25 lakh–₹60 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-016",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Roasted & Flavoured Makhana Snacks Unit",
+    "slug": "roasted-flavoured-makhana-snacks-unit",
+    "primary_category": "Snacks & savoury",
+    "secondary_tags": [
+      "Makhana",
+      "Fox nut",
+      "Healthy snacks",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Grade, roast and season popped makhana into ready-to-eat snacks for health-focused retail, online and export buyers.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Roasting drum with popped makhana and flavoured makhana in resealable pouches",
+    "raw_materials": [
+      "Popped makhana",
+      "Seasonings",
+      "Edible oil/ghee"
+    ],
+    "process_stages": [
+      "Grading",
+      "cleaning",
+      "roasting",
+      "seasoning/coating",
+      "cooling",
+      "nitrogen-flushed packing"
+    ],
+    "machinery_groups": [
+      "Grader",
+      "roasting drum",
+      "seasoning tumbler",
+      "cooling conveyor",
+      "nitrogen flush packer"
+    ],
+    "plant_setup": {
+      "title": "RTE Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/rte-food-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "RTE / RTC unit setup",
+        "url": "/rte-rtc-products-manufacturing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Bihar",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "high"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 10000000,
+    "investment_display_range": "₹25 lakh–₹1 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-017",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Banana Chips Processing & Packing Unit",
+    "slug": "banana-chips-processing-packing-unit",
+    "primary_category": "Snacks & savoury",
+    "secondary_tags": [
+      "Banana",
+      "Fried snacks",
+      "Regional"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Slice and fry raw bananas into chips for retail, sweet shops and diaspora buyers who want a familiar regional snack in sealed packs.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Banana slicer feeding a continuous fryer, with golden chips and sealed packs",
+    "raw_materials": [
+      "Raw banana (nendran and others)",
+      "Coconut oil",
+      "Salt"
+    ],
+    "process_stages": [
+      "Peeling",
+      "slicing",
+      "frying",
+      "de-oiling",
+      "seasoning",
+      "cooling",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Peeler",
+      "slicer",
+      "continuous fryer",
+      "de-oiler",
+      "seasoning drum",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "RTE Food Plant Setup",
+      "url": "/turnkey-food-plant-setup/rte-food-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "RTE / RTC unit setup",
+        "url": "/rte-rtc-products-manufacturing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Bihar",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Assam",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 10000000,
+    "investment_display_range": "₹25 lakh–₹1 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-018",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Paneer & Fresh Dairy Products Unit",
+    "slug": "paneer-fresh-dairy-products-unit",
+    "primary_category": "Dairy",
+    "secondary_tags": [
+      "Milk",
+      "Paneer",
+      "Curd",
+      "Chilled"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Convert milk into paneer, curd and chilled dairy for retail, restaurants and institutional kitchens that need fresh supply every day.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Paneer press and hoops beside a milk pasteuriser with vacuum-packed paneer blocks",
+    "raw_materials": [
+      "Cow/buffalo milk",
+      "Starter cultures"
+    ],
+    "process_stages": [
+      "Milk reception",
+      "chilling",
+      "standardisation",
+      "pasteurisation",
+      "coagulation/culturing",
+      "pressing/setting",
+      "chilling",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Bulk milk cooler",
+      "pasteuriser",
+      "paneer vat and press",
+      "curd incubation",
+      "cold room",
+      "vacuum packer"
+    ],
+    "plant_setup": {
+      "title": "Dairy Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/dairy-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Dairy industry consulting",
+        "url": "/dairy-industry-consulting-services-setup-processing-export-expertise/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Haryana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Odisha",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Jammu & Kashmir",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Punjab",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 5000000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹50 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-019",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Ghee & Butter Manufacturing Unit",
+    "slug": "ghee-butter-manufacturing-unit",
+    "primary_category": "Dairy",
+    "secondary_tags": [
+      "Milk",
+      "Ghee",
+      "Butter",
+      "Shelf-stable"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Make ghee and table butter from cream for retail, sweet makers and exporters looking for consistent flavour, aroma and long shelf life.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Ghee clarification kettle and filling line with glass jars of ghee",
+    "raw_materials": [
+      "Cream / milk fat"
+    ],
+    "process_stages": [
+      "Cream separation",
+      "ripening (optional)",
+      "churning",
+      "butter working",
+      "clarification",
+      "filtration",
+      "filling"
+    ],
+    "machinery_groups": [
+      "Cream separator",
+      "churn",
+      "butter kettle/clarifier",
+      "filter",
+      "filling and capping"
+    ],
+    "plant_setup": {
+      "title": "Dairy Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/dairy-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Dairy industry consulting",
+        "url": "/dairy-industry-consulting-services-setup-processing-export-expertise/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Haryana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Odisha",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Jammu & Kashmir",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 5000000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹50 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-020",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Ice Cream & Frozen Dessert Manufacturing",
+    "slug": "ice-cream-frozen-dessert-manufacturing",
+    "primary_category": "Dairy",
+    "secondary_tags": [
+      "Milk",
+      "Ice cream",
+      "Frozen dessert"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Produce ice cream and frozen desserts for parlours, retail freezers and food service, with flavours and formats suited to local tastes.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Continuous ice cream freezer filling cups, with a hardening tunnel in the background",
+    "raw_materials": [
+      "Milk / milk solids",
+      "Sugar",
+      "Fruit",
+      "Stabilisers"
+    ],
+    "process_stages": [
+      "Mix preparation",
+      "pasteurisation",
+      "homogenisation",
+      "ageing",
+      "freezing",
+      "filling",
+      "hardening",
+      "cold storage"
+    ],
+    "machinery_groups": [
+      "Mix tank",
+      "pasteuriser",
+      "homogeniser",
+      "ageing vat",
+      "continuous freezer",
+      "filler",
+      "hardening room"
+    ],
+    "plant_setup": {
+      "title": "Ice Cream Manufacturing Plant Setup",
+      "url": "/turnkey-food-plant-setup/ice-cream-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Dairy industry consulting",
+        "url": "/dairy-industry-consulting-services-setup-processing-export-expertise/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 5000000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹50 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-021",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Cookies & Biscuits Manufacturing Unit",
+    "slug": "cookies-biscuits-manufacturing-unit",
+    "primary_category": "Bakery & confectionery",
+    "secondary_tags": [
+      "Wheat",
+      "Biscuits",
+      "Cookies",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Bake cookies and biscuits for regional retail, institutional buyers and private-label orders, with recipes and packs built for long shelf life.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Rotary moulder feeding a tunnel oven with cookies on a cooling conveyor",
+    "raw_materials": [
+      "Wheat flour",
+      "Sugar",
+      "Fat",
+      "Millets",
+      "Oats",
+      "Dairy"
+    ],
+    "process_stages": [
+      "Mixing",
+      "forming (rotary/wire-cut)",
+      "baking",
+      "cooling",
+      "stacking",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Mixer",
+      "rotary moulder / wire-cut",
+      "tunnel oven",
+      "cooling conveyor",
+      "packing line"
+    ],
+    "plant_setup": {
+      "title": "Bakery & Confectionery Plant Setup",
+      "url": "/turnkey-food-plant-setup/bakery-confectionery-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 3000000,
+    "investment_max_inr": 8000000,
+    "investment_display_range": "₹30 lakh–₹80 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-022",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Nutraceutical Gummies Manufacturing Unit",
+    "slug": "nutraceutical-gummies-manufacturing-unit",
+    "primary_category": "Nutraceuticals & functional foods",
+    "secondary_tags": [
+      "Gummies",
+      "Vitamins",
+      "Functional"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Produce vitamin and functional gummies for nutraceutical brands and contract-manufacturing clients that need accurate dosing and stable texture.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Gummy depositor with starch-less moulds and colourful gummies in bottles",
+    "raw_materials": [
+      "Pectin/gelatin",
+      "Sugar/syrups",
+      "Vitamins",
+      "Botanical extracts"
+    ],
+    "process_stages": [
+      "Cooking",
+      "active blending",
+      "depositing",
+      "curing",
+      "demoulding",
+      "coating",
+      "bottling"
+    ],
+    "machinery_groups": [
+      "Cooker",
+      "dosing system",
+      "depositor",
+      "curing room",
+      "coating drum",
+      "bottling line"
+    ],
+    "plant_setup": {
+      "title": "Nutraceutical Gummies, Candies & Chocolates Plant Setup",
+      "url": "/turnkey-food-plant-setup/nutraceutical-gummies-candies-chocolates-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 4000000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹40 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-023",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Packaged Tender Coconut Water Unit",
+    "slug": "packaged-tender-coconut-water-unit",
+    "primary_category": "Beverages",
+    "secondary_tags": [
+      "Coconut",
+      "Coconut water",
+      "RTD",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Extract, filter and pack tender coconut water for retail, cafés and export buyers who want natural hydration with longer shelf life.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Tender coconuts on a punching station feeding a filling line with coconut water bottles and cartons",
+    "raw_materials": [
+      "Tender coconut"
+    ],
+    "process_stages": [
+      "Receiving",
+      "cleaning",
+      "punching/extraction",
+      "filtration",
+      "treatment (UHT/HPP/retort)",
+      "filling",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Coconut punching/extraction",
+      "filter",
+      "UHT or HPP",
+      "aseptic or hot filler",
+      "cold store"
+    ],
+    "plant_setup": {
+      "title": "RTD Beverage Plant Setup",
+      "url": "/turnkey-food-plant-setup/rtd-beverage-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Shelf-life improvement",
+        "url": "/product-shelf-life-improvement-solutions/"
+      },
+      {
+        "name": "RTD beverage unit setup",
+        "url": "/rtd-beverages-manufacturing-units-setup-consulting-services/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Kerala",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Goa",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 3000000,
+    "investment_max_inr": 10000000,
+    "investment_display_range": "₹30 lakh–₹1 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-024",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Virgin Coconut Oil Manufacturing Unit",
+    "slug": "virgin-coconut-oil-manufacturing-unit",
+    "primary_category": "Edible oils & fats",
+    "secondary_tags": [
+      "Coconut",
+      "VCO",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Make cold-processed virgin coconut oil for health-food retail, cosmetics-grade buyers and exporters that value purity and natural aroma.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Fresh coconut kernel grating line and decanter with bottles of clear virgin coconut oil",
+    "raw_materials": [
+      "Fresh coconut kernel"
+    ],
+    "process_stages": [
+      "Dehusking",
+      "paring",
+      "grating",
+      "milk extraction",
+      "separation (centrifuge/fermentation)",
+      "drying",
+      "filtration",
+      "filling"
+    ],
+    "machinery_groups": [
+      "Grater",
+      "screw press/milk extractor",
+      "centrifuge/decanter",
+      "vacuum dryer",
+      "filter",
+      "filler"
+    ],
+    "plant_setup": {
+      "title": "Edible Oil Plant Setup",
+      "url": "/turnkey-food-plant-setup/edible-oil-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Kerala",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Goa",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹25 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-025",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Cold-Pressed (Wood-Pressed) Edible Oil Unit",
+    "slug": "cold-pressed-wood-pressed-edible-oil-unit",
+    "primary_category": "Edible oils & fats",
+    "secondary_tags": [
+      "Groundnut",
+      "Sesame",
+      "Mustard",
+      "Cold-pressed"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Press groundnut, sesame and mustard oils at low temperature for shoppers and stores looking for traditional, minimally processed cooking oils.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Wooden cold-press (ghani) and filter press with bottles of groundnut and sesame oil",
+    "raw_materials": [
+      "Groundnut",
+      "Sesame",
+      "Mustard",
+      "Coconut"
+    ],
+    "process_stages": [
+      "Seed cleaning",
+      "drying",
+      "cold pressing",
+      "settling",
+      "filtration",
+      "filling"
+    ],
+    "machinery_groups": [
+      "Seed cleaner",
+      "dryer",
+      "cold/wood press",
+      "settling tanks",
+      "filter press",
+      "filler"
+    ],
+    "plant_setup": {
+      "title": "Edible Oil Plant Setup",
+      "url": "/turnkey-food-plant-setup/edible-oil-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Primary food processing unit setup",
+        "url": "/primary-food-processing-units-setup-consulting-services/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Gujarat",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Assam",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Rajasthan",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Telangana",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹25 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-026",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Spray-Dried Fruit & Vegetable Powder Unit",
+    "slug": "spray-dried-fruit-vegetable-powder-unit",
+    "primary_category": "Ingredients & specialty products",
+    "secondary_tags": [
+      "Fruit powder",
+      "Spray drying",
+      "B2B ingredient"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Spray-dry fruit and vegetable juices into free-flowing powders for beverage, bakery, dairy and nutrition brands that need natural flavour and colour.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Spray dryer tower with cyclone and fine fruit powder in lined drums",
+    "raw_materials": [
+      "Fruit pulp/juice",
+      "Vegetable juice",
+      "Carriers (maltodextrin)"
+    ],
+    "process_stages": [
+      "Pulp preparation",
+      "concentration",
+      "carrier blending",
+      "spray drying",
+      "sieving",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Pulper",
+      "evaporator",
+      "mixing tank",
+      "spray dryer",
+      "cyclone",
+      "sifter",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Spray Drying Plant Setup",
+      "url": "/turnkey-food-plant-setup/spray-drying-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 7500000,
+    "investment_display_range": "₹25 lakh–₹75 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-027",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Frozen Shrimp Processing & Export Unit",
+    "slug": "frozen-shrimp-processing-export-unit",
+    "primary_category": "Meat, poultry & seafood",
+    "secondary_tags": [
+      "Shrimp",
+      "Aquaculture",
+      "Frozen",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Grade, peel and freeze farmed shrimp to export specifications for importers and retailers that require traceable, tested seafood.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Shrimp grading table and IQF freezer with frozen shrimp cartons in a cold store",
+    "raw_materials": [
+      "Farmed shrimp (vannamei, black tiger)"
+    ],
+    "process_stages": [
+      "Receiving",
+      "washing",
+      "grading",
+      "peeling/deveining",
+      "cooking (optional)",
+      "IQF/block freezing",
+      "glazing",
+      "packing",
+      "cold storage"
+    ],
+    "machinery_groups": [
+      "Grader",
+      "peeling tables/machines",
+      "cooker",
+      "IQF/plate freezer",
+      "glazing",
+      "metal detector",
+      "cold store"
+    ],
+    "plant_setup": {
+      "title": "Seafood Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/seafood-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "high"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "existing processing ecosystem",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 20000000,
+    "investment_max_inr": 40000000,
+    "investment_display_range": "₹2 crore–₹4 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-028",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Value-Added Ready-to-Cook Seafood Unit",
+    "slug": "value-added-ready-to-cook-seafood-unit",
+    "primary_category": "Meat, poultry & seafood",
+    "secondary_tags": [
+      "Seafood",
+      "Breaded",
+      "Marinated",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Make breaded, marinated and ready-to-cook seafood for retail and food-service buyers who want convenient, higher-value seafood products.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Batter and breading line with coated shrimp entering a spiral freezer",
+    "raw_materials": [
+      "Shrimp",
+      "Fish fillets",
+      "Squid",
+      "Batter and breading"
+    ],
+    "process_stages": [
+      "Thawing/preparation",
+      "marination",
+      "battering/breading",
+      "pre-frying (optional)",
+      "IQF",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Marinator",
+      "batter applicator",
+      "breading machine",
+      "fryer (optional)",
+      "spiral/IQF freezer",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Seafood Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/seafood-processing-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "high"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "existing processing ecosystem",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Maharashtra",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 20000000,
+    "investment_max_inr": 40000000,
+    "investment_display_range": "₹2 crore–₹4 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-029",
+    "status": "approved",
+    "research_recommendation": "candidate",
+    "title": "Processed & Packaged Natural Honey Unit",
+    "slug": "processed-packaged-natural-honey-unit",
+    "primary_category": "Ingredients & specialty products",
+    "secondary_tags": [
+      "Honey",
+      "Apiculture",
+      "Export"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Filter, process and pack natural honey for retail brands, food makers and export buyers who demand tested purity and consistent quality.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Honey processing tanks and filling machine with glass jars of honey",
+    "raw_materials": [
+      "Raw honey"
+    ],
+    "process_stages": [
+      "Receiving",
+      "testing",
+      "warming",
+      "filtration",
+      "moisture reduction",
+      "settling",
+      "filling",
+      "labelling"
+    ],
+    "machinery_groups": [
+      "Receiving tanks",
+      "warmer",
+      "filters",
+      "moisture reduction unit",
+      "settling tank",
+      "filler"
+    ],
+    "plant_setup": {
+      "title": "Honey Processing Plant Setup",
+      "url": "/turnkey-food-plant-setup/honey-processing-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Uttar Pradesh",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "West Bengal",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Punjab",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Bihar",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Rajasthan",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 5000000,
+    "investment_display_range": "₹25 lakh–₹50 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-030",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Compound Cattle Feed Pellet Plant",
+    "slug": "compound-cattle-feed-pellet-plant",
+    "primary_category": "Pet food & animal nutrition",
+    "secondary_tags": [
+      "Cattle feed",
+      "Maize",
+      "Oil cakes"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Produce balanced cattle feed pellets for dairy farmers, cooperatives and dealers who need consistent nutrition to support milk yield.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Feed mill with hammer mill, mixer and pellet mill, with stacked feed bags",
+    "raw_materials": [
+      "Maize",
+      "Oil cakes",
+      "Bran",
+      "Minerals",
+      "Molasses"
+    ],
+    "process_stages": [
+      "Grinding",
+      "batching",
+      "mixing",
+      "conditioning",
+      "pelleting",
+      "cooling",
+      "bagging"
+    ],
+    "machinery_groups": [
+      "Hammer mill",
+      "batching system",
+      "mixer",
+      "conditioner",
+      "pellet mill",
+      "cooler",
+      "bagging"
+    ],
+    "plant_setup": {
+      "title": "Animal Feed Industry Plant Setup",
+      "url": "/turnkey-food-plant-setup/animal-feed-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      },
+      {
+        "name": "Food processing unit setup",
+        "url": "/all-kinds-of-food-processing-units/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      },
+      {
+        "state": "Punjab",
+        "relevance_type": "raw-material availability",
+        "relevance_level": "medium"
+      }
+    ],
+    "investment_min_inr": 30000000,
+    "investment_max_inr": 60000000,
+    "investment_display_range": "₹3 crore–₹6 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "1Cr–5Cr",
+      "5Cr+"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-031",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Shrimp & Fish Feed (Aqua Feed) Plant",
+    "slug": "shrimp-fish-feed-aqua-feed-plant",
+    "primary_category": "Pet food & animal nutrition",
+    "secondary_tags": [
+      "Aqua feed",
+      "Shrimp",
+      "Extrusion"
+    ],
+    "product_type": "finished_product",
+    "card_description": "Make extruded or pelleted feed for shrimp and fish farmers who need water-stable, nutritionally consistent feed for growth and survival.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Extruder producing floating fish feed pellets with dryer and feed bags",
+    "raw_materials": [
+      "Soybean meal",
+      "Fish meal",
+      "Wheat",
+      "Oils",
+      "Vitamins"
+    ],
+    "process_stages": [
+      "Grinding",
+      "mixing",
+      "conditioning",
+      "extrusion/pelleting",
+      "drying",
+      "coating",
+      "cooling",
+      "bagging"
+    ],
+    "machinery_groups": [
+      "Pulveriser",
+      "mixer",
+      "conditioner",
+      "extruder or pellet mill",
+      "dryer",
+      "vacuum coater",
+      "cooler",
+      "bagging"
+    ],
+    "plant_setup": {
+      "title": "Animal Feed Industry Plant Setup",
+      "url": "/turnkey-food-plant-setup/animal-feed-plant-setup/",
+      "mapping_status": "provisional"
+    },
+    "services": [
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [
+      {
+        "state": "Andhra Pradesh",
+        "relevance_type": "market access",
+        "relevance_level": "low"
+      },
+      {
+        "state": "Tamil Nadu",
+        "relevance_type": "market access",
+        "relevance_level": "low"
+      },
+      {
+        "state": "Odisha",
+        "relevance_type": "market access",
+        "relevance_level": "low"
+      }
+    ],
+    "investment_min_inr": 30000000,
+    "investment_max_inr": 60000000,
+    "investment_display_range": "₹3 crore–₹6 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "1Cr–5Cr",
+      "5Cr+"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-032",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Pulse Protein Concentrate Unit",
+    "slug": "pulse-protein-concentrate-unit",
+    "primary_category": "Nutraceuticals & functional foods",
+    "secondary_tags": [
+      "Pea",
+      "Pulses",
+      "Plant protein",
+      "B2B ingredient"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Extract protein concentrate from peas and pulses for nutrition, bakery and plant-based food brands that want local protein ingredients.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Wet extraction tanks and decanter centrifuge with protein powder in bags",
+    "raw_materials": [
+      "Yellow peas",
+      "Pulses"
+    ],
+    "process_stages": [
+      "Dehulling",
+      "milling",
+      "air classification or wet extraction",
+      "separation",
+      "drying",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Dehuller",
+      "mill",
+      "air classifier or extraction tanks",
+      "decanter",
+      "dryer",
+      "packing"
+    ],
+    "plant_setup": {
+      "title": "Protein Extraction Plant Setup",
+      "url": "/turnkey-food-plant-setup/protein-extraction-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "New product development",
+        "url": "/new-product-development-services-food-industry-india/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Bankable DPR",
+        "url": "/bankable-detailed-project-report-consultants-india/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 2500000,
+    "investment_max_inr": 15000000,
+    "investment_display_range": "₹25 lakh–₹1.5 crore",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr",
+      "1Cr–5Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  },
+  {
+    "opportunity_id": "OP-B1-033",
+    "status": "approved",
+    "research_recommendation": "needs_review",
+    "title": "Mint & Aromatic Herb Essential Oil Distillation Unit",
+    "slug": "mint-aromatic-herb-essential-oil-distillation-unit",
+    "primary_category": "Botanical extracts & essential oils",
+    "secondary_tags": [
+      "Mint",
+      "Lemongrass",
+      "Essential oil",
+      "Export"
+    ],
+    "product_type": "ingredient",
+    "card_description": "Distil mint, lemongrass and other aromatic herbs into essential oils for flavour, fragrance and food-ingredient buyers who need tested oil.",
+    "universal_cta": "Explore This Idea",
+    "image_brief_16_9": "Steam distillation vessel with condenser and amber bottles of essential oil",
+    "raw_materials": [
+      "Mint",
+      "Lemongrass",
+      "Other aromatic herbs"
+    ],
+    "process_stages": [
+      "Harvest",
+      "wilting",
+      "steam distillation",
+      "condensation",
+      "oil separation",
+      "filtration",
+      "testing",
+      "packing"
+    ],
+    "machinery_groups": [
+      "Distillation vessel",
+      "boiler",
+      "condenser",
+      "separator",
+      "filter",
+      "storage drums"
+    ],
+    "plant_setup": {
+      "title": "Herbal & Botanical Extract and Essential Oil Plant Setup",
+      "url": "/turnkey-food-plant-setup/herbal-extract-essential-oil-plant-setup/",
+      "mapping_status": "verified"
+    },
+    "services": [
+      {
+        "name": "Essential oil extraction consulting",
+        "url": "/essential-oils-extraction-processing-consulting/"
+      },
+      {
+        "name": "Techno-economic feasibility study",
+        "url": "/techno-economical-feasibility-study/"
+      },
+      {
+        "name": "Certifications and licensing",
+        "url": "/certifications-licensing-assistance-for-food-beverage-nutraceutical-brands/"
+      },
+      {
+        "name": "Market research",
+        "url": "/market-research-consultants-india/"
+      }
+    ],
+    "states": [],
+    "investment_min_inr": 4000000,
+    "investment_max_inr": 9000000,
+    "investment_display_range": "₹40 lakh–₹90 lakh",
+    "investment_status": "provisional",
+    "investment_bands": [
+      "25L–50L",
+      "50L–1Cr"
+    ],
+    "investment_note": "Indicative plant-level range, excluding land and GST. Not a quotation.",
+    "reviewed_at": null,
+    "reviewed_by": null
+  }
+]

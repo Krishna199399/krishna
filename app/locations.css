@@ -195,3 +195,121 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Full-Width Tail Sections (Explore Across India & Closing Plan) ---------- */
+.tp .st-main-section {
+  padding-bottom: 56px;
+}
+
+.tp .st-tail-section {
+  padding: 56px 0 84px;
+  border-top: 1px solid var(--line);
+}
+
+.st-tail-section h2 {
+  font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  margin: 0 0 18px;
+}
+
+.st-tail-head {
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: 24px 48px;
+  align-items: start;
+}
+
+.st-tail-head h2 { margin-bottom: 0; }
+.st-tail-copy .tp-p:last-child { margin-bottom: 0; }
+
+.st-tail-section .tp-related-grid {
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+}
+
+.st-plan-band {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, .75fr);
+  gap: 28px 52px;
+  align-items: center;
+  padding: 44px 48px;
+  border-radius: 28px;
+  background: var(--night);
+  color: #d4e1e4;
+}
+
+.st-plan-art {
+  position: absolute;
+  right: 4%;
+  bottom: -24px;
+  color: #8fd6cd;
+  opacity: .09;
+  pointer-events: none;
+}
+
+.st-plan-copy { position: relative; min-width: 0; }
+.st-plan-band h2 { color: #fff; }
+.st-plan-band .serif-accent { color: #8fd6cd; }
+.st-plan-copy .tp-p { color: #c4d5da; }
+.st-plan-copy .tp-p:last-child { margin-bottom: 0; }
+
+.st-plan-cta {
+  position: relative;
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  padding: 26px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(143, 214, 205, .24);
+}
+
+.st-plan-cta .btn {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.st-plan-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font: 600 .76rem/1.45 var(--sans);
+  color: #b9cbd0;
+}
+
+.st-plan-links a:hover { color: #8fd6cd; }
+
+@media (max-width: 1150px) {
+  .st-tail-section .tp-related-grid {
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .st-tail-head,
+  .st-plan-band {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .st-plan-band { padding: 34px 28px; }
+}
+
+@media (max-width: 650px) {
+  .tp .st-main-section {
+    padding-bottom: 36px;
+  }
+  .tp .st-tail-section {
+    padding: 36px 0 56px;
+  }
+  .st-plan-band {
+    padding: 28px 20px;
+    border-radius: 22px;
+  }
+  .st-plan-cta { padding: 20px; }
+  .st-tail-section .tp-related-grid {
+    grid-template-columns: 1fr;
+  }
+}
