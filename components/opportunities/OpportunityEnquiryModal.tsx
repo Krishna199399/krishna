@@ -100,6 +100,7 @@ export default function OpportunityEnquiryModal({
   const [submitting, setSubmitting] = useState(false);
 
   const modalRef = useRef<HTMLDivElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
   const nameInputRef = useRef<HTMLInputElement>(null);
   const prevOpenRef = useRef(false);
 
@@ -153,8 +154,8 @@ export default function OpportunityEnquiryModal({
 
   useEffect(() => {
     if (!open) return;
-    return trapOverlayWheel(modalRef.current);
-  }, [open]);
+    return trapOverlayWheel(modalRef.current, bodyRef.current);
+  }, [open, step]);
 
   const requestClose = () => {
     if (step === 1 && !draft) {
@@ -336,7 +337,7 @@ export default function OpportunityEnquiryModal({
         >
           <motion.div
             ref={modalRef}
-            className="tp-modal bo-modal"
+            className={`tp-modal bo-modal${step === 2 ? " bo-modal--wide" : ""}`}
             data-lenis-prevent=""
             role="dialog"
             aria-modal="true"
@@ -346,117 +347,123 @@ export default function OpportunityEnquiryModal({
             exit={{ opacity: 0, y: 14, scale: 0.98 }}
             transition={{ duration: 0.26, ease }}
           >
-            <div className="tp-modal-card bo-modal-card">
-              <div className="tp-side-head">
-                <button
-                  type="button"
-                  className="tp-modal-close"
-                  onClick={requestClose}
-                  aria-label="Close modal"
-                >
-                  <span aria-hidden="true">×</span>
-                </button>
-                <span className="tp-side-kicker">{selectedOpportunity.primaryCategory}</span>
-                <h3 id="bo-modal-heading">{headingText}</h3>
-                <p>{subText}</p>
-              </div>
+            <div className="bo-modal-card">
+              <div className="bo-modal-head">
+                <div className="tp-side-head">
+                  <button
+                    type="button"
+                    className="tp-modal-close"
+                    onClick={requestClose}
+                    aria-label="Close modal"
+                  >
+                    <span aria-hidden="true">×</span>
+                  </button>
+                  <span className="tp-side-kicker">{selectedOpportunity.primaryCategory}</span>
+                  <h3 id="bo-modal-heading">{headingText}</h3>
+                  <p>{subText}</p>
+                </div>
 
-              <div className="bo-progress" aria-hidden="true">
-                <span className="is-on" />
-                <span className={step === 2 || step === "submitted" ? "is-on" : ""} />
+                <div className="bo-progress" aria-hidden="true">
+                  <span className="is-on" />
+                  <span className={step === 2 || step === "submitted" ? "is-on" : ""} />
+                </div>
               </div>
 
               {step === 1 && (
-                <form className="tp-side-fields" onSubmit={handleContactSubmit} noValidate>
-                  <label className="field">
-                    <input
-                      ref={nameInputRef}
-                      name="fullName"
-                      type="text"
-                      placeholder=" "
-                      autoComplete="name"
-                      value={fullName}
-                      onChange={(e) => {
-                        setFullName(e.target.value);
-                        setWarning("");
-                        setAbandonWarning(false);
-                      }}
-                      required
-                    />
-                    <span>Full name *</span>
-                  </label>
+                <form className="bo-modal-form" onSubmit={handleContactSubmit} noValidate>
+                  <div ref={bodyRef} className="bo-modal-body tp-side-fields">
+                    <label className="field">
+                      <input
+                        ref={nameInputRef}
+                        name="fullName"
+                        type="text"
+                        placeholder=" "
+                        autoComplete="name"
+                        value={fullName}
+                        onChange={(e) => {
+                          setFullName(e.target.value);
+                          setWarning("");
+                          setAbandonWarning(false);
+                        }}
+                        required
+                      />
+                      <span>Full name *</span>
+                    </label>
 
-                  <div className="field-row">
-                    <label className="field">
+                    <div className="field-row">
+                      <label className="field">
+                        <input
+                          name="mobile"
+                          type="tel"
+                          placeholder=" "
+                          autoComplete="tel"
+                          value={mobile}
+                          onChange={(e) => {
+                            setMobile(e.target.value);
+                            setWarning("");
+                            setAbandonWarning(false);
+                          }}
+                        />
+                        <span>Mobile number</span>
+                      </label>
+                      <label className="field">
+                        <input
+                          name="email"
+                          type="email"
+                          placeholder=" "
+                          autoComplete="email"
+                          value={email}
+                          onChange={(e) => {
+                            setEmail(e.target.value);
+                            setWarning("");
+                            setAbandonWarning(false);
+                          }}
+                        />
+                        <span>Email address</span>
+                      </label>
+                    </div>
+
+                    <p className="bo-filter-note">
+                      Provide at least one reliable contact method (mobile or email). Your details are saved only when you submit this step.
+                    </p>
+
+                    <label className="bo-consent-label">
                       <input
-                        name="mobile"
-                        type="tel"
-                        placeholder=" "
-                        autoComplete="tel"
-                        value={mobile}
+                        type="checkbox"
+                        checked={consent}
                         onChange={(e) => {
-                          setMobile(e.target.value);
+                          setConsent(e.target.checked);
                           setWarning("");
                           setAbandonWarning(false);
                         }}
                       />
-                      <span>Mobile number</span>
+                      <span>
+                        I agree that C2Ex Consulting may contact me regarding this business opportunity enquiry. Read the{" "}
+                        <a href={OPPORTUNITY_PRIVACY_URL} target="_blank" rel="noopener noreferrer">
+                          Privacy Policy
+                        </a>
+                        .
+                      </span>
                     </label>
-                    <label className="field">
-                      <input
-                        name="email"
-                        type="email"
-                        placeholder=" "
-                        autoComplete="email"
-                        value={email}
-                        onChange={(e) => {
-                          setEmail(e.target.value);
-                          setWarning("");
-                          setAbandonWarning(false);
-                        }}
-                      />
-                      <span>Email address</span>
-                    </label>
+
+                    {warning && (
+                      <div className="bo-modal-warning" role="alert">
+                        <span>{warning}</span>
+                        {abandonWarning && (
+                          <div className="bo-modal-actions">
+                            <button type="button" className="bo-reset-btn" onClick={onDismiss}>
+                              Close without saving
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    )}
                   </div>
 
-                  <p className="bo-filter-note">
-                    Provide at least one reliable contact method (mobile or email). Your details are saved only when you submit this step.
-                  </p>
-
-                  <label className="bo-consent-label">
-                    <input
-                      type="checkbox"
-                      checked={consent}
-                      onChange={(e) => {
-                        setConsent(e.target.checked);
-                        setWarning("");
-                        setAbandonWarning(false);
-                      }}
-                    />
-                    <span>
-                      I agree that C2Ex Consulting may contact me regarding this business opportunity enquiry. Read the{" "}
-                      <a href={OPPORTUNITY_PRIVACY_URL} target="_blank" rel="noopener noreferrer">
-                        Privacy Policy
-                      </a>
-                      .
+                  <div className="bo-modal-foot">
+                    <span className="bo-filter-note bo-foot-selected">
+                      Selected: {selectedOpportunity.title}
                     </span>
-                  </label>
-
-                  {warning && (
-                    <div className="bo-modal-warning" role="alert">
-                      <span>{warning}</span>
-                      {abandonWarning && (
-                        <div className="bo-modal-actions">
-                          <button type="button" className="bo-reset-btn" onClick={onDismiss}>
-                            Close without saving
-                          </button>
-                        </div>
-                      )}
-                    </div>
-                  )}
-
-                  <div className="bo-modal-actions">
-                    <span className="bo-filter-note">Selected: {selectedOpportunity.title}</span>
                     <button type="submit" className="btn btn-dark">
                       Continue to preview <Arrow />
                     </button>
@@ -466,96 +473,103 @@ export default function OpportunityEnquiryModal({
 
               {step === 2 && (
                 <>
-                  <div className="bo-modal-summary">
-                    <small>
-                      {selectedOpportunity.primaryCategory} · {selectedOpportunity.investmentDisplayRange}
-                    </small>
-                    <h4>{selectedOpportunity.title}</h4>
-                    <p>{selectedOpportunity.cardDescription}</p>
-                    <p className="bo-filter-note">{selectedOpportunity.investmentNote}</p>
-                  </div>
-
-                  {selectedOpportunity.processStages.length > 0 && (
-                    <div className="bo-modal-block">
-                      <span className="bo-modal-block-title">Key Process Stages (Preview)</span>
-                      <p className="bo-modal-preview-line">
-                        {selectedOpportunity.processStages.join(" → ")}
-                      </p>
+                  <div ref={bodyRef} className="bo-modal-body">
+                    <div className="bo-modal-summary">
+                      <small>
+                        {selectedOpportunity.primaryCategory} · {selectedOpportunity.investmentDisplayRange}
+                      </small>
+                      <h4>{selectedOpportunity.title}</h4>
+                      <p>{selectedOpportunity.cardDescription}</p>
+                      <p className="bo-filter-note">{selectedOpportunity.investmentNote}</p>
                     </div>
-                  )}
 
-                  {selectedOpportunity.machineryGroups.length > 0 && (
-                    <div className="bo-modal-block">
-                      <span className="bo-modal-block-title">Indicative Machinery Groups</span>
-                      <p className="bo-modal-preview-line">
-                        {selectedOpportunity.machineryGroups.join(" · ")}
-                      </p>
-                    </div>
-                  )}
+                    {(selectedOpportunity.processStages.length > 0 ||
+                      selectedOpportunity.machineryGroups.length > 0) && (
+                      <div className="bo-modal-specs">
+                        {selectedOpportunity.processStages.length > 0 && (
+                          <div className="bo-modal-block">
+                            <span className="bo-modal-block-title">Key Process Stages (Preview)</span>
+                            <p className="bo-modal-preview-line">
+                              {selectedOpportunity.processStages.join(" → ")}
+                            </p>
+                          </div>
+                        )}
 
-                  <div className="bo-modal-block">
-                    <span className="bo-modal-block-title">
-                      {selectedOpportunity.plantSetup.mappingStatus === "verified"
-                        ? "Recommended Plant Setup Guide"
-                        : "Related Plant Setup Guide"}
-                    </span>
-                    <div className="bo-chip-wrap">
-                      <a href={plantHref} className="bo-chip-link">
-                        {selectedOpportunity.plantSetup.title} <Arrow />
-                      </a>
-                    </div>
-                  </div>
-
-                  {selectedOpportunity.services.length > 0 && (
-                    <div className="bo-modal-block">
-                      <span className="bo-modal-block-title">Relevant C2Ex Consulting Services</span>
-                      <div className="bo-chip-wrap">
-                        {selectedOpportunity.services.map((sv) => (
-                          <a key={sv.serviceKey} href={sv.livePath} className="bo-chip-link">
-                            {sv.label} <Arrow />
-                          </a>
-                        ))}
+                        {selectedOpportunity.machineryGroups.length > 0 && (
+                          <div className="bo-modal-block">
+                            <span className="bo-modal-block-title">Indicative Machinery Groups</span>
+                            <p className="bo-modal-preview-line">
+                              {selectedOpportunity.machineryGroups.join(" · ")}
+                            </p>
+                          </div>
+                        )}
                       </div>
-                    </div>
-                  )}
+                    )}
 
-                  {selectedOpportunity.states.length > 0 && (
-                    <div className="bo-modal-block">
-                      <span className="bo-modal-block-title">Mapped States &amp; Regions</span>
-                      <div className="bo-chip-wrap">
-                        {selectedOpportunity.states.map((st) => (
-                          <a
-                            key={st.slug}
-                            href={pageHref(`locations/india/${st.slug}`)}
-                            className="bo-chip-link"
-                            title={`${st.relevanceType} (${st.relevanceLevel})`}
-                          >
-                            {st.canonicalName}
-                          </a>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {basketRecords.length > 1 && (
                     <div className="bo-modal-block">
                       <span className="bo-modal-block-title">
-                        Selected Opportunities in This Enquiry ({basketRecords.length})
+                        {selectedOpportunity.plantSetup.mappingStatus === "verified"
+                          ? "Recommended Plant Setup Guide"
+                          : "Related Plant Setup Guide"}
                       </span>
-                      <div className="bo-basket-list">
-                        {basketRecords.map((item) => (
-                          <div key={item.opportunityId} className="bo-basket-item">
-                            <span>{item.title}</span>
-                            <button type="button" onClick={() => handleRemoveBasketItem(item.opportunityId)}>
-                              Remove
-                            </button>
-                          </div>
-                        ))}
+                      <div className="bo-chip-wrap">
+                        <a href={plantHref} className="bo-chip-link">
+                          {selectedOpportunity.plantSetup.title} <Arrow />
+                        </a>
                       </div>
                     </div>
-                  )}
 
-                  <div className="bo-modal-actions">
+                    {selectedOpportunity.services.length > 0 && (
+                      <div className="bo-modal-block">
+                        <span className="bo-modal-block-title">Relevant C2Ex Consulting Services</span>
+                        <div className="bo-chip-wrap">
+                          {selectedOpportunity.services.map((sv) => (
+                            <a key={sv.serviceKey} href={sv.livePath} className="bo-chip-link">
+                              {sv.label} <Arrow />
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {selectedOpportunity.states.length > 0 && (
+                      <div className="bo-modal-block">
+                        <span className="bo-modal-block-title">Mapped States &amp; Regions</span>
+                        <div className="bo-chip-wrap">
+                          {selectedOpportunity.states.map((st) => (
+                            <a
+                              key={st.slug}
+                              href={pageHref(`locations/india/${st.slug}`)}
+                              className="bo-chip-link"
+                              title={`${st.relevanceType} (${st.relevanceLevel})`}
+                            >
+                              {st.canonicalName}
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {basketRecords.length > 1 && (
+                      <div className="bo-modal-block">
+                        <span className="bo-modal-block-title">
+                          Selected Opportunities in This Enquiry ({basketRecords.length})
+                        </span>
+                        <div className="bo-basket-list">
+                          {basketRecords.map((item) => (
+                            <div key={item.opportunityId} className="bo-basket-item">
+                              <span>{item.title}</span>
+                              <button type="button" onClick={() => handleRemoveBasketItem(item.opportunityId)}>
+                                Remove
+                              </button>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="bo-modal-foot">
                     <button type="button" className="btn btn-line" onClick={handleChangeIdea}>
                       Change idea
                     </button>
@@ -573,26 +587,28 @@ export default function OpportunityEnquiryModal({
 
               {step === "submitted" && (
                 <>
-                  <div className="bo-modal-summary">
-                    <small>Enquiry Captured · {basketRecords.length} Selected Idea(s)</small>
-                    <h4>Thank you, {draft?.fullName}</h4>
-                    <p>
-                      {draft?.submittedVia === "webhook"
-                        ? "Your selected business opportunity enquiry has been submitted to C2Ex Consulting."
-                        : "Static preview confirmation: your selected opportunities and consent record are captured for this session. Connect NEXT_PUBLIC_OPPORTUNITY_API_URL to forward live submissions to C2Ex's CRM."}
-                    </p>
+                  <div ref={bodyRef} className="bo-modal-body">
+                    <div className="bo-modal-summary">
+                      <small>Enquiry Captured · {basketRecords.length} Selected Idea(s)</small>
+                      <h4>Thank you, {draft?.fullName}</h4>
+                      <p>
+                        {draft?.submittedVia === "webhook"
+                          ? "Your selected business opportunity enquiry has been submitted to C2Ex Consulting."
+                          : "Static preview confirmation: your selected opportunities and consent record are captured for this session. Connect NEXT_PUBLIC_OPPORTUNITY_API_URL to forward live submissions to C2Ex's CRM."}
+                      </p>
+                    </div>
+
+                    <div className="bo-basket-list">
+                      {basketRecords.map((item) => (
+                        <div key={item.opportunityId} className="bo-basket-item">
+                          <span>{item.title}</span>
+                          <span>{item.investmentDisplayRange}</span>
+                        </div>
+                      ))}
+                    </div>
                   </div>
 
-                  <div className="bo-basket-list">
-                    {basketRecords.map((item) => (
-                      <div key={item.opportunityId} className="bo-basket-item">
-                        <span>{item.title}</span>
-                        <span>{item.investmentDisplayRange}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="bo-modal-actions">
+                  <div className="bo-modal-foot">
                     <button type="button" className="btn btn-line" onClick={() => setStep(1)}>
                       Edit contact details
                     </button>
