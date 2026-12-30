@@ -16,7 +16,7 @@ import type { LeadDraft, OpportunityRecord } from "@/lib/opportunities/types";
 import { pageHref } from "@/lib/site";
 import ClientLogosSection from "../ClientLogos";
 import { DrawMotif, Motif } from "../Motifs";
-import { Arrow, Eyebrow, Reveal, SplitText } from "../motion";
+import { Arrow, Eyebrow, Reveal, SplitText, ease } from "../motion";
 import OpportunityEnquiryModal, {
   loadStoredLeadDraft,
   type ActiveFilterSnapshot,
@@ -41,12 +41,14 @@ type OpportunityCatalogueViewProps = {
 
 type SortKey = "recommended" | "az" | "investment";
 
+const pad = (n: number) => String(n).padStart(2, "0");
+
 const PATHWAY_STEPS = [
-  { num: "01 · Discover", title: "Business idea", sub: "Product opportunity" },
-  { num: "02 · Understand", title: "Process", sub: "Key production stages" },
-  { num: "03 · Evaluate", title: "Machinery", sub: "Equipment groups" },
-  { num: "04 · Develop", title: "Plant setup", sub: "Dedicated plant page" },
-  { num: "05 · Execute", title: "C2Ex services", sub: "Project support" },
+  { num: "01", stage: "Discover", title: "Business idea", sub: "Product-level opportunity", tag: "Here", href: "" },
+  { num: "02", stage: "Understand", title: "Process", sub: "Key production stages", tag: "Preview", href: "" },
+  { num: "03", stage: "Evaluate", title: "Machinery", sub: "Core equipment groups", tag: "Preview", href: "" },
+  { num: "04", stage: "Develop", title: "Plant setup", sub: "Dedicated turnkey guide", tag: "Plant page", href: "turnkey-food-plant-setup" },
+  { num: "05", stage: "Execute", title: "C2Ex services", sub: "Feasibility, DPR & setup", tag: "Services", href: "services" },
 ];
 
 export default function OpportunityCatalogueView({
@@ -73,6 +75,7 @@ export default function OpportunityCatalogueView({
   const [searchQuery, setSearchQuery] = useState("");
   const [sortBy, setSortBy] = useState<SortKey>("recommended");
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [spotlightIdx, setSpotlightIdx] = useState(0);
 
   const [draft, setDraft] = useState<LeadDraft | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
@@ -390,6 +393,25 @@ export default function OpportunityCatalogueView({
     ? pageHref(`locations/india/${linkedStateEntry.slug}`)
     : pageHref("locations/india");
 
+  const bandStats = useMemo(() => {
+    const counts = INVESTMENT_BANDS.map((band) => ({
+      ...band,
+      count: datasetForRoute.filter((r) =>
+        matchesInvestmentBand(r.investmentMinInr, r.investmentMaxInr, band.slug)
+      ).length,
+    }));
+    const maxCount = Math.max(1, ...counts.map((b) => b.count));
+    return counts.map((b) => ({
+      ...b,
+      pct: Math.round((b.count / maxCount) * 100),
+    }));
+  }, [datasetForRoute]);
+
+  const spotlightPool = filtered.length > 0 ? filtered : datasetForRoute;
+  const safeSpotlightIdx =
+    spotlightPool.length > 0 ? ((spotlightIdx % spotlightPool.length) + spotlightPool.length) % spotlightPool.length : 0;
+  const spotlightItem = spotlightPool[safeSpotlightIdx] ?? null;
+
   return (
     <>
       <section className="sv-hero bo-hero">
@@ -431,82 +453,225 @@ export default function OpportunityCatalogueView({
             </ol>
           </motion.nav>
 
-          <div className="bo-hero-single">
-            <Reveal>
-              <Eyebrow>{mode === "master" ? "Discover · Compare · Plan" : eyebrow}</Eyebrow>
-            </Reveal>
-            <h1>
-              <span className="h1-line">
-                <SplitText text={h1Top} delay={0.08} />
-              </span>{" "}
-              <span className="h1-line">
-                <SplitText className="serif-accent" text={h1Accent} delay={0.22} />
-              </span>
-            </h1>
-            <Reveal delay={0.26}>
-              <p className="sv-sub">{sub}</p>
-            </Reveal>
+          <div className="bo-hero-split">
+            <div className="bo-hero-single">
+              <Reveal>
+                <Eyebrow>{mode === "master" ? "Discover · Compare · Plan" : eyebrow}</Eyebrow>
+              </Reveal>
+              <h1>
+                <span className="h1-line">
+                  <SplitText text={h1Top} delay={0.08} />
+                </span>{" "}
+                <span className="h1-line">
+                  <SplitText className="serif-accent" text={h1Accent} delay={0.22} />
+                </span>
+              </h1>
+              <Reveal delay={0.26}>
+                <p className="sv-sub">{sub}</p>
+              </Reveal>
 
-            <div className="bo-hero-pills">
-              <span className="bo-hero-pill">Product-level opportunities</span>
-              <span className="bo-hero-pill">Investment-led discovery</span>
-              <span className="bo-hero-pill">India-wide regional mapping</span>
+              <div className="bo-hero-pills">
+                <span className="bo-hero-pill">Product-level opportunities</span>
+                <span className="bo-hero-pill">Investment-led discovery</span>
+                <span className="bo-hero-pill">India-wide regional mapping</span>
+              </div>
+
+              <form
+                className="bo-searchbar"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  trackOpportunityEvent("opportunity_search", {
+                    query: searchQuery.trim(),
+                    result_count: filtered.length,
+                    mode,
+                  });
+                }}
+              >
+                <div className="pd-search-wrap">
+                  <Motif name="flask" size={16} strokeWidth={2} />
+                  <input
+                    type="search"
+                    className="pd-search"
+                    placeholder="Search a product, raw material or business idea…"
+                    aria-label="Search a product, raw material or business idea"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                  />
+                </div>
+                <button type="submit" className="btn btn-dark">
+                  Search opportunities <Arrow />
+                </button>
+              </form>
+
+              {draft && (
+                <div className="bo-draft-banner" role="status">
+                  <span>
+                    <strong>Saved enquiry draft:</strong> {draft.selectedOpportunityIds.length}{" "}
+                    {draft.selectedOpportunityIds.length === 1 ? "idea" : "ideas"} selected for{" "}
+                    {draft.fullName}.
+                  </span>
+                  {draft.selectedOpportunityIds[0] && (
+                    <button
+                      type="button"
+                      className="bo-reset-btn"
+                      onClick={() => {
+                        setSelectedId(draft.selectedOpportunityIds[0]);
+                        setModalOpen(true);
+                      }}
+                    >
+                      Review draft
+                    </button>
+                  )}
+                </div>
+              )}
             </div>
 
-            <form
-              className="bo-searchbar"
-              onSubmit={(e) => {
-                e.preventDefault();
-                trackOpportunityEvent("opportunity_search", {
-                  query: searchQuery.trim(),
-                  result_count: filtered.length,
-                  mode,
-                });
-              }}
-            >
-              <div className="pd-search-wrap">
-                <Motif name="flask" size={16} strokeWidth={2} />
-                <input
-                  type="search"
-                  className="pd-search"
-                  placeholder="Search a product, raw material or business idea…"
-                  aria-label="Search a product, raw material or business idea"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                />
-              </div>
-              <button type="submit" className="btn btn-dark">
-                Search opportunities <Arrow />
-              </button>
-            </form>
+            {datasetForRoute.length > 0 && (
+              <motion.div
+                className="bo-hero-stage"
+                initial={{ opacity: 0, y: 24 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.9, delay: 0.18, ease }}
+              >
+                <DrawMotif name="wheat" size={118} strokeWidth={1} className="ha ha1" delay={0.6} />
+                <DrawMotif name="fruit" size={86} strokeWidth={1.1} className="ha ha2" delay={0.85} />
 
-            {draft && (
-              <div className="bo-draft-banner" role="status">
-                <span>
-                  <strong>Saved enquiry draft:</strong> {draft.selectedOpportunityIds.length}{" "}
-                  {draft.selectedOpportunityIds.length === 1 ? "idea" : "ideas"} selected for{" "}
-                  {draft.fullName}.
-                </span>
-                {draft.selectedOpportunityIds[0] && (
-                  <button
-                    type="button"
-                    className="bo-reset-btn"
-                    onClick={() => {
-                      setSelectedId(draft.selectedOpportunityIds[0]);
-                      setModalOpen(true);
-                    }}
-                  >
-                    Review draft
-                  </button>
-                )}
-              </div>
+                <div className="bo-hero-board">
+                  <div className="bo-board-head">
+                    <div>
+                      <small>Live Discovery Lens</small>
+                      <strong>Investment Spectrum</strong>
+                    </div>
+                    <span className="bo-board-stat">
+                      {datasetForRoute.length} ideas · {availableCategories.length} sectors
+                    </span>
+                  </div>
+
+                  <div className="bo-band-bars" role="group" aria-label="Filter by investment band">
+                    {bandStats.map((band) => {
+                      const isActive = investment === band.slug || fixedInvestment === band.slug;
+                      return (
+                        <button
+                          key={band.slug}
+                          type="button"
+                          disabled={Boolean(fixedInvestment)}
+                          className={`bo-band-bar-row${isActive ? " is-active" : ""}`}
+                          onClick={() => {
+                            if (fixedInvestment) return;
+                            const nextVal = investment === band.slug ? "" : band.slug;
+                            setInvestment(nextVal);
+                            trackOpportunityEvent("opportunity_filter_apply", {
+                              filter_type: "investment",
+                              filter_value: nextVal || "all",
+                              mode,
+                            });
+                          }}
+                        >
+                          <span className="bo-band-bar-label">{band.shortLabel}</span>
+                          <span className="bo-band-bar-track" aria-hidden="true">
+                            <span
+                              className="bo-band-bar-fill"
+                              style={{ width: `${band.pct}%` }}
+                            />
+                          </span>
+                          <span className="bo-band-bar-count">{band.count}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {spotlightItem && (
+                    <div className="bo-spotlight">
+                      <div className="bo-spotlight-top">
+                        <span>
+                          Spotlight · {pad(safeSpotlightIdx + 1)} / {pad(spotlightPool.length)}
+                        </span>
+                        <div className="bo-spotlight-nav">
+                          <button
+                            type="button"
+                            aria-label="Previous spotlight idea"
+                            onClick={() => setSpotlightIdx((i) => i - 1)}
+                          >
+                            ‹
+                          </button>
+                          <button
+                            type="button"
+                            aria-label="Next spotlight idea"
+                            onClick={() => setSpotlightIdx((i) => i + 1)}
+                          >
+                            ›
+                          </button>
+                        </div>
+                      </div>
+
+                      <div className="bo-spotlight-body">
+                        {spotlightItem.imageUrl && (
+                          <div className="bo-spotlight-thumb">
+                            <img
+                              className="fill-img"
+                              src={spotlightItem.imageUrl}
+                              alt={spotlightItem.title}
+                            />
+                          </div>
+                        )}
+                        <div className="bo-spotlight-copy">
+                          <small>{spotlightItem.primaryCategory}</small>
+                          <strong>{spotlightItem.title}</strong>
+                          <span>{spotlightItem.investmentDisplayRange}</span>
+                        </div>
+                        <button
+                          type="button"
+                          className="bo-spotlight-btn"
+                          onClick={() => openIdeaModal(spotlightItem)}
+                        >
+                          Preview <Arrow />
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </motion.div>
             )}
           </div>
         </div>
       </section>
 
-      <section className="bo-section">
+      <section className="sv-section bo-section">
         <div className="wrap">
+          {!fixedCategory && availableCategories.length > 1 && (
+            <div className="bo-quick-rail" role="group" aria-label="Quick category filter">
+              <button
+                type="button"
+                className={`bo-quick-pill${selectedCategories.length === 0 ? " is-active" : ""}`}
+                onClick={() => {
+                  setSelectedCategories([]);
+                  trackOpportunityEvent("opportunity_filter_apply", {
+                    filter_type: "category",
+                    filter_value: "all",
+                    mode,
+                  });
+                }}
+              >
+                <span>All sectors</span>
+                <small>{datasetForRoute.length}</small>
+              </button>
+              {availableCategories.map((cat) => {
+                const isSelected = selectedCategories.includes(cat.slug);
+                return (
+                  <button
+                    key={cat.slug}
+                    type="button"
+                    className={`bo-quick-pill${isSelected ? " is-active" : ""}`}
+                    onClick={() => toggleCategory(cat.slug)}
+                  >
+                    <Motif name={cat.icon} size={13} strokeWidth={2} />
+                    <span>{cat.name}</span>
+                    <small>{cat.count}</small>
+                  </button>
+                );
+              })}
+            </div>
+          )}
           <div className="bo-shell">
             <aside className={`bo-sidebar${mobileFiltersOpen ? "" : " is-collapsed"}`} id="bo-filters">
               <div className="bo-sidebar-head">
@@ -737,7 +902,7 @@ export default function OpportunityCatalogueView({
                 </div>
               ) : filtered.length > 0 ? (
                 <div className="bo-grid">
-                  {filtered.map((item) => {
+                  {filtered.map((item, idx) => {
                     const stateFit = effectiveStateFocus
                       ? item.states.find((s) => s.slug === effectiveStateFocus)
                       : undefined;
@@ -780,6 +945,9 @@ export default function OpportunityCatalogueView({
                                 : "Under review"}
                             </span>
                           )}
+                          <span className="bo-card-num" aria-hidden="true">
+                            {pad(idx + 1)}
+                          </span>
                         </div>
 
                         <div className="bo-card-body">
@@ -845,30 +1013,62 @@ export default function OpportunityCatalogueView({
         <div className="wrap">
           <div className="bo-pathway">
             <div className="bo-pathway-head">
-              <h3>From an idea to a manufacturing project</h3>
+              <div>
+                <Eyebrow>From Discovery to Execution</Eyebrow>
+                <h3>
+                  From an idea to a{" "}
+                  <span className="serif-accent">manufacturing project</span>
+                </h3>
+              </div>
               <p>
-                Once an opportunity catches your interest, explore the practical project pathway. Process and machinery are preview information here; the dedicated plant setup page is the deeper project resource.
+                Once an opportunity catches your interest, explore the practical project pathway. Process and machinery are previewed inside each idea card; dedicated plant guides and C2Ex consulting handle full project engineering.
               </p>
             </div>
             <div className="bo-path-steps">
-              {PATHWAY_STEPS.map((step) => (
-                <div key={step.num} className="bo-path-step">
-                  <small>{step.num}</small>
-                  <strong>{step.title}</strong>
-                  <span>{step.sub}</span>
-                </div>
-              ))}
+              {PATHWAY_STEPS.map((step) => {
+                const body = (
+                  <>
+                    <div className="bo-path-top">
+                      <span className="bo-path-num">{step.num}</span>
+                      <span className="bo-path-tag">{step.tag}</span>
+                    </div>
+                    <small>{step.stage}</small>
+                    <strong>{step.title}</strong>
+                    <span>{step.sub}</span>
+                  </>
+                );
+                return step.href ? (
+                  <a
+                    key={step.num}
+                    href={pageHref(step.href)}
+                    className="bo-path-step bo-path-step--link"
+                  >
+                    {body}
+                  </a>
+                ) : (
+                  <div key={step.num} className="bo-path-step">
+                    {body}
+                  </div>
+                );
+              })}
             </div>
           </div>
 
           <div className="bo-regional-banner">
-            <div>
-              <h3>Want to understand a state&apos;s manufacturing ecosystem?</h3>
+            <div className="bo-regional-art" aria-hidden="true">
+              <DrawMotif name="factory" size={160} strokeWidth={0.85} />
+            </div>
+            <div className="bo-regional-copy">
+              <Eyebrow>Regional Opportunity Intelligence</Eyebrow>
+              <h3>
+                Want to understand a state&apos;s{" "}
+                <span className="serif-accent">manufacturing ecosystem?</span>
+              </h3>
               <p>
-                Explore regional crops, districts, industrial clusters, food parks, infrastructure and relevant institutions.
+                Explore regional crops, districts, industrial clusters, food parks, infrastructure and relevant institutions across India.
               </p>
             </div>
-            <a href={regionalTargetHref} className="btn btn-line">
+            <a href={regionalTargetHref} className="btn btn-light">
               {linkedStateEntry
                 ? `Explore ${linkedStateEntry.name} Intelligence`
                 : "Explore Regional Opportunity Intelligence"}{" "}
